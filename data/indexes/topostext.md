@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with ToposText
-5232 alignments exist in _Pleiades_ place references as of 2026-11-25. The following list of alignments is grouped by zotkey.
+5233 alignments exist in _Pleiades_ place references as of 2026-11-30. The following list of alignments is grouped by zotkey.
 
 ## 000000GEly
 [https://topostext.org/place/000000GEly](https://topostext.org/place/000000GEly)  
@@ -6783,6 +6783,13 @@
  - [Blaundos](https://pleiades.stoa.org/places/609344)
 
 
+## Blera (Etruria)
+[https://topostext.org/place/423120UBle](https://topostext.org/place/423120UBle)  
+
+### alignments:
+ - [Blera](https://pleiades.stoa.org/places/413054)
+
+
 ## Boagrios river (East Lokris) (388227WBoa)
 [https://topostext.org/place/388227WBoa](https://topostext.org/place/388227WBoa)  
 
@@ -8217,7 +8224,7 @@
 [https://topostext.org/place/385236PCha](https://topostext.org/place/385236PCha)  
 
 ### alignments:
- - [Chalcis](https://pleiades.stoa.org/places/540703)
+ - [Chalcis (Euboea)](https://pleiades.stoa.org/places/540703)
 
 
 ## Chalkis (Thessaly)
@@ -8280,14 +8287,14 @@
 [https://topostext.org/place/386225PCha](https://topostext.org/place/386225PCha)  
 
 ### alignments:
- - [Charadra](https://pleiades.stoa.org/places/540709)
+ - [Charadra (Phocis)](https://pleiades.stoa.org/places/540709)
 
 
 ## Charadros (Cilicia)
 [https://topostext.org/place/361326UCha](https://topostext.org/place/361326UCha)  
 
 ### alignments:
- - [Charadros](https://pleiades.stoa.org/places/648597)
+ - [Charadros (Cilicia)](https://pleiades.stoa.org/places/648597)
 
 
 ## Charadros (Preveza)

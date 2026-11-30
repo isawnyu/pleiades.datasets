@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with MANTO
-1548 alignments exist in _Pleiades_ place references as of 2026-11-25. The following list of alignments is grouped by zotkey.
+1557 alignments exist in _Pleiades_ place references as of 2026-11-30. The following list of alignments is grouped by zotkey.
 
 ## 10043139: River Asterion (Argolid)
 [https://resource.manto.unh.edu/10043139](https://resource.manto.unh.edu/10043139)  
@@ -2677,6 +2677,13 @@
  - [Herkyna (River)](https://pleiades.stoa.org/places/649390474)
 
 
+## 10274643: Charadra (Phocis)
+[https://resource.manto.unh.edu/10274643](https://resource.manto.unh.edu/10274643)  
+
+### alignments:
+ - [Charadros](https://pleiades.stoa.org/places/530829)
+
+
 ## 10274653: River Marsyas (Phrygia)
 [https://resource.manto.unh.edu/10274653](https://resource.manto.unh.edu/10274653)  
 
@@ -2885,6 +2892,13 @@
 
 ### alignments:
  - [Melpeia](https://pleiades.stoa.org/places/570476)
+
+
+## 10771788: Chalcis (Elis)
+[https://resource.manto.unh.edu/10771788](https://resource.manto.unh.edu/10771788)  
+
+### alignments:
+ - [Chalkis (Elis)](https://pleiades.stoa.org/places/573160)
 
 
 ## 10771789: Spring Crounoi (Elis)
@@ -3585,6 +3599,13 @@
 
 ### alignments:
  - [Bryseai (Laconia)](https://pleiades.stoa.org/places/573155)
+
+
+## 11297626: Chalcedon (Bithynia)
+[https://resource.manto.unh.edu/11297626](https://resource.manto.unh.edu/11297626)  
+
+### alignments:
+ - [Chalcedon](https://pleiades.stoa.org/places/520988)
 
 
 ## 11297659: Zancle (Sicily)
@@ -4385,6 +4406,13 @@
  - [Pola](https://pleiades.stoa.org/places/197448)
 
 
+## 11305174: Chersonesos (Tauris)
+[https://resource.manto.unh.edu/11305174](https://resource.manto.unh.edu/11305174)  
+
+### alignments:
+ - [Chersonesos](https://pleiades.stoa.org/places/226564)
+
+
 ## 11305181: Patavium (Italy)
 [https://resource.manto.unh.edu/11305181](https://resource.manto.unh.edu/11305181)  
 
@@ -4516,6 +4544,13 @@
 
 ### alignments:
  - [Kynossema (promontory)](https://pleiades.stoa.org/places/501487)
+
+
+## 11307186: Charadra (Messenia/Laconia)
+[https://resource.manto.unh.edu/11307186](https://resource.manto.unh.edu/11307186)  
+
+### alignments:
+ - [Charadra (Messenia)](https://pleiades.stoa.org/places/573162)
 
 
 ## 11307192: Thyssa (Chalcidice)
@@ -7179,6 +7214,13 @@
  - [Maliacus Sinus](https://pleiades.stoa.org/places/540929)
 
 
+## 11327147: Chauon (Media)
+[https://resource.manto.unh.edu/11327147](https://resource.manto.unh.edu/11327147)  
+
+### alignments:
+ - [Chauon/Kaputa/Gobdi](https://pleiades.stoa.org/places/874420)
+
+
 ## 11327150: the Zagros Mountains (Media)
 [https://resource.manto.unh.edu/11327150](https://resource.manto.unh.edu/11327150)  
 
@@ -7695,6 +7737,13 @@
 
 ### alignments:
  - [Assesos](https://pleiades.stoa.org/places/978383930)
+
+
+## 11330915: Chalcidice (N. Greece)
+[https://resource.manto.unh.edu/11330915](https://resource.manto.unh.edu/11330915)  
+
+### alignments:
+ - [Chalcidice](https://pleiades.stoa.org/places/491561)
 
 
 ## 11331154: Atlantis (Unlocatable)
@@ -8923,6 +8972,13 @@
  - [Gortyn(a)](https://pleiades.stoa.org/places/589796)
 
 
+## 8254467: Chersonesos (Thrace)
+[https://resource.manto.unh.edu/8254467](https://resource.manto.unh.edu/8254467)  
+
+### alignments:
+ - [Chersonesus](https://pleiades.stoa.org/places/501386)
+
+
 ## 8358903: River Styx (Underworld)
 [https://resource.manto.unh.edu/8358903](https://resource.manto.unh.edu/8358903)  
 
@@ -9888,6 +9944,13 @@
 
 ### alignments:
  - [Abydos](https://pleiades.stoa.org/places/501325)
+
+
+## 9718698: Chalcis (Euboia)
+[https://resource.manto.unh.edu/9718698](https://resource.manto.unh.edu/9718698)  
+
+### alignments:
+ - [Chalcis (Euboea)](https://pleiades.stoa.org/places/540703)
 
 
 ## 9718699: Eretria (Euboia)

@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with CFL/AGO
-509 alignments exist in _Pleiades_ place references as of 2026-11-25. The following list of alignments is grouped by zotkey.
+510 alignments exist in _Pleiades_ place references as of 2026-11-30. The following list of alignments is grouped by zotkey.
 
 ## 10119: Pteleos, Ftelio
 [https://chronique.efa.gr/?kroute=topo_public&id=10119](https://chronique.efa.gr/?kroute=topo_public&id=10119)  
@@ -3130,6 +3130,13 @@
 
 ### alignments:
  - [Harpina](https://pleiades.stoa.org/places/570278)
+
+
+## Toponyme 5273: Mystra, Mystras, site archéologique-Μυστράς, αρχαιολογικός χώρος
+[https://chronique.efa.gr/?r=topo_public&id=5273](https://chronique.efa.gr/?r=topo_public&id=5273)  
+
+### alignments:
+ - [Mystras](https://pleiades.stoa.org/places/410249370)
 
 
 ## Toponyme 5343: Lilaia, Kato Agoriani

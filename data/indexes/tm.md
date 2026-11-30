@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with TM
-5214 alignments exist in _Pleiades_ place references as of 2026-11-25. The following list of alignments is grouped by zotkey.
+5214 alignments exist in _Pleiades_ place references as of 2026-11-30. The following list of alignments is grouped by zotkey.
 
 ## 
 []()  
@@ -169,13 +169,6 @@
 
 ### alignments:
  - [Patmos (island)](https://pleiades.stoa.org/places/599872)
-
-
-## Geo 11322: Chalkidike
-[https://www.trismegistos.org/place/11322](https://www.trismegistos.org/place/11322)  
-
-### alignments:
- - [Chalcidice](https://pleiades.stoa.org/places/491561)
 
 
 ## Geo 1159: Koptos (Qift)
@@ -3242,6 +3235,13 @@
 
 ### alignments:
  - [Patmos (island)](https://pleiades.stoa.org/places/599872)
+
+
+## GEO ID 11322: Chalkidike
+[https://www.trismegistos.org/place/11322](https://www.trismegistos.org/place/11322)  
+
+### alignments:
+ - [Chalcidice](https://pleiades.stoa.org/places/491561)
 
 
 ## GEO ID 11323

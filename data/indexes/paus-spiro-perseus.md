@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with Paus. (Spiro: Perseus)
-585 alignments exist in _Pleiades_ place references as of 2026-11-25. The following list of alignments is grouped by zotkey.
+585 alignments exist in _Pleiades_ place references as of 2026-11-30. The following list of alignments is grouped by zotkey.
 
 ## 1.1.2
 [http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:1.1.2](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:1.1.2)  
@@ -374,6 +374,7 @@
  - [Bouporthmos (mountain)](https://pleiades.stoa.org/places/570165)
  - [Ceraunii (mountain)](https://pleiades.stoa.org/places/481785)
  - [Chaeronea](https://pleiades.stoa.org/places/540701)
+ - [Charadros](https://pleiades.stoa.org/places/530829)
  - [Cheimerion? (promontory)](https://pleiades.stoa.org/places/530833)
  - [Geren(i)a](https://pleiades.stoa.org/places/570261)
  - [Germanicum Mare](https://pleiades.stoa.org/places/20469)
@@ -2222,6 +2223,7 @@
 [http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:4.33.6](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:4.33.6)  
 
 ### alignments:
+ - [Charadros (river)](https://pleiades.stoa.org/places/573163)
  - [Elektra (river of Messenia)](https://pleiades.stoa.org/places/570215)
  - [Koios (river)](https://pleiades.stoa.org/places/570365)
  - [Polichne](https://pleiades.stoa.org/places/570625)

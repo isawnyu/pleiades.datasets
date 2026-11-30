@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with Wikidata
-11764 alignments exist in _Pleiades_ place references as of 2026-11-25. The following list of alignments is grouped by zotkey.
+11774 alignments exist in _Pleiades_ place references as of 2026-11-30. The following list of alignments is grouped by zotkey.
 
 ## 'Adhaim (Q9143945)
 [https://www.wikidata.org/wiki/Q9143945](https://www.wikidata.org/wiki/Q9143945)  
@@ -10263,8 +10263,8 @@
  - [Blenheim Roman villa](https://pleiades.stoa.org/places/584074927)
 
 
-## Blera (Q159678)
-[https://www.wikidata.org/wiki/Q159678](https://www.wikidata.org/wiki/Q159678)  
+## Blera (Q133853744)
+[https://www.wikidata.org/wiki/Q133853744](https://www.wikidata.org/wiki/Q133853744)  
 
 ### alignments:
  - [Blera](https://pleiades.stoa.org/places/413054)
@@ -13511,6 +13511,13 @@
  - [Carleith](https://pleiades.stoa.org/places/940475797)
 
 
+## Carmania Satrapy (Q1734044)
+[https://www.wikidata.org/wiki/Q1734044](https://www.wikidata.org/wiki/Q1734044)  
+
+### alignments:
+ - [Carmania](https://pleiades.stoa.org/places/29517)
+
+
 ## Carmarthen (Q133413367)
 [https://www.wikidata.org/wiki/Q133413367](https://www.wikidata.org/wiki/Q133413367)  
 
@@ -16367,11 +16374,25 @@
  - [Chalastra](https://pleiades.stoa.org/places/491560)
 
 
+## Chalcedon (Q337381)
+[https://www.wikidata.org/wiki/Q337381](https://www.wikidata.org/wiki/Q337381)  
+
+### alignments:
+ - [Chalcedon](https://pleiades.stoa.org/places/520988)
+
+
 ## Chalcidicum (Q133190585)
 [https://www.wikidata.org/wiki/Q133190585](https://www.wikidata.org/wiki/Q133190585)  
 
 ### alignments:
  - [Chalcidicum](https://pleiades.stoa.org/places/809771016)
+
+
+## Chalcis (Q21235810)
+[https://www.wikidata.org/wiki/Q21235810](https://www.wikidata.org/wiki/Q21235810)  
+
+### alignments:
+ - [Chalcis (Euboea)](https://pleiades.stoa.org/places/540703)
 
 
 ## Chalcis (Q60790559)
@@ -16393,6 +16414,13 @@
 
 ### alignments:
  - [Chalcidean League](https://pleiades.stoa.org/places/585841736)
+
+
+## Chalkidiki (Q204728)
+[https://www.wikidata.org/wiki/Q204728](https://www.wikidata.org/wiki/Q204728)  
+
+### alignments:
+ - [Chalcidice](https://pleiades.stoa.org/places/491561)
 
 
 ## Chalkotheke (Q668598)
@@ -16449,6 +16477,13 @@
 
 ### alignments:
  - [Charadros (river)](https://pleiades.stoa.org/places/570172)
+
+
+## Charadros (Q5073867)
+[https://www.wikidata.org/wiki/Q5073867](https://www.wikidata.org/wiki/Q5073867)  
+
+### alignments:
+ - [Charadros](https://pleiades.stoa.org/places/530829)
 
 
 ## Charax (Q2026601)
@@ -16645,6 +16680,13 @@
 
 ### alignments:
  - [Chersonasos](https://pleiades.stoa.org/places/589744)
+
+
+## Chersonesus (Q638445)
+[https://www.wikidata.org/wiki/Q638445](https://www.wikidata.org/wiki/Q638445)  
+
+### alignments:
+ - [Chersonesos](https://pleiades.stoa.org/places/226564)
 
 
 ## Chervonyi Mayak (Q97306098)
@@ -23759,6 +23801,20 @@
  - [Forum Cassii](https://pleiades.stoa.org/places/413144)
 
 
+## Forum Clodi (Q136340781)
+[https://www.wikidata.org/wiki/Q136340781](https://www.wikidata.org/wiki/Q136340781)  
+
+### alignments:
+ - [Forum Clodi?](https://pleiades.stoa.org/places/383650)
+
+
+## Forum Clodii (Q1439180)
+[https://www.wikidata.org/wiki/Q1439180](https://www.wikidata.org/wiki/Q1439180)  
+
+### alignments:
+ - [Forum Clodii](https://pleiades.stoa.org/places/413145)
+
+
 ## Forum Cornelii (Q3748870)
 [https://www.wikidata.org/wiki/Q3748870](https://www.wikidata.org/wiki/Q3748870)  
 
@@ -24479,6 +24535,13 @@
 
 ### alignments:
  - [Gallinaria (island)](https://pleiades.stoa.org/places/157858)
+
+
+## Gallipoli (Q192860)
+[https://www.wikidata.org/wiki/Q192860](https://www.wikidata.org/wiki/Q192860)  
+
+### alignments:
+ - [Chersonesus](https://pleiades.stoa.org/places/501386)
 
 
 ## Gallo-Roman pillar of Tourraque (Q22939176)
@@ -27283,6 +27346,13 @@
 
 ### alignments:
  - [Heraion](https://pleiades.stoa.org/places/570288)
+
+
+## Heraion of Samos (Q841207)
+[https://www.wikidata.org/wiki/Q841207](https://www.wikidata.org/wiki/Q841207)  
+
+### alignments:
+ - [Heraion](https://pleiades.stoa.org/places/599641)
 
 
 ## Herakleion (Q3785102)
@@ -31304,6 +31374,13 @@
 
 ### alignments:
  - [Veh Ardashir/[Bardasir]/[Govasir]](https://pleiades.stoa.org/places/29802)
+
+
+## Kerman Province (Q165352)
+[https://www.wikidata.org/wiki/Q165352](https://www.wikidata.org/wiki/Q165352)  
+
+### alignments:
+ - [Carmania](https://pleiades.stoa.org/places/29517)
 
 
 ## Keskese (Q4251169)
@@ -38464,6 +38541,13 @@
  - [Kosovska Mitrovica](https://pleiades.stoa.org/places/207219)
 
 
+## Mius (Q1165587)
+[https://www.wikidata.org/wiki/Q1165587](https://www.wikidata.org/wiki/Q1165587)  
+
+### alignments:
+ - [Poritos (river)](https://pleiades.stoa.org/places/825357)
+
+
 ## Moab (Q326304)
 [https://www.wikidata.org/wiki/Q326304](https://www.wikidata.org/wiki/Q326304)  
 
@@ -38589,6 +38673,13 @@
 
 ### alignments:
  - [Mollins](https://pleiades.stoa.org/places/484422068)
+
+
+## Molochna River (Q1513565)
+[https://www.wikidata.org/wiki/Q1513565](https://www.wikidata.org/wiki/Q1513565)  
+
+### alignments:
+ - [Gerros (river)](https://pleiades.stoa.org/places/226603)
 
 
 ## Molosia (Q11937293)
@@ -39319,6 +39410,13 @@
  - [Ainos (mountain)](https://pleiades.stoa.org/places/530788)
 
 
+## Mount Athos (Q130321)
+[https://www.wikidata.org/wiki/Q130321](https://www.wikidata.org/wiki/Q130321)  
+
+### alignments:
+ - [Athos (mountain)](https://pleiades.stoa.org/places/501366)
+
+
 ## Mount Barbaro (Q3321680)
 [https://www.wikidata.org/wiki/Q3321680](https://www.wikidata.org/wiki/Q3321680)  
 
@@ -39919,6 +40017,13 @@
 
 ### alignments:
  - [Mysia (region)](https://pleiades.stoa.org/places/550759)
+
+
+## Mystras (Q19053)
+[https://www.wikidata.org/wiki/Q19053](https://www.wikidata.org/wiki/Q19053)  
+
+### alignments:
+ - [Mystras](https://pleiades.stoa.org/places/410249370)
 
 
 ## Mytistraton (Q6949283)
@@ -43027,6 +43132,13 @@
 
 ### alignments:
  - [Viromagus/Uromago](https://pleiades.stoa.org/places/181227)
+
+
+## Oropos (Q16919469)
+[https://www.wikidata.org/wiki/Q16919469](https://www.wikidata.org/wiki/Q16919469)  
+
+### alignments:
+ - [Voulista Panagia](https://pleiades.stoa.org/places/531024)
 
 
 ## Oropus (Q18073696)
@@ -48371,6 +48483,13 @@
  - [Pyrrichos](https://pleiades.stoa.org/places/570642)
 
 
+## Pythagoreion and Heraion of Samos (Q16363506)
+[https://www.wikidata.org/wiki/Q16363506](https://www.wikidata.org/wiki/Q16363506)  
+
+### alignments:
+ - [Heraion](https://pleiades.stoa.org/places/599641)
+
+
 ## Pythion (Q11889309)
 [https://www.wikidata.org/wiki/Q11889309](https://www.wikidata.org/wiki/Q11889309)  
 
@@ -50894,13 +51013,6 @@
  - [Monte Catalfaro](https://pleiades.stoa.org/places/50391614)
 
 
-## Q133576040
-[https://www.wikidata.org/wiki/Q133576040](https://www.wikidata.org/wiki/Q133576040)  
-
-### alignments:
- - [Selvasecca di Blera](https://pleiades.stoa.org/places/876756581)
-
-
 ## Q13367: Forlì
 [https://www.wikidata.org/wiki/Q13367](https://www.wikidata.org/wiki/Q13367)  
 
@@ -51405,13 +51517,6 @@
  - [Roman Agora of Athens](https://pleiades.stoa.org/places/773761100)
 
 
-## Q1439180: Forum Clodii
-[https://www.wikidata.org/wiki/Q1439180](https://www.wikidata.org/wiki/Q1439180)  
-
-### alignments:
- - [Forum Clodii](https://pleiades.stoa.org/places/413145)
-
-
 ## Q1443132: Kalaureia
 [https://www.wikidata.org/wiki/Q1443132](https://www.wikidata.org/wiki/Q1443132)  
 
@@ -51606,13 +51711,6 @@
 
 ### alignments:
  - [Ulpiana](https://pleiades.stoa.org/places/482027)
-
-
-## Q1513565: Molochna River
-[https://www.wikidata.org/wiki/Q1513565](https://www.wikidata.org/wiki/Q1513565)  
-
-### alignments:
- - [Gerros (river)](https://pleiades.stoa.org/places/226603)
 
 
 ## Q15144539: Torre dei Capocci
@@ -51878,7 +51976,7 @@
 [https://www.wikidata.org/wiki/Q15689549](https://www.wikidata.org/wiki/Q15689549)  
 
 ### alignments:
- - [Charadra](https://pleiades.stoa.org/places/540709)
+ - [Charadra (Phocis)](https://pleiades.stoa.org/places/540709)
 
 
 ## Q1571046: Halieis
@@ -52168,13 +52266,6 @@
  - [Ponte dell'Abbadia](https://pleiades.stoa.org/places/414502)
 
 
-## Q16363506: Pythagoreion and Heraion of Samos
-[https://www.wikidata.org/wiki/Q16363506](https://www.wikidata.org/wiki/Q16363506)  
-
-### alignments:
- - [Heraion](https://pleiades.stoa.org/places/599641)
-
-
 ## Q1646054
 [https://www.wikidata.org/wiki/Q1646054](https://www.wikidata.org/wiki/Q1646054)  
 
@@ -52194,13 +52285,6 @@
 
 ### alignments:
  - [Pythionike monument](https://pleiades.stoa.org/places/621165832)
-
-
-## Q165352: Kerman Province
-[https://www.wikidata.org/wiki/Q165352](https://www.wikidata.org/wiki/Q165352)  
-
-### alignments:
- - [Carmania](https://pleiades.stoa.org/places/29517)
 
 
 ## Q16537613: House of M. Lucretius
@@ -52407,13 +52491,6 @@
  - [Sklavokampos](https://pleiades.stoa.org/places/9547770)
 
 
-## Q16919469: Oropos
-[https://www.wikidata.org/wiki/Q16919469](https://www.wikidata.org/wiki/Q16919469)  
-
-### alignments:
- - [Voulista Panagia](https://pleiades.stoa.org/places/531024)
-
-
 ## Q1691997: Sicilibba
 [https://www.wikidata.org/wiki/Q1691997](https://www.wikidata.org/wiki/Q1691997)  
 
@@ -52566,13 +52643,6 @@
 
 ### alignments:
  - [Su Coddu](https://pleiades.stoa.org/places/973087402)
-
-
-## Q1734044: Carmania Satrapy
-[https://www.wikidata.org/wiki/Q1734044](https://www.wikidata.org/wiki/Q1734044)  
-
-### alignments:
- - [Carmania](https://pleiades.stoa.org/places/29517)
 
 
 ## Q1735341: Castra of Böhming
@@ -53275,13 +53345,6 @@
  - [Cales](https://pleiades.stoa.org/places/413058)
 
 
-## Q19053: Mystras
-[https://www.wikidata.org/wiki/Q19053](https://www.wikidata.org/wiki/Q19053)  
-
-### alignments:
- - [Mystras](https://pleiades.stoa.org/places/410249370)
-
-
 ## Q191082: Aegina
 [https://www.wikidata.org/wiki/Q191082](https://www.wikidata.org/wiki/Q191082)  
 
@@ -53756,13 +53819,6 @@
 
 ### alignments:
  - [Kumidi](https://pleiades.stoa.org/places/10481849)
-
-
-## Q204728: Chalkidiki
-[https://www.wikidata.org/wiki/Q204728](https://www.wikidata.org/wiki/Q204728)  
-
-### alignments:
- - [Chalcidice](https://pleiades.stoa.org/places/491561)
 
 
 ## Q2047396: Palace of Nestor
@@ -59829,13 +59885,6 @@
  - [Rhapta](https://pleiades.stoa.org/places/39414)
 
 
-## Q638445: Chersonesus
-[https://www.wikidata.org/wiki/Q638445](https://www.wikidata.org/wiki/Q638445)  
-
-### alignments:
- - [Chersonesos](https://pleiades.stoa.org/places/226564)
-
-
 ## Q638525: Weißenburg Roman Fort
 [https://www.wikidata.org/wiki/Q638525](https://www.wikidata.org/wiki/Q638525)  
 
@@ -61003,13 +61052,6 @@
 
 ### alignments:
  - [Pyramid of Khentkawes](https://pleiades.stoa.org/places/438874661)
-
-
-## Q841207: Heraion of Samos
-[https://www.wikidata.org/wiki/Q841207](https://www.wikidata.org/wiki/Q841207)  
-
-### alignments:
- - [Heraion](https://pleiades.stoa.org/places/599641)
 
 
 ## Q841388: Lapis Niger
@@ -67931,6 +67973,13 @@
  - [Sellium](https://pleiades.stoa.org/places/256442)
 
 
+## Selvasecca di Blera (Q133576040)
+[https://www.wikidata.org/wiki/Q133576040](https://www.wikidata.org/wiki/Q133576040)  
+
+### alignments:
+ - [Selvasecca di Blera](https://pleiades.stoa.org/places/876756581)
+
+
 ## Selvicciola necropolis (Q133569779)
 [https://www.wikidata.org/wiki/Q133569779](https://www.wikidata.org/wiki/Q133569779)  
 
@@ -71077,6 +71126,13 @@
  - [Tachompso](https://pleiades.stoa.org/places/795866)
 
 
+## Taganrog (Q170513)
+[https://www.wikidata.org/wiki/Q170513](https://www.wikidata.org/wiki/Q170513)  
+
+### alignments:
+ - [Taganrog](https://pleiades.stoa.org/places/825396)
+
+
 ## Tagliamento (Q747929)
 [https://www.wikidata.org/wiki/Q747929](https://www.wikidata.org/wiki/Q747929)  
 
@@ -73871,6 +73927,13 @@
 
 ### alignments:
  - [Simitthu Roman theater](https://pleiades.stoa.org/places/913408588)
+
+
+## Theatre of Chersonesus (Q12078603)
+[https://www.wikidata.org/wiki/Q12078603](https://www.wikidata.org/wiki/Q12078603)  
+
+### alignments:
+ - [Theater of Chersonesos](https://pleiades.stoa.org/places/582360742)
 
 
 ## Theatre of Clunia Sulpicia (Q7777503)
@@ -81442,6 +81505,13 @@
 
 ### alignments:
  - [Xati Scythae](https://pleiades.stoa.org/places/546301139)
+
+
+## Xerias (Q25238207)
+[https://www.wikidata.org/wiki/Q25238207](https://www.wikidata.org/wiki/Q25238207)  
+
+### alignments:
+ - [Charadros (river)](https://pleiades.stoa.org/places/570173)
 
 
 ## Xerilas (Q15145507)
