@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with MANTO
-1557 alignments exist in _Pleiades_ place references as of 2026-11-30. The following list of alignments is grouped by zotkey.
+1560 alignments exist in _Pleiades_ place references as of 2026-12-01. The following list of alignments is grouped by zotkey.
 
 ## 10043139: River Asterion (Argolid)
 [https://resource.manto.unh.edu/10043139](https://resource.manto.unh.edu/10043139)  
@@ -461,7 +461,7 @@
 [https://resource.manto.unh.edu/10126185](https://resource.manto.unh.edu/10126185)  
 
 ### alignments:
- - [Akakesion](https://pleiades.stoa.org/places/573060)
+ - [Akakesion lophon](https://pleiades.stoa.org/places/573060)
  - [Akakesion](https://pleiades.stoa.org/places/573061)
 
 
@@ -3804,6 +3804,13 @@
  - [Palinurus (promontory)](https://pleiades.stoa.org/places/452399)
 
 
+## 11300405: Chone (Italy)
+[https://resource.manto.unh.edu/11300405](https://resource.manto.unh.edu/11300405)  
+
+### alignments:
+ - [Chone](https://pleiades.stoa.org/places/456049)
+
+
 ## 11300409: Aigesta (Sicily)
 [https://resource.manto.unh.edu/11300409](https://resource.manto.unh.edu/11300409)  
 
@@ -4819,6 +4826,13 @@
  - [Chaa?](https://pleiades.stoa.org/places/570170)
 
 
+## 11308428: Epitalion (Elis)
+[https://resource.manto.unh.edu/11308428](https://resource.manto.unh.edu/11308428)  
+
+### alignments:
+ - [Epitalion](https://pleiades.stoa.org/places/570231)
+
+
 ## 11308433: Cyparissia (Elis)
 [https://resource.manto.unh.edu/11308433](https://resource.manto.unh.edu/11308433)  
 
@@ -5210,6 +5224,13 @@
 
 ### alignments:
  - [Limia (river)](https://pleiades.stoa.org/places/236518)
+
+
+## 11310563: Chios (city)
+[https://resource.manto.unh.edu/11310563](https://resource.manto.unh.edu/11310563)  
+
+### alignments:
+ - [Chios (settlement)](https://pleiades.stoa.org/places/550496)
 
 
 ## 11310904: Campania (Italy)

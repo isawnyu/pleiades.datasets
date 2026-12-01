@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with Paus. (Spiro: Perseus)
-585 alignments exist in _Pleiades_ place references as of 2026-11-30. The following list of alignments is grouped by zotkey.
+585 alignments exist in _Pleiades_ place references as of 2026-12-01. The following list of alignments is grouped by zotkey.
 
 ## 1.1.2
 [http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:1.1.2](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:1.1.2)  
@@ -365,7 +365,7 @@
 ### alignments:
  - [Achelous (river)](https://pleiades.stoa.org/places/554173)
  - [Aidoneus (river)](https://pleiades.stoa.org/places/550416)
- - [Akakesion](https://pleiades.stoa.org/places/573060)
+ - [Akakesion lophon](https://pleiades.stoa.org/places/573060)
  - [Alkimedon](https://pleiades.stoa.org/places/573073)
  - [Amnisos](https://pleiades.stoa.org/places/524143100)
  - [Antikyra](https://pleiades.stoa.org/places/540642)
@@ -3735,7 +3735,7 @@
 [http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:8.36.9](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:8.36.9)  
 
 ### alignments:
- - [Akakesion](https://pleiades.stoa.org/places/573060)
+ - [Akakesion lophon](https://pleiades.stoa.org/places/573060)
  - [Dasea(i)](https://pleiades.stoa.org/places/570188)
  - [Makareia](https://pleiades.stoa.org/places/570452)
 

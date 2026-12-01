@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with TM
-5214 alignments exist in _Pleiades_ place references as of 2026-11-30. The following list of alignments is grouped by zotkey.
+5214 alignments exist in _Pleiades_ place references as of 2026-12-01. The following list of alignments is grouped by zotkey.
 
 ## 
 []()  

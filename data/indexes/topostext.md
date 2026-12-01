@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with ToposText
-5233 alignments exist in _Pleiades_ place references as of 2026-11-30. The following list of alignments is grouped by zotkey.
+5233 alignments exist in _Pleiades_ place references as of 2026-12-01. The following list of alignments is grouped by zotkey.
 
 ## 000000GEly
 [https://topostext.org/place/000000GEly](https://topostext.org/place/000000GEly)  
@@ -1786,7 +1786,7 @@
 [https://topostext.org/place/368228UAkk](https://topostext.org/place/368228UAkk)  
 
 ### alignments:
- - [Akakesion](https://pleiades.stoa.org/places/573060)
+ - [Akakesion lophon](https://pleiades.stoa.org/places/573060)
  - [Akakesion](https://pleiades.stoa.org/places/573061)
 
 

@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with Wikidata
-11774 alignments exist in _Pleiades_ place references as of 2026-11-30. The following list of alignments is grouped by zotkey.
+11778 alignments exist in _Pleiades_ place references as of 2026-12-01. The following list of alignments is grouped by zotkey.
 
 ## 'Adhaim (Q9143945)
 [https://www.wikidata.org/wiki/Q9143945](https://www.wikidata.org/wiki/Q9143945)  
@@ -481,7 +481,7 @@
 [https://www.wikidata.org/wiki/Q48781557](https://www.wikidata.org/wiki/Q48781557)  
 
 ### alignments:
- - [Akakesion](https://pleiades.stoa.org/places/573060)
+ - [Akakesion lophon](https://pleiades.stoa.org/places/573060)
  - [Akakesion](https://pleiades.stoa.org/places/573061)
 
 
@@ -2894,6 +2894,13 @@
 
 ### alignments:
  - [Alipheira](https://pleiades.stoa.org/places/570065)
+
+
+## Alitzheim (Q1462510)
+[https://www.wikidata.org/wiki/Q1462510](https://www.wikidata.org/wiki/Q1462510)  
+
+### alignments:
+ - [Alitzheim](https://pleiades.stoa.org/places/118556)
 
 
 ## Alkyonides Gulf (Q3561967)
@@ -16822,6 +16829,13 @@
  - [Chil Zena](https://pleiades.stoa.org/places/787408099)
 
 
+## Chios (Q56399450)
+[https://www.wikidata.org/wiki/Q56399450](https://www.wikidata.org/wiki/Q56399450)  
+
+### alignments:
+ - [Chios (settlement)](https://pleiades.stoa.org/places/550496)
+
+
 ## Chirchiq (Q1961081)
 [https://www.wikidata.org/wiki/Q1961081](https://www.wikidata.org/wiki/Q1961081)  
 
@@ -16869,6 +16883,13 @@
 
 ### alignments:
  - [Hacımusalar Höyük](https://pleiades.stoa.org/places/638803)
+
+
+## Chones (Q137806484)
+[https://www.wikidata.org/wiki/Q137806484](https://www.wikidata.org/wiki/Q137806484)  
+
+### alignments:
+ - [Chones](https://pleiades.stoa.org/places/442544)
 
 
 ## Choragic Monument of Lysicrates (Q1160691)
@@ -22321,6 +22342,13 @@
 
 ### alignments:
  - [Palaia Epeiros](https://pleiades.stoa.org/places/1001898)
+
+
+## Epitalion (Q16562607)
+[https://www.wikidata.org/wiki/Q16562607](https://www.wikidata.org/wiki/Q16562607)  
+
+### alignments:
+ - [Epitalion](https://pleiades.stoa.org/places/570231)
 
 
 ## Epizephyrian Locri (Q3836325)
@@ -56591,13 +56619,6 @@
  - [Diavolino II tomb](https://pleiades.stoa.org/places/569089650)
 
 
-## Q3542041: Tumulus of Poggio Gaiella
-[https://www.wikidata.org/wiki/Q3542041](https://www.wikidata.org/wiki/Q3542041)  
-
-### alignments:
- - [Poggio Gaiella](https://pleiades.stoa.org/places/803914505)
-
-
 ## Q35484: Medina
 [https://www.wikidata.org/wiki/Q35484](https://www.wikidata.org/wiki/Q35484)  
 
@@ -77414,6 +77435,13 @@
 
 ### alignments:
  - [Pietrera tomb](https://pleiades.stoa.org/places/336528878)
+
+
+## Tumulus of Poggio Gaiella (Q3542041)
+[https://www.wikidata.org/wiki/Q3542041](https://www.wikidata.org/wiki/Q3542041)  
+
+### alignments:
+ - [Poggio Gaiella](https://pleiades.stoa.org/places/803914505)
 
 
 ## Tumulus of the Plataeans (Q111512673)
