@@ -127,13 +127,18 @@
                 "description": "Location based on OpenStreetMap",
                 "link": "https://pleiades.stoa.org/places/34993620/osm-location-of-the-le-cimetiare-da-c-saffecta-c",
                 "location_precision": "precise",
-                "snippet": "Unknown",
-                "title": "OSM Location of the \"le cimetière désaffecté entourant l'église\""
+                "snippet": "Cemetery",
+                "title": "OSM location of the \"le cimetière désaffecté entourant l'église\""
             },
             "type": "Feature"
         }
     ],
     "history": [
+        {
+            "comment": "update references",
+            "modified": "2026-12-02T03:25:38Z",
+            "modifiedBy": "jbecker"
+        },
         {
             "action": "Publish externally",
             "modified": "2021-04-08T17:46:21Z",
@@ -195,7 +200,14 @@
             "associationCertainty": "certain",
             "associationCertaintyURI": "https://pleiades.stoa.org/vocabularies/association-certainty/certain",
             "attestations": [],
-            "contributors": [],
+            "contributors": [
+                {
+                    "homepage": null,
+                    "name": "Jeffrey Becker",
+                    "uri": "https://pleiades.stoa.org/author/jbecker",
+                    "username": "jbecker"
+                }
+            ],
             "created": "2021-04-08T17:31:59Z",
             "creators": [
                 {
@@ -208,8 +220,12 @@
             "description": "Location based on OpenStreetMap",
             "details": "",
             "end": null,
-            "featureType": [],
-            "featureTypeURI": [],
+            "featureType": [
+                "cemetery"
+            ],
+            "featureTypeURI": [
+                "https://pleiades.stoa.org/vocabularies/place-types/cemetery"
+            ],
             "geometry": {
                 "coordinates": [
                     [
@@ -305,6 +321,16 @@
             },
             "history": [
                 {
+                    "comment": "correct osm reference",
+                    "modified": "2026-12-02T03:24:13Z",
+                    "modifiedBy": "jbecker"
+                },
+                {
+                    "comment": "Reimported full way geometry and updated provenance",
+                    "modified": "2026-12-02T03:23:40Z",
+                    "modifiedBy": "jbecker"
+                },
+                {
                     "action": "Publish externally",
                     "modified": "2021-04-08T17:46:21Z",
                     "modifiedBy": "thomase"
@@ -334,16 +360,18 @@
             "locationType": [
                 "relocated_modern"
             ],
-            "locationTypeURI": [],
+            "locationTypeURI": [
+                "https://pleiades.stoa.org/vocabularies/place-types/cemetery"
+            ],
             "provenance": "OpenStreetMap (Way 895056597, version 1, osm:changeset=97464713, 2021-01-13T21:20:05Z)",
             "references": [
                 {
                     "accessURI": "https://www.openstreetmap.org/browse/way/895056597",
                     "alternateURI": "",
-                    "bibliographicURI": "",
+                    "bibliographicURI": "https://www.zotero.org/groups/pleiades/items/BA93AHVQ",
                     "citationDetail": "Way 895056597",
                     "citationTypeURI": "http://purl.org/spar/cito/citesAsDataSource",
-                    "formattedCitation": "osm:way=895056597",
+                    "formattedCitation": "<div class=\"csl-entry\"><i>OpenStreetMap</i>. OpenStreetMap Foundation, 2004. http://www.openstreetmap.org/.</div>",
                     "otherIdentifier": "",
                     "shortTitle": "OSM",
                     "type": "citesAsDataSource"
@@ -351,17 +379,19 @@
             ],
             "review_state": "published",
             "start": null,
-            "title": "OSM Location of the \"le cimetière désaffecté entourant l'église\"",
+            "title": "OSM location of the \"le cimetière désaffecté entourant l'église\"",
             "uri": "https://pleiades.stoa.org/places/34993620/osm-location-of-the-le-cimetiare-da-c-saffecta-c"
         }
     ],
     "names": [],
     "placeTypeURIs": [
         "https://pleiades.stoa.org/vocabularies/place-types/monument",
+        "https://pleiades.stoa.org/vocabularies/place-types/cemetery",
         "https://pleiades.stoa.org/vocabularies/place-types/milestone"
     ],
     "placeTypes": [
         "monument",
+        "cemetery",
         "milestone"
     ],
     "provenance": "Pleiades",
@@ -369,10 +399,10 @@
         {
             "accessURI": "https://fr.wikipedia.org/wiki/Borne_milliaire_d'Arras-sur-Rh%C3%B4ne",
             "alternateURI": "",
-            "bibliographicURI": "https://www.zotero.org/groups/2533/pleiades/items/itemKey/B4HPCZIK",
+            "bibliographicURI": "https://www.zotero.org/groups/pleiades/items/B4HPCZIK",
             "citationDetail": "Borne milliaire d'Arras-sur-Rhône",
             "citationTypeURI": "http://purl.org/spar/cito/seeFurther",
-            "formattedCitation": "Wikipédia: L’encyclopédie libre que chacun peut améliorer (2001-), Borne milliaire d'Arras-sur-Rhône.",
+            "formattedCitation": "<div class=\"csl-entry\"><i>Wikipédia: L’encyclopédie libre que chacun peut améliorer</i>. Wikimedia Foundation, 2001. https://fr.wikipedia.org.</div>",
             "otherIdentifier": " ",
             "shortTitle": "Wikipedia (French)",
             "type": "seeFurther"
@@ -391,10 +421,10 @@
         {
             "accessURI": "https://www.pop.culture.gouv.fr/notice/merimee/PA00116628",
             "alternateURI": "",
-            "bibliographicURI": "https://www.zotero.org/groups/pleiades/items/QVQGNGCK",
+            "bibliographicURI": "https://www.zotero.org/groups/pleiades/items/7IVDF5KI",
             "citationDetail": "PA00116628: Borne milliaire",
             "citationTypeURI": "http://purl.org/spar/cito/seeFurther",
-            "formattedCitation": "<div class=\"csl-entry\">Ministère de la Culture. “Plateforme Ouverte Du Patrimoine.” Accessed April 8, 2021. https://www.pop.culture.gouv.fr/.</div>",
+            "formattedCitation": "<div class=\"csl-entry\"><i>POP: Plateforme Ouverte Du Patrimoine</i>. Paris: Ministère de la Culture, 2019. https://pop.culture.gouv.fr/.</div>",
             "otherIdentifier": "",
             "shortTitle": "POP",
             "type": "seeFurther"
