@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with TM
-5214 alignments exist in _Pleiades_ place references as of 2026-12-01. The following list of alignments is grouped by zotkey.
+5214 alignments exist in _Pleiades_ place references as of 2026-12-02. The following list of alignments is grouped by zotkey.
 
 ## 
 []()  
@@ -26586,7 +26586,7 @@
 [http://www.trismegistos.org/place/4187](http://www.trismegistos.org/place/4187)  
 
 ### alignments:
- - [(H)Emesa](https://pleiades.stoa.org/places/668261)
+ - [Εmesa](https://pleiades.stoa.org/places/668261)
 
 
 ## GEO ID 41930: Praetorium Laverianum

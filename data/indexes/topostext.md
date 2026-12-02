@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with ToposText
-5233 alignments exist in _Pleiades_ place references as of 2026-12-01. The following list of alignments is grouped by zotkey.
+5233 alignments exist in _Pleiades_ place references as of 2026-12-02. The following list of alignments is grouped by zotkey.
 
 ## 000000GEly
 [https://topostext.org/place/000000GEly](https://topostext.org/place/000000GEly)  
@@ -11232,7 +11232,7 @@
 [https://topostext.org/place/347367UEme](https://topostext.org/place/347367UEme)  
 
 ### alignments:
- - [(H)Emesa](https://pleiades.stoa.org/places/668261)
+ - [Εmesa](https://pleiades.stoa.org/places/668261)
 
 
 ## Emmaus/Nicopolis (Palestine)

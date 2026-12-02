@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with Wikidata
-11778 alignments exist in _Pleiades_ place references as of 2026-12-01. The following list of alignments is grouped by zotkey.
+11778 alignments exist in _Pleiades_ place references as of 2026-12-02. The following list of alignments is grouped by zotkey.
 
 ## 'Adhaim (Q9143945)
 [https://www.wikidata.org/wiki/Q9143945](https://www.wikidata.org/wiki/Q9143945)  
@@ -22103,7 +22103,7 @@
 [https://www.wikidata.org/wiki/Q2548027](https://www.wikidata.org/wiki/Q2548027)  
 
 ### alignments:
- - [(H)Emesa](https://pleiades.stoa.org/places/668261)
+ - [Εmesa](https://pleiades.stoa.org/places/668261)
 
 
 ## Emilia (Q1135779)
@@ -36768,6 +36768,13 @@
  - [Gasr Doga](https://pleiades.stoa.org/places/344364)
 
 
+## Mausoleum of Glanum (Q3301847)
+[https://www.wikidata.org/wiki/Q3301847](https://www.wikidata.org/wiki/Q3301847)  
+
+### alignments:
+ - [Mausoleum of the Julii](https://pleiades.stoa.org/places/342732941)
+
+
 ## Mausoleum of Lucilius Paetus (Q27808180)
 [https://www.wikidata.org/wiki/Q27808180](https://www.wikidata.org/wiki/Q27808180)  
 
@@ -47090,6 +47097,13 @@
  - [Porte d'Auguste of Nemausus](https://pleiades.stoa.org/places/241034493)
 
 
+## Porta Capena (Q1632777)
+[https://www.wikidata.org/wiki/Q1632777](https://www.wikidata.org/wiki/Q1632777)  
+
+### alignments:
+ - [Porta Capena](https://pleiades.stoa.org/places/27164982)
+
+
 ## Porta Collina (Q2104863)
 [https://www.wikidata.org/wiki/Q2104863](https://www.wikidata.org/wiki/Q2104863)  
 
@@ -50599,13 +50613,6 @@
  - [Kilikiai Pylai](https://pleiades.stoa.org/places/648670)
 
 
-## Q12901765: Regio V Esquiliae
-[https://www.wikidata.org/wiki/Q12901765](https://www.wikidata.org/wiki/Q12901765)  
-
-### alignments:
- - [Regio V (Esquiliae)](https://pleiades.stoa.org/places/406470991)
-
-
 ## Q1301011: Ehulhul
 [https://www.wikidata.org/wiki/Q1301011](https://www.wikidata.org/wiki/Q1301011)  
 
@@ -52250,13 +52257,6 @@
 
 ### alignments:
  - [Gyroulas](https://pleiades.stoa.org/places/599631)
-
-
-## Q1632777: Porta Capena
-[https://www.wikidata.org/wiki/Q1632777](https://www.wikidata.org/wiki/Q1632777)  
-
-### alignments:
- - [Porta Capena](https://pleiades.stoa.org/places/27164982)
 
 
 ## Q16328216: Sanctuary of Apollo Hylates
@@ -54516,13 +54516,6 @@
  - [Royat Roman Baths](https://pleiades.stoa.org/places/918427409)
 
 
-## Q22939035: Tour de Biran
-[https://www.wikidata.org/wiki/Q22939035](https://www.wikidata.org/wiki/Q22939035)  
-
-### alignments:
- - [Tour de Biran](https://pleiades.stoa.org/places/123268647)
-
-
 ## Q22951105
 [https://www.wikidata.org/wiki/Q22951105](https://www.wikidata.org/wiki/Q22951105)  
 
@@ -56191,13 +56184,6 @@
  - [Ilicitanus Sinus](https://pleiades.stoa.org/places/265923)
 
 
-## Q3301847: Mausoleum of Glanum
-[https://www.wikidata.org/wiki/Q3301847](https://www.wikidata.org/wiki/Q3301847)  
-
-### alignments:
- - [Mausoleum of the Julii](https://pleiades.stoa.org/places/342732941)
-
-
 ## Q3303127: Mazices
 [https://www.wikidata.org/wiki/Q3303127](https://www.wikidata.org/wiki/Q3303127)  
 
@@ -56603,13 +56589,6 @@
 
 ### alignments:
  - [tribus Stellatina](https://pleiades.stoa.org/places/580975875)
-
-
-## Q3542034: Tumuli of Tusson
-[https://www.wikidata.org/wiki/Q3542034](https://www.wikidata.org/wiki/Q3542034)  
-
-### alignments:
- - [Tusson tumuli](https://pleiades.stoa.org/places/47784683)
 
 
 ## Q3542035: Diavolino II tomb
@@ -62515,6 +62494,13 @@
 
 ### alignments:
  - [Regio IX (Circus Flaminius)](https://pleiades.stoa.org/places/936873471)
+
+
+## Regio V Esquiliae (Q12901765)
+[https://www.wikidata.org/wiki/Q12901765](https://www.wikidata.org/wiki/Q12901765)  
+
+### alignments:
+ - [Regio V (Esquiliae)](https://pleiades.stoa.org/places/406470991)
 
 
 ## Regio V Picenum (Q510990)
@@ -76198,6 +76184,13 @@
  - [Toumba Apsalou (Pella)](https://pleiades.stoa.org/places/781836776)
 
 
+## Tour de Biran (Q22939035)
+[https://www.wikidata.org/wiki/Q22939035](https://www.wikidata.org/wiki/Q22939035)  
+
+### alignments:
+ - [Tour de Biran](https://pleiades.stoa.org/places/123268647)
+
+
 ## Tour de Grisset (Q3533349)
 [https://www.wikidata.org/wiki/Q3533349](https://www.wikidata.org/wiki/Q3533349)  
 
@@ -77344,6 +77337,13 @@
 
 ### alignments:
  - [Nydri](https://pleiades.stoa.org/places/531014)
+
+
+## Tumuli of Tusson (Q3542034)
+[https://www.wikidata.org/wiki/Q3542034](https://www.wikidata.org/wiki/Q3542034)  
+
+### alignments:
+ - [Tusson tumuli](https://pleiades.stoa.org/places/47784683)
 
 
 ## Tumulo del Principe etrusco (Q4000423)
