@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with Wikidata
-11778 alignments exist in _Pleiades_ place references as of 2026-12-02. The following list of alignments is grouped by zotkey.
+11783 alignments exist in _Pleiades_ place references as of 2026-12-03. The following list of alignments is grouped by zotkey.
 
 ## 'Adhaim (Q9143945)
 [https://www.wikidata.org/wiki/Q9143945](https://www.wikidata.org/wiki/Q9143945)  
@@ -15093,6 +15093,13 @@
  - [Quintana](https://pleiades.stoa.org/places/118919)
 
 
+## Castra Servilia (Q5757857)
+[https://www.wikidata.org/wiki/Q5757857](https://www.wikidata.org/wiki/Q5757857)  
+
+### alignments:
+ - [Castra Servilia](https://pleiades.stoa.org/places/260528)
+
+
 ## Castra Traiana (Q5050707)
 [https://www.wikidata.org/wiki/Q5050707](https://www.wikidata.org/wiki/Q5050707)  
 
@@ -15847,6 +15854,13 @@
 
 ### alignments:
  - [Caucasus (mountain range)](https://pleiades.stoa.org/places/863766)
+
+
+## Cauci (Q1257135)
+[https://www.wikidata.org/wiki/Q1257135](https://www.wikidata.org/wiki/Q1257135)  
+
+### alignments:
+ - [Kaukoi](https://pleiades.stoa.org/places/20508)
 
 
 ## Caudini (Q2555710)
@@ -17864,6 +17878,13 @@
 
 ### alignments:
  - [Coelbren Roman auxiliary fort](https://pleiades.stoa.org/places/219618094)
+
+
+## Coele-Syria (Q1123749)
+[https://www.wikidata.org/wiki/Q1123749](https://www.wikidata.org/wiki/Q1123749)  
+
+### alignments:
+ - [Coele Syria](https://pleiades.stoa.org/places/678096)
 
 
 ## Coesike West Roman temporary camps 1 and 2 (Q17650343)
@@ -26863,6 +26884,13 @@
 
 ### alignments:
  - [Harpagion](https://pleiades.stoa.org/places/511264)
+
+
+## Harpasa (Q19284957)
+[https://www.wikidata.org/wiki/Q19284957](https://www.wikidata.org/wiki/Q19284957)  
+
+### alignments:
+ - [Harpasa](https://pleiades.stoa.org/places/599637)
 
 
 ## Harpina (Q5663572)
@@ -55378,13 +55406,6 @@
  - [Villa San Marco](https://pleiades.stoa.org/places/688325943)
 
 
-## Q28001156: Roman theatre of Helvia Recina
-[https://www.wikidata.org/wiki/Q28001156](https://www.wikidata.org/wiki/Q28001156)  
-
-### alignments:
- - [Roman theater at Helvia Ricina](https://pleiades.stoa.org/places/500688552)
-
-
 ## Q28001166: Ancient Roman Theatre of Teano
 [https://www.wikidata.org/wiki/Q28001166](https://www.wikidata.org/wiki/Q28001166)  
 
@@ -57886,13 +57907,6 @@
 
 ### alignments:
  - [Tell Yassir](https://pleiades.stoa.org/places/656796826)
-
-
-## Q42853237: Tadinae
-[https://www.wikidata.org/wiki/Q42853237](https://www.wikidata.org/wiki/Q42853237)  
-
-### alignments:
- - [Tadinae](https://pleiades.stoa.org/places/413330)
 
 
 ## Q42884454
@@ -64378,6 +64392,13 @@
 
 ### alignments:
  - [Roman theater at Iguvium](https://pleiades.stoa.org/places/418202453)
+
+
+## Roman theatre of Helvia Recina (Q28001156)
+[https://www.wikidata.org/wiki/Q28001156](https://www.wikidata.org/wiki/Q28001156)  
+
+### alignments:
+ - [Roman theater at Helvia Ricina](https://pleiades.stoa.org/places/500688552)
 
 
 ## Roman Theatre of Italica (Q11704271)
@@ -71133,6 +71154,13 @@
  - [Tachompso](https://pleiades.stoa.org/places/795866)
 
 
+## Tadinae (Q42853237)
+[https://www.wikidata.org/wiki/Q42853237](https://www.wikidata.org/wiki/Q42853237)  
+
+### alignments:
+ - [Tadinae](https://pleiades.stoa.org/places/413330)
+
+
 ## Taganrog (Q170513)
 [https://www.wikidata.org/wiki/Q170513](https://www.wikidata.org/wiki/Q170513)  
 
@@ -77526,6 +77554,13 @@
 
 ### alignments:
  - [Turduli](https://pleiades.stoa.org/places/256489)
+
+
+## Turduli Veteres (Q7854819)
+[https://www.wikidata.org/wiki/Q7854819](https://www.wikidata.org/wiki/Q7854819)  
+
+### alignments:
+ - [Turduli Veteres](https://pleiades.stoa.org/places/236695)
 
 
 ## Turia (Q20118)

@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with TM
-5214 alignments exist in _Pleiades_ place references as of 2026-12-02. The following list of alignments is grouped by zotkey.
+5216 alignments exist in _Pleiades_ place references as of 2026-12-03. The following list of alignments is grouped by zotkey.
 
 ## 
 []()  
@@ -127,6 +127,13 @@
 
 ### alignments:
  - [Eleusis](https://pleiades.stoa.org/places/579920)
+
+
+## Geo 10522: Pohe (Kom Buha)
+[https://www.trismegistos.org/place/10522](https://www.trismegistos.org/place/10522)  
+
+### alignments:
+ - [Pohe](https://pleiades.stoa.org/places/756624)
 
 
 ## Geo 10710: Ionia
@@ -11589,10 +11596,11 @@
  - [Coele Syria](https://pleiades.stoa.org/places/678096)
 
 
-## GEO ID 2211
+## GEO ID 2211: Syria
 [https://www.trismegistos.org/place/2211](https://www.trismegistos.org/place/2211)  
 
 ### alignments:
+ - [Syria (Roman imperial province)](https://pleiades.stoa.org/places/981550)
  - [Syria](https://pleiades.stoa.org/places/1306)
 
 
@@ -14367,6 +14375,13 @@
 
 ### alignments:
  - [To-Bener](https://pleiades.stoa.org/places/668288956)
+
+
+## GEO ID 27670
+[http://www.trismegistos.org/place/27670](http://www.trismegistos.org/place/27670)  
+
+### alignments:
+ - [Tude/Castellum Tyde](https://pleiades.stoa.org/places/236692)
 
 
 ## GEO ID 27676: Iamo (Ciudadela)

@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with ToposText
-5233 alignments exist in _Pleiades_ place references as of 2026-12-02. The following list of alignments is grouped by zotkey.
+5236 alignments exist in _Pleiades_ place references as of 2026-12-03. The following list of alignments is grouped by zotkey.
 
 ## 000000GEly
 [https://topostext.org/place/000000GEly](https://topostext.org/place/000000GEly)  
@@ -7897,6 +7897,13 @@
  - [Castra Iarba](https://pleiades.stoa.org/places/501384)
 
 
+## Castra Servilia (Iberia)
+[https://topostext.org/place/395-63UCse](https://topostext.org/place/395-63UCse)  
+
+### alignments:
+ - [Castra Servilia](https://pleiades.stoa.org/places/260528)
+
+
 ## Castrimoenium (Italy) 1 Marino
 [https://topostext.org/place/418127UCas](https://topostext.org/place/418127UCas)  
 
@@ -12916,6 +12923,13 @@
 
 ### alignments:
  - [(Col. Iulia Aug. Felix) Germa](https://pleiades.stoa.org/places/609351)
+
+
+## Germania
+[https://topostext.org/place/500083RGer](https://topostext.org/place/500083RGer)  
+
+### alignments:
+ - [Germania](https://pleiades.stoa.org/places/20468)
 
 
 ## Germanikeia (Commagene)
@@ -28352,6 +28366,13 @@
 
 ### alignments:
  - [Pontikokastro](https://pleiades.stoa.org/places/599897)
+
+
+## Pontine Marshes (Rome)
+[https://topostext.org/place/415129RPon](https://topostext.org/place/415129RPon)  
+
+### alignments:
+ - [Pomptinae Paludes](https://pleiades.stoa.org/places/433033)
 
 
 ## Pontinos hill (Argolid) 2 Lerna - Ποντίνος
