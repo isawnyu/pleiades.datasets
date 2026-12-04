@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with Wikidata
-11783 alignments exist in _Pleiades_ place references as of 2026-12-03. The following list of alignments is grouped by zotkey.
+11788 alignments exist in _Pleiades_ place references as of 2026-12-04. The following list of alignments is grouped by zotkey.
 
 ## 'Adhaim (Q9143945)
 [https://www.wikidata.org/wiki/Q9143945](https://www.wikidata.org/wiki/Q9143945)  
@@ -22743,6 +22743,13 @@
  - [Euhydrion](https://pleiades.stoa.org/places/540781)
 
 
+## Eulepa (Q85759772)
+[https://www.wikidata.org/wiki/Q85759772](https://www.wikidata.org/wiki/Q85759772)  
+
+### alignments:
+ - [Eulepa](https://pleiades.stoa.org/places/628974)
+
+
 ## Eume River (Q14551)
 [https://www.wikidata.org/wiki/Q14551](https://www.wikidata.org/wiki/Q14551)  
 
@@ -25631,6 +25638,13 @@
 
 ### alignments:
  - [Gothiscandza](https://pleiades.stoa.org/places/20473)
+
+
+## Gourimadi Prehistoric Settlement (Q142374538)
+[https://www.wikidata.org/wiki/Q142374538](https://www.wikidata.org/wiki/Q142374538)  
+
+### alignments:
+ - [Gourimadi Prehistoric Settlement](https://pleiades.stoa.org/places/941807582)
 
 
 ## Gournay-sur-Aronde (Q289156)
@@ -62223,6 +62237,13 @@
  - [Rammersweier](https://pleiades.stoa.org/places/118924)
 
 
+## Ramnes (Q2374891)
+[https://www.wikidata.org/wiki/Q2374891](https://www.wikidata.org/wiki/Q2374891)  
+
+### alignments:
+ - [tribus Ramnes](https://pleiades.stoa.org/places/531536067)
+
+
 ## Rantidi (Q22985795)
 [https://www.wikidata.org/wiki/Q22985795](https://www.wikidata.org/wiki/Q22985795)  
 
@@ -77129,6 +77150,13 @@
  - [Troikon Oros](https://pleiades.stoa.org/places/737096)
 
 
+## Tromentina (Q3538812)
+[https://www.wikidata.org/wiki/Q3538812](https://www.wikidata.org/wiki/Q3538812)  
+
+### alignments:
+ - [tribus Tromentina](https://pleiades.stoa.org/places/557821256)
+
+
 ## Troneia (Q17563248)
 [https://www.wikidata.org/wiki/Q17563248](https://www.wikidata.org/wiki/Q17563248)  
 
@@ -80538,6 +80566,13 @@
 
 ### alignments:
  - [Vimitellari](https://pleiades.stoa.org/places/438885)
+
+
+## Vindalum (Q1853576)
+[https://www.wikidata.org/wiki/Q1853576](https://www.wikidata.org/wiki/Q1853576)  
+
+### alignments:
+ - [Vindalium?](https://pleiades.stoa.org/places/148236)
 
 
 ## Vindobona (Q871525)

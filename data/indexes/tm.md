@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with TM
-5216 alignments exist in _Pleiades_ place references as of 2026-12-03. The following list of alignments is grouped by zotkey.
+5220 alignments exist in _Pleiades_ place references as of 2026-12-04. The following list of alignments is grouped by zotkey.
 
 ## 
 []()  
@@ -12241,6 +12241,13 @@
  - [Condate](https://pleiades.stoa.org/places/138304)
 
 
+## GEO ID 22972
+[http://www.trismegistos.org/place/22972](http://www.trismegistos.org/place/22972)  
+
+### alignments:
+ - [Cosa](https://pleiades.stoa.org/places/246360)
+
+
 ## GEO ID 23065: Anderitum (Javols)
 [http://www.trismegistos.org/place/23065](http://www.trismegistos.org/place/23065)  
 
@@ -13150,6 +13157,13 @@
 
 ### alignments:
  - [Zacynthus (island)](https://pleiades.stoa.org/places/531155)
+
+
+## GEO ID 2512
+[http://www.trismegistos.org/place/2512](http://www.trismegistos.org/place/2512)  
+
+### alignments:
+ - [Enteiis](https://pleiades.stoa.org/places/741460)
 
 
 ## GEO ID 25149
@@ -35096,6 +35110,13 @@
  - [tribus Stellatina](https://pleiades.stoa.org/places/580975875)
 
 
+## GEO ID 7240
+[http://www.trismegistos.org/place/7240](http://www.trismegistos.org/place/7240)  
+
+### alignments:
+ - [tribus Tromentina](https://pleiades.stoa.org/places/557821256)
+
+
 ## GEO ID 7241: Sabatina
 [https://www.trismegistos.org/place/7241](https://www.trismegistos.org/place/7241)  
 
@@ -35319,6 +35340,13 @@
 
 ### alignments:
  - [Tchonemyris](https://pleiades.stoa.org/places/776228)
+
+
+## GEO ID 777
+[http://www.trismegistos.org/place/777](http://www.trismegistos.org/place/777)  
+
+### alignments:
+ - [Herakleidou](https://pleiades.stoa.org/places/741468)
 
 
 ## GEO ID 7796: Utica (Henchir Bou Chateur)

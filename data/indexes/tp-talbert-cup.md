@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with TP (Talbert: CUP)
-2415 alignments exist in _Pleiades_ place references as of 2026-12-03. The following list of alignments is grouped by zotkey.
+2416 alignments exist in _Pleiades_ place references as of 2026-12-04. The following list of alignments is grouped by zotkey.
 
 ## 10A1 (Talbert 2448)
 [http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace2448.html](http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace2448.html)  
@@ -2757,6 +2757,13 @@
 
 ### alignments:
  - [Lactora](https://pleiades.stoa.org/places/246459)
+
+
+## 1B2 (Talbert 759)
+[http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace759.html](http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace759.html)  
+
+### alignments:
+ - [Cosa](https://pleiades.stoa.org/places/246360)
 
 
 ## 1B2 (Talbert 760)

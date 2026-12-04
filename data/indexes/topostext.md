@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with ToposText
-5236 alignments exist in _Pleiades_ place references as of 2026-12-03. The following list of alignments is grouped by zotkey.
+5241 alignments exist in _Pleiades_ place references as of 2026-12-04. The following list of alignments is grouped by zotkey.
 
 ## 000000GEly
 [https://topostext.org/place/000000GEly](https://topostext.org/place/000000GEly)  
@@ -8745,6 +8745,13 @@
  - [Cloaca Maxima](https://pleiades.stoa.org/places/867802692)
 
 
+## Clunia Sulpicia Col. (Iberia)
+[https://topostext.org/place/418000UCol](https://topostext.org/place/418000UCol)  
+
+### alignments:
+ - [Col. Clunia (Sulpicia)](https://pleiades.stoa.org/places/246345)
+
+
 ## Clusium (Etruria)
 [https://topostext.org/place/430119UClu](https://topostext.org/place/430119UClu)  
 
@@ -12189,6 +12196,13 @@
  - [Fidenae](https://pleiades.stoa.org/places/422923)
 
 
+## Fidentia (Cisalpina)
+[https://topostext.org/place/449101UFid](https://topostext.org/place/449101UFid)  
+
+### alignments:
+ - [Fidentia](https://pleiades.stoa.org/places/383648)
+
+
 ## Filani Aphrodite sanct. (Cyprus)  Filani-Petaloudia
 [https://topostext.org/place/350332SAph](https://topostext.org/place/350332SAph)  
 
@@ -12762,6 +12776,13 @@
 
 ### alignments:
  - [Gaurion](https://pleiades.stoa.org/places/589791)
+
+
+## Gaurus (Italia)
+[https://topostext.org/place/408141LBar](https://topostext.org/place/408141LBar)  
+
+### alignments:
+ - [Gaurus (mount)](https://pleiades.stoa.org/places/432861)
 
 
 ## Gavaliana site (Crete)  Pikaidakia - Γαβαλιανά
@@ -35895,6 +35916,13 @@
  - [Via Egnatia](https://pleiades.stoa.org/places/196789404)
 
 
+## Via Flaminia (Italia)
+[https://topostext.org/place/427126BVFl](https://topostext.org/place/427126BVFl)  
+
+### alignments:
+ - [Via Flaminia](https://pleiades.stoa.org/places/856514595)
+
+
 ## Via Labicana (Roma)
 [https://topostext.org/place/418127BVLa](https://topostext.org/place/418127BVLa)  
 
@@ -36040,6 +36068,13 @@
 
 ### alignments:
  - [Viminal Hill](https://pleiades.stoa.org/places/755385623)
+
+
+## Vindalum (Gallia)
+[https://topostext.org/place/440049UVin](https://topostext.org/place/440049UVin)  
+
+### alignments:
+ - [Vindalium?](https://pleiades.stoa.org/places/148236)
 
 
 ## Vindinum/Civ. Cenomannorum (Gallia)
