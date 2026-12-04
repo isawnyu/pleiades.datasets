@@ -25,18 +25,24 @@
         },
         {
             "homepage": null,
-            "name": "Tom Elliott",
-            "uri": "https://pleiades.stoa.org/author/thomase",
-            "username": "thomase"
+            "name": "Fabio Carminati",
+            "uri": "https://pleiades.stoa.org/author/fcarminati",
+            "username": "fcarminati"
         },
         {
             "homepage": null,
             "name": "Jeffrey Becker",
             "uri": "https://pleiades.stoa.org/author/jbecker",
             "username": "jbecker"
+        },
+        {
+            "homepage": null,
+            "name": "Tom Elliott",
+            "uri": "https://pleiades.stoa.org/author/thomase",
+            "username": "thomase"
         }
     ],
-    "created": "2010-11-15T17:57:26Z",
+    "created": "2026-09-17T07:59:48Z",
     "creators": [
         {
             "name": "M. Pearce",
@@ -47,8 +53,8 @@
             "username": null
         }
     ],
-    "description": "An ancient place, cited: BAtlas 39 E2 Licini Forum?",
-    "details": "The Barrington Atlas Directory notes: Incino d’Erba",
+    "description": "BAtlas 39 mapped Licini Forum as a settlement, tentatively identifying it with modern Incino d’Erba; however, Carminati 2019 argues that such a settlement never existed and that the name presumably arose from a misreading of *vicini eorum* within the manuscript tradition between Cato and Pliny.",
+    "details": "<p>The Barrington Atlas Directory notes: Incino d’Erba</p>",
     "features": [
         {
             "geometry": {
@@ -60,7 +66,7 @@
             },
             "id": "darmc-location-6696",
             "properties": {
-                "description": "500K scale point location",
+                "description": "1:500,000 scale representative point location digitized from the Barrington Atlas of the Greek and Roman World by the Digital Atlas of Roman and Medieval Civilizations project at Harvard University.",
                 "link": "https://pleiades.stoa.org/places/383696/darmc-location-6696",
                 "location_precision": "precise",
                 "snippet": "Unknown; 30 BC - AD 640",
@@ -70,6 +76,16 @@
         }
     ],
     "history": [
+        {
+            "comment": "added false place",
+            "modified": "2026-12-04T02:46:03Z",
+            "modifiedBy": "thomase"
+        },
+        {
+            "comment": "Reference added (Carminati and Mariani 2019) and modified summary accordingly by @fcarminati; added BAtlDir reference, removed Italian wikipedia reference, cleaned up Pliny and TIR references, and further adjusted summary by @thomase",
+            "modified": "2026-12-04T02:44:18Z",
+            "modifiedBy": "thomase"
+        },
         {
             "comment": "Baseline created",
             "modified": "2026-09-17T07:59:47Z",
@@ -156,7 +172,7 @@
                     "username": null
                 }
             ],
-            "description": "500K scale point location",
+            "description": "1:500,000 scale representative point location digitized from the Barrington Atlas of the Greek and Roman World by the Digital Atlas of Roman and Medieval Civilizations project at Harvard University.",
             "details": "DARMC OBJECTID: 6696",
             "end": 640,
             "featureType": [
@@ -278,6 +294,11 @@
             "end": 640,
             "history": [
                 {
+                    "comment": "Baseline created",
+                    "modified": "2026-12-04T02:44:27Z",
+                    "modifiedBy": "thomase"
+                },
+                {
                     "comment": "Global migration and reindexing of citations and provenance, February 2012",
                     "modified": "2012-02-15T04:34:01Z",
                     "modifiedBy": "admin"
@@ -312,10 +333,14 @@
         }
     ],
     "placeTypeURIs": [
-        "https://pleiades.stoa.org/vocabularies/place-types/settlement"
+        "https://pleiades.stoa.org/vocabularies/place-types/settlement",
+        "https://pleiades.stoa.org/vocabularies/place-types/false",
+        "https://pleiades.stoa.org/vocabularies/place-types/settlement-modern"
     ],
     "placeTypes": [
-        "settlement"
+        "settlement",
+        "false",
+        "settlement-modern"
     ],
     "provenance": "Barrington Atlas: BAtlas 39 E2 Licini Forum?",
     "references": [
@@ -333,34 +358,45 @@
         {
             "accessURI": "http://latin.packhum.org/loc/978/1/256/852-864",
             "alternateURI": "",
-            "bibliographicURI": "",
-            "citationDetail": "",
+            "bibliographicURI": "https://www.zotero.org/groups/pleiades/items/8AK7HSRG",
+            "citationDetail": "3.124.6",
             "citationTypeURI": "http://purl.org/spar/cito/citesAsEvidence",
-            "formattedCitation": "Plin. HN 3.124.6",
+            "formattedCitation": "<div class=\"csl-entry\">Plinius Secundus Maior, C. <i>Naturalis Historiae</i>. Edited by Karl Friedrich Theodor Mayhoff. Bibliotheca Scriptorum Graecorum et Romanorum Teubneriana. Lipsiae: Teubner, 1906. http://latin.packhum.org/loc/978/1/0.</div>",
             "otherIdentifier": " ",
-            "shortTitle": "",
+            "shortTitle": "Plin., NH (Mayhoff: PHI)",
             "type": "citesAsEvidence"
         },
         {
             "accessURI": "",
             "alternateURI": "",
-            "bibliographicURI": "http://atlantides.org/bibliography/t.html#TIR-Mediolanum-85",
-            "citationDetail": "",
+            "bibliographicURI": "https://www.zotero.org/groups/pleiades/items/9A9Q5KRD",
+            "citationDetail": "85",
             "citationTypeURI": "http://purl.org/spar/cito/seeFurther",
-            "formattedCitation": "TIR Mediolanum 85",
+            "formattedCitation": "<div class=\"csl-entry\">Carettoni, Gianfilippo. <i>Milano: Mediolanum - Aventicum - Brigantium</i>. Tabula Imperii Romani L32. Firenze: Litografia artistica cartografica; Unione accademica nazionale, 1965.</div>",
             "otherIdentifier": "",
-            "shortTitle": "",
+            "shortTitle": "TIR Mediolanum",
             "type": "seeFurther"
         },
         {
-            "accessURI": "https://it.wikipedia.org/wiki/Erba_(Italia)",
+            "accessURI": "https://antrocom.net/archives/2019/volume-15-number-2/formazione-e-idealizzazione-di-tesi-assiomatiche-in-ambito-scientifico-il-caso-di-licini-forum/",
             "alternateURI": "",
-            "bibliographicURI": "https://www.zotero.org/groups/2533/pleiades/items/itemKey/UMFZH98D",
-            "citationDetail": "Erba (Italia)",
+            "bibliographicURI": "https://www.zotero.org/groups/pleiades/items/KHTFAMKQ",
+            "citationDetail": "",
             "citationTypeURI": "http://purl.org/spar/cito/seeFurther",
-            "formattedCitation": "Wikipedia: L’enciclopedia libera e collaborativa (2001-), Erba (Italia).",
-            "otherIdentifier": " ",
-            "shortTitle": "Wikipedia (Italian)",
+            "formattedCitation": "<div class=\"csl-entry\">Carminati, Fabio, and Andrea Mariani. “Formazione e idealizzazione di tesi assiomatiche in ambito scientifico: Il caso di Licini Forum.” <i>Antrocom Journal of Anthropology</i> 15, no. 2 (2019): 65–77. https://doi.org/10.5281/ZENODO.21936530.</div>",
+            "otherIdentifier": "",
+            "shortTitle": "Carminati 2019",
+            "type": "seeFurther"
+        },
+        {
+            "accessURI": "https://search.worldcat.org/title/45084869",
+            "alternateURI": "",
+            "bibliographicURI": "https://www.zotero.org/groups/pleiades/items/9377UUFB",
+            "citationDetail": "page 577 see \"Licini Forum?\"",
+            "citationTypeURI": "http://purl.org/spar/cito/seeFurther",
+            "formattedCitation": "<div class=\"csl-entry\">Talbert, Richard J. A. <i>Barrington Atlas of the Greek and Roman World: Map-by-Map Directory</i>. 2 vols. Princeton, N.J.: Princeton University Press, 2000. https://search.worldcat.org/title/45084869.</div>",
+            "otherIdentifier": "",
+            "shortTitle": "BAtlDir",
             "type": "seeFurther"
         }
     ],
