@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with ToposText
-5241 alignments exist in _Pleiades_ place references as of 2026-12-04. The following list of alignments is grouped by zotkey.
+5253 alignments exist in _Pleiades_ place references as of 2026-12-07. The following list of alignments is grouped by zotkey.
 
 ## 000000GEly
 [https://topostext.org/place/000000GEly](https://topostext.org/place/000000GEly)  
@@ -1277,6 +1277,13 @@
  - [Zervokhori](https://pleiades.stoa.org/places/531157)
 
 
+## Agios Ilias Taxiarchis temple (Aitolia) Taxiarkhis - Άγιος Ηλίας του Ταξιάρχη
+[https://topostext.org/place/386216STax](https://topostext.org/place/386216STax)  
+
+### alignments:
+ - [Taxiarkhis](https://pleiades.stoa.org/places/541125)
+
+
 ## Agneion? (Crete)
 [https://topostext.org/place/356236UAgn](https://topostext.org/place/356236UAgn)  
 
@@ -1782,11 +1789,10 @@
  - [Aixone](https://pleiades.stoa.org/places/579855)
 
 
-## Akakesion (Arkadia)
+## Akakesion (Arkadia) 11 Arcadia: city near Lykosoura - Ακακήσιον
 [https://topostext.org/place/368228UAkk](https://topostext.org/place/368228UAkk)  
 
 ### alignments:
- - [Akakesion lophon](https://pleiades.stoa.org/places/573060)
  - [Akakesion](https://pleiades.stoa.org/places/573061)
 
 
@@ -6370,6 +6376,13 @@
  - [Basilis](https://pleiades.stoa.org/places/570147)
 
 
+## Basta (Sallentinum) 3 Vaste
+[https://topostext.org/place/401184UBas](https://topostext.org/place/401184UBas)  
+
+### alignments:
+ - [Basta](https://pleiades.stoa.org/places/442502)
+
+
 ## Bastetania (Iberia)
 [https://topostext.org/place/379-22RBas](https://topostext.org/place/379-22RBas)  
 
@@ -7936,7 +7949,7 @@
 [https://topostext.org/place/427140UCNo](https://topostext.org/place/427140UCNo)  
 
 ### alignments:
- - [Castrum Novum](https://pleiades.stoa.org/places/413073)
+ - [Castrum Novum (Picenum)](https://pleiades.stoa.org/places/413073)
 
 
 ## Castrum Truentinum (Italia)
@@ -14990,6 +15003,13 @@
 
 ### alignments:
  - [Iapyges](https://pleiades.stoa.org/places/442618)
+
+
+## Iapygian cape (Magna Graecia)
+[https://topostext.org/place/398183LIap](https://topostext.org/place/398183LIap)  
+
+### alignments:
+ - [Sallentinum/Iapygia](https://pleiades.stoa.org/places/442763)
 
 
 ## Iasos (Caria)
@@ -24722,6 +24742,13 @@
  - [Ouasada](https://pleiades.stoa.org/places/639028)
 
 
+## Ouenasa (Cappadocia)
+[https://topostext.org/place/387348UOue](https://topostext.org/place/387348UOue)  
+
+### alignments:
+ - [Ouenasa](https://pleiades.stoa.org/places/619230)
+
+
 ## Ourania (Cyprus)
 [https://topostext.org/place/356344UOur](https://topostext.org/place/356344UOur)  
 
@@ -25830,6 +25857,13 @@
  - [Passaron](https://pleiades.stoa.org/places/531042)
 
 
+## Patala (India) 23 Bahmanabad?
+[https://topostext.org/place/247681UPat](https://topostext.org/place/247681UPat)  
+
+### alignments:
+ - [Patala/Minnagar](https://pleiades.stoa.org/places/59987)
+
+
 ## Patara/Arsinoe (Lycia)
 [https://topostext.org/place/363293UPat](https://topostext.org/place/363293UPat)  
 
@@ -26718,6 +26752,13 @@
 
 ### alignments:
  - [Phaselis](https://pleiades.stoa.org/places/639051)
+
+
+## Phasis (Pontus)
+[https://topostext.org/place/421417UPha](https://topostext.org/place/421417UPha)  
+
+### alignments:
+ - [Phasis (settlement)](https://pleiades.stoa.org/places/857275)
 
 
 ## Phasis R. (Georgia)
@@ -28606,6 +28647,13 @@
  - [Porticus Octaviae](https://pleiades.stoa.org/places/236573248)
 
 
+## Porticus of Livia
+[https://topostext.org/place/419125BPli](https://topostext.org/place/419125BPli)  
+
+### alignments:
+ - [Porticus Liviae](https://pleiades.stoa.org/places/872004918)
+
+
 ## Porticus Philippi (Rome)
 [https://topostext.org/place/419125BPPh](https://topostext.org/place/419125BPPh)  
 
@@ -30426,6 +30474,13 @@
  - [Sarandiniko](https://pleiades.stoa.org/places/531091)
 
 
+## Saravene (Cappadocia)
+[https://topostext.org/place/390345RSar](https://topostext.org/place/390345RSar)  
+
+### alignments:
+ - [Saraouene](https://pleiades.stoa.org/places/619254)
+
+
 ## Sardinia (Italy)
 [https://topostext.org/place/402920ISar](https://topostext.org/place/402920ISar)  
 
@@ -30445,6 +30500,13 @@
 
 ### alignments:
  - [Sarepta/Makra Kome](https://pleiades.stoa.org/places/678374)
+
+
+## Sargarausene (Cappadocia)
+[https://topostext.org/place/387366RSar](https://topostext.org/place/387366RSar)  
+
+### alignments:
+ - [Sargarausene (region)](https://pleiades.stoa.org/places/629068)
 
 
 ## Sarka (Cyprus)  NE Pano Panagia
@@ -34383,6 +34445,13 @@
  - [Tios/Tieion](https://pleiades.stoa.org/places/845084)
 
 
+## Tipasa (Numidia)
+[https://topostext.org/place/366024UTip](https://topostext.org/place/366024UTip)  
+
+### alignments:
+ - [Tipasa](https://pleiades.stoa.org/places/295363)
+
+
 ## Tiristasis (Thrace)
 [https://topostext.org/place/406271UTir](https://topostext.org/place/406271UTir)  
 
@@ -34474,6 +34543,13 @@
  - [Tmolus (mountain)](https://pleiades.stoa.org/places/550937)
 
 
+## Tolenus (Italia)
+[https://topostext.org/place/421132WTur](https://topostext.org/place/421132WTur)  
+
+### alignments:
+ - [Tolenus (river)](https://pleiades.stoa.org/places/413345)
+
+
 ## Toletum (Iberia)
 [https://topostext.org/place/399000UTol](https://topostext.org/place/399000UTol)  
 
@@ -34556,6 +34632,13 @@
 
 ### alignments:
  - [Tomis](https://pleiades.stoa.org/places/217016)
+
+
+## Tomisa (Sophene)
+[https://topostext.org/place/384387UTom](https://topostext.org/place/384387UTom)  
+
+### alignments:
+ - [Tomisa](https://pleiades.stoa.org/places/629098)
 
 
 ## Tongobriga (Lusitania)

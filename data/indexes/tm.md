@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with TM
-5220 alignments exist in _Pleiades_ place references as of 2026-12-04. The following list of alignments is grouped by zotkey.
+5229 alignments exist in _Pleiades_ place references as of 2026-12-07. The following list of alignments is grouped by zotkey.
 
 ## 
 []()  
@@ -5483,7 +5483,7 @@
 [http://www.trismegistos.org/place/14411](http://www.trismegistos.org/place/14411)  
 
 ### alignments:
- - [Castrum Novum](https://pleiades.stoa.org/places/413073)
+ - [Castrum Novum (Picenum)](https://pleiades.stoa.org/places/413073)
 
 
 ## GEO ID 14412: Vestini
@@ -11092,6 +11092,13 @@
  - [Apta Iulia](https://pleiades.stoa.org/places/147993)
 
 
+## GEO ID 2077
+[http://www.trismegistos.org/place/2077](http://www.trismegistos.org/place/2077)  
+
+### alignments:
+ - [Samaria](https://pleiades.stoa.org/places/741591)
+
+
 ## GEO ID 20802: Baeterrae (Béziers)
 [http://www.trismegistos.org/place/20802](http://www.trismegistos.org/place/20802)  
 
@@ -11258,6 +11265,13 @@
 
 ### alignments:
  - [Sostomagus](https://pleiades.stoa.org/places/246660)
+
+
+## GEO ID 2126
+[http://www.trismegistos.org/place/2126](http://www.trismegistos.org/place/2126)  
+
+### alignments:
+ - [Sesphtha](https://pleiades.stoa.org/places/741604)
 
 
 ## GEO ID 2127: Sethroe
@@ -11966,6 +11980,13 @@
 
 ### alignments:
  - [Thermae Himeraeae](https://pleiades.stoa.org/places/462513)
+
+
+## GEO ID 2234
+[http://www.trismegistos.org/place/2234](http://www.trismegistos.org/place/2234)  
+
+### alignments:
+ - [Talao](https://pleiades.stoa.org/places/737064)
 
 
 ## GEO ID 22350: Tyndaris (Tindari)
@@ -13558,6 +13579,13 @@
  - [Solia](https://pleiades.stoa.org/places/256456)
 
 
+## GEO ID 26043
+[http://www.trismegistos.org/place/26043](http://www.trismegistos.org/place/26043)  
+
+### alignments:
+ - [Cisimbrium](https://pleiades.stoa.org/places/265867)
+
+
 ## GEO ID 26045: Ulia Fidentia (Montemayor)
 [https://www.trismegistos.org/place/26045](https://www.trismegistos.org/place/26045)  
 
@@ -13654,6 +13682,13 @@
 
 ### alignments:
  - [Ilipa Magna](https://pleiades.stoa.org/places/256222)
+
+
+## GEO ID 26203
+[http://www.trismegistos.org/place/26203](http://www.trismegistos.org/place/26203)  
+
+### alignments:
+ - [Conobaria/Colobana](https://pleiades.stoa.org/places/256124)
 
 
 ## GEO ID 26206: Carmo (Carmona)
@@ -15041,6 +15076,13 @@
 
 ### alignments:
  - [‘In Murio’](https://pleiades.stoa.org/places/187420)
+
+
+## GEO ID 2864
+[http://www.trismegistos.org/place/2864](http://www.trismegistos.org/place/2864)  
+
+### alignments:
+ - [Nesmeimis](https://pleiades.stoa.org/places/741530)
 
 
 ## GEO ID 2868: Ophis
@@ -23979,6 +24021,13 @@
  - [Nivirgi Tabernae](https://pleiades.stoa.org/places/344451)
 
 
+## GEO ID 40986
+[http://www.trismegistos.org/place/40986](http://www.trismegistos.org/place/40986)  
+
+### alignments:
+ - [Thubactis](https://pleiades.stoa.org/places/344513)
+
+
 ## GEO ID 40987: Casa Rimoniana
 [https://www.trismegistos.org/place/40987](https://www.trismegistos.org/place/40987)  
 
@@ -27087,6 +27136,13 @@
  - [C(h)oloe](https://pleiades.stoa.org/places/857091)
 
 
+## GEO ID 42101
+[http://www.trismegistos.org/place/42101](http://www.trismegistos.org/place/42101)  
+
+### alignments:
+ - [Phasis (settlement)](https://pleiades.stoa.org/places/857275)
+
+
 ## GEO ID 42102: Pida
 [https://www.trismegistos.org/place/42102](https://www.trismegistos.org/place/42102)  
 
@@ -29635,6 +29691,13 @@
 ### alignments:
  - [Vaticanus Ager](https://pleiades.stoa.org/places/104629751)
  - [Vaticanus Mons](https://pleiades.stoa.org/places/463398874)
+
+
+## GEO ID 43691
+[https://www.trismegistos.org/place/43691](https://www.trismegistos.org/place/43691)  
+
+### alignments:
+ - [Paesici](https://pleiades.stoa.org/places/236586)
 
 
 ## GEO ID 43696: Sentii

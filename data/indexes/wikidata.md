@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with Wikidata
-11788 alignments exist in _Pleiades_ place references as of 2026-12-04. The following list of alignments is grouped by zotkey.
+11813 alignments exist in _Pleiades_ place references as of 2026-12-07. The following list of alignments is grouped by zotkey.
 
 ## 'Adhaim (Q9143945)
 [https://www.wikidata.org/wiki/Q9143945](https://www.wikidata.org/wiki/Q9143945)  
@@ -481,7 +481,6 @@
 [https://www.wikidata.org/wiki/Q48781557](https://www.wikidata.org/wiki/Q48781557)  
 
 ### alignments:
- - [Akakesion lophon](https://pleiades.stoa.org/places/573060)
  - [Akakesion](https://pleiades.stoa.org/places/573061)
 
 
@@ -6348,6 +6347,13 @@
  - [Ariana/Arioi](https://pleiades.stoa.org/places/60431)
 
 
+## Ariaramneia (Q20107711)
+[https://www.wikidata.org/wiki/Q20107711](https://www.wikidata.org/wiki/Q20107711)  
+
+### alignments:
+ - [Ariaramneia/[Rodandos]](https://pleiades.stoa.org/places/648569)
+
+
 ## Arikamedu (Q2861278)
 [https://www.wikidata.org/wiki/Q2861278](https://www.wikidata.org/wiki/Q2861278)  
 
@@ -6528,6 +6534,13 @@
 
 ### alignments:
  - [Aromata Emporion](https://pleiades.stoa.org/places/39293)
+
+
+## Arpi (Q698864)
+[https://www.wikidata.org/wiki/Q698864](https://www.wikidata.org/wiki/Q698864)  
+
+### alignments:
+ - [Argos Hippium/Arpi/Argyripa](https://pleiades.stoa.org/places/442476)
 
 
 ## Arpino (Q116440)
@@ -8582,6 +8595,13 @@
  - [Bannaventa](https://pleiades.stoa.org/places/79313)
 
 
+## Banteay Srei (Q790099)
+[https://www.wikidata.org/wiki/Q790099](https://www.wikidata.org/wiki/Q790099)  
+
+### alignments:
+ - [Banteay Srei](https://pleiades.stoa.org/places/394186381)
+
+
 ## Banzi (Q52527)
 [https://www.wikidata.org/wiki/Q52527](https://www.wikidata.org/wiki/Q52527)  
 
@@ -9070,6 +9090,13 @@
 
 ### alignments:
  - [Bassiana](https://pleiades.stoa.org/places/206960)
+
+
+## Basta (Q132527572)
+[https://www.wikidata.org/wiki/Q132527572](https://www.wikidata.org/wiki/Q132527572)  
+
+### alignments:
+ - [Basta](https://pleiades.stoa.org/places/442502)
 
 
 ## Bastarnae (Q755749)
@@ -17439,6 +17466,13 @@
  - [Cisauna](https://pleiades.stoa.org/places/438716)
 
 
+## Ciscissus (Q85752538)
+[https://www.wikidata.org/wiki/Q85752538](https://www.wikidata.org/wiki/Q85752538)  
+
+### alignments:
+ - [[Kiskisos]](https://pleiades.stoa.org/places/629009)
+
+
 ## Cissbury Ring (Q1093239)
 [https://www.wikidata.org/wiki/Q1093239](https://www.wikidata.org/wiki/Q1093239)  
 
@@ -18298,6 +18332,13 @@
 
 ### alignments:
  - [Confluentes](https://pleiades.stoa.org/places/108903)
+
+
+## Conobaria (Q24942447)
+[https://www.wikidata.org/wiki/Q24942447](https://www.wikidata.org/wiki/Q24942447)  
+
+### alignments:
+ - [Conobaria/Colobana](https://pleiades.stoa.org/places/256124)
 
 
 ## Conopium (Q133489907)
@@ -25398,7 +25439,7 @@
 [https://www.wikidata.org/wiki/Q51450](https://www.wikidata.org/wiki/Q51450)  
 
 ### alignments:
- - [Castrum Novum](https://pleiades.stoa.org/places/413073)
+ - [Castrum Novum (Picenum)](https://pleiades.stoa.org/places/413073)
 
 
 ## Giza pyramid complex (Q12508)
@@ -25722,6 +25763,13 @@
 
 ### alignments:
  - [Canaria? (island)](https://pleiades.stoa.org/places/770912717)
+
+
+## Gran Carro (Bolsena) (Q142396767)
+[https://www.wikidata.org/wiki/Q142396767](https://www.wikidata.org/wiki/Q142396767)  
+
+### alignments:
+ - [Gran Carro (Bolsena)](https://pleiades.stoa.org/places/943717699)
 
 
 ## Gran Sasso d'Italia (Q216869)
@@ -32104,6 +32152,13 @@
  - [Kodrana](https://pleiades.stoa.org/places/60546)
 
 
+## Koh Ker (Q1778458)
+[https://www.wikidata.org/wiki/Q1778458](https://www.wikidata.org/wiki/Q1778458)  
+
+### alignments:
+ - [Koh Ker](https://pleiades.stoa.org/places/688874222)
+
+
 ## Koi Krylgan Kala (Q2121746)
 [https://www.wikidata.org/wiki/Q2121746](https://www.wikidata.org/wiki/Q2121746)  
 
@@ -33050,6 +33105,13 @@
  - [Lacus Orphei](https://pleiades.stoa.org/places/557607129)
 
 
+## Lacus Pastorum (Q28670499)
+[https://www.wikidata.org/wiki/Q28670499](https://www.wikidata.org/wiki/Q28670499)  
+
+### alignments:
+ - [Lacus pastorum](https://pleiades.stoa.org/places/563029986)
+
+
 ## lacus Promethei (Q107363216)
 [https://www.wikidata.org/wiki/Q107363216](https://www.wikidata.org/wiki/Q107363216)  
 
@@ -33174,6 +33236,13 @@
 
 ### alignments:
  - [Lagos](https://pleiades.stoa.org/places/256255)
+
+
+## Laietani (Q1651041)
+[https://www.wikidata.org/wiki/Q1651041](https://www.wikidata.org/wiki/Q1651041)  
+
+### alignments:
+ - [Laeetania](https://pleiades.stoa.org/places/246460)
 
 
 ## Lake Albano (Q849448)
@@ -35963,6 +36032,13 @@
  - [Maison Carrée](https://pleiades.stoa.org/places/353133531)
 
 
+## Makli Necropolis (Q155043)
+[https://www.wikidata.org/wiki/Q155043](https://www.wikidata.org/wiki/Q155043)  
+
+### alignments:
+ - [Makli, Thatta](https://pleiades.stoa.org/places/961231336)
+
+
 ## Makran (Q695111)
 [https://www.wikidata.org/wiki/Q695111](https://www.wikidata.org/wiki/Q695111)  
 
@@ -36516,11 +36592,25 @@
  - [Marruvium](https://pleiades.stoa.org/places/432927)
 
 
+## Marruvium amphitheatre (Q28978065)
+[https://www.wikidata.org/wiki/Q28978065](https://www.wikidata.org/wiki/Q28978065)  
+
+### alignments:
+ - [Roman amphitheater at Marruvium](https://pleiades.stoa.org/places/630573187)
+
+
 ## Marsa Lukk (Q105988345)
 [https://www.wikidata.org/wiki/Q105988345](https://www.wikidata.org/wiki/Q105988345)  
 
 ### alignments:
  - [Marsa Lucch](https://pleiades.stoa.org/places/716598)
+
+
+## Marsi (Q1165821)
+[https://www.wikidata.org/wiki/Q1165821](https://www.wikidata.org/wiki/Q1165821)  
+
+### alignments:
+ - [Marsi](https://pleiades.stoa.org/places/413191)
 
 
 ## Marsiliana d'Albegna (Q2855078)
@@ -39998,6 +40088,13 @@
  - [Mygdum/‘Midum’](https://pleiades.stoa.org/places/511326)
 
 
+## Mykoi (Q138523820)
+[https://www.wikidata.org/wiki/Q138523820](https://www.wikidata.org/wiki/Q138523820)  
+
+### alignments:
+ - [Mykoi/Macae](https://pleiades.stoa.org/places/932472)
+
+
 ## Mykonos (Q190210)
 [https://www.wikidata.org/wiki/Q190210](https://www.wikidata.org/wiki/Q190210)  
 
@@ -42854,6 +42951,13 @@
  - [Oneon (mountain)](https://pleiades.stoa.org/places/570532)
 
 
+## Onoguris (Q67216811)
+[https://www.wikidata.org/wiki/Q67216811](https://www.wikidata.org/wiki/Q67216811)  
+
+### alignments:
+ - [Onogouris/Ag. Stephanos](https://pleiades.stoa.org/places/857256)
+
+
 ## Onouphis (Q1749396)
 [https://www.wikidata.org/wiki/Q1749396](https://www.wikidata.org/wiki/Q1749396)  
 
@@ -43580,6 +43684,13 @@
 
 ### alignments:
  - [Paionia](https://pleiades.stoa.org/places/491680)
+
+
+## Paesici (Q3781377)
+[https://www.wikidata.org/wiki/Q3781377](https://www.wikidata.org/wiki/Q3781377)  
+
+### alignments:
+ - [Paesici](https://pleiades.stoa.org/places/236586)
 
 
 ## Paesinates (Q126489238)
@@ -44506,6 +44617,13 @@
  - [Passaron](https://pleiades.stoa.org/places/531042)
 
 
+## Passo di Corvo archaeological park (Q2056141)
+[https://www.wikidata.org/wiki/Q2056141](https://www.wikidata.org/wiki/Q2056141)  
+
+### alignments:
+ - [Passo di Corvo](https://pleiades.stoa.org/places/143520698)
+
+
 ## Passo Lombardo Roman villa (Q87742452)
 [https://www.wikidata.org/wiki/Q87742452](https://www.wikidata.org/wiki/Q87742452)  
 
@@ -44518,6 +44636,13 @@
 
 ### alignments:
  - [Pasture House Turret 3A](https://pleiades.stoa.org/places/189058537)
+
+
+## Patala (Q132450512)
+[https://www.wikidata.org/wiki/Q132450512](https://www.wikidata.org/wiki/Q132450512)  
+
+### alignments:
+ - [Patala/Minnagar](https://pleiades.stoa.org/places/59987)
 
 
 ## Pataliputra (Q389755)
@@ -45323,6 +45448,13 @@
 
 ### alignments:
  - [Phaselis](https://pleiades.stoa.org/places/639051)
+
+
+## Phasis (Q378091)
+[https://www.wikidata.org/wiki/Q378091](https://www.wikidata.org/wiki/Q378091)  
+
+### alignments:
+ - [Phasis (settlement)](https://pleiades.stoa.org/places/857275)
 
 
 ## Phayttos (Q60790532)
@@ -47109,6 +47241,13 @@
 
 ### alignments:
  - [Parentium](https://pleiades.stoa.org/places/197427)
+
+
+## Porolissum (Q542391)
+[https://www.wikidata.org/wiki/Q542391](https://www.wikidata.org/wiki/Q542391)  
+
+### alignments:
+ - [Porolissum](https://pleiades.stoa.org/places/207361)
 
 
 ## Port of Augusta (Q3909207)
@@ -53065,13 +53204,6 @@
  - [Lemba Lakkous](https://pleiades.stoa.org/places/623202122)
 
 
-## Q1778458: Koh Ker
-[https://www.wikidata.org/wiki/Q1778458](https://www.wikidata.org/wiki/Q1778458)  
-
-### alignments:
- - [Koh Ker](https://pleiades.stoa.org/places/688874222)
-
-
 ## Q1779768: Comama
 [https://www.wikidata.org/wiki/Q1779768](https://www.wikidata.org/wiki/Q1779768)  
 
@@ -55609,13 +55741,6 @@
  - [Erzen](https://pleiades.stoa.org/places/106515917)
 
 
-## Q28670499: Lacus Pastorum
-[https://www.wikidata.org/wiki/Q28670499](https://www.wikidata.org/wiki/Q28670499)  
-
-### alignments:
- - [Lacus pastorum](https://pleiades.stoa.org/places/563029986)
-
-
 ## Q286794: Salakta
 [https://www.wikidata.org/wiki/Q286794](https://www.wikidata.org/wiki/Q286794)  
 
@@ -55656,13 +55781,6 @@
 
 ### alignments:
  - [Lambaesis amphitheater](https://pleiades.stoa.org/places/612749290)
-
-
-## Q28969520: Tipaza amphitheatre
-[https://www.wikidata.org/wiki/Q28969520](https://www.wikidata.org/wiki/Q28969520)  
-
-### alignments:
- - [Roman amphitheater at Tipasa](https://pleiades.stoa.org/places/83724488)
 
 
 ## Q28970911: Flavia Solva amphitheatre
@@ -55747,13 +55865,6 @@
 
 ### alignments:
  - [Roman amphitheater at Ocriculum](https://pleiades.stoa.org/places/977184743)
-
-
-## Q28978065: Marruvium amphitheatre
-[https://www.wikidata.org/wiki/Q28978065](https://www.wikidata.org/wiki/Q28978065)  
-
-### alignments:
- - [Roman amphitheater at Marruvium](https://pleiades.stoa.org/places/630573187)
 
 
 ## Q28978067: Fabrateria Nova amphitheatre
@@ -57444,6 +57555,13 @@
 
 ### alignments:
  - [Uxelodu(nu)m](https://pleiades.stoa.org/places/89307)
+
+
+## Q3908037
+[https://www.wikidata.org/wiki/Q3908037](https://www.wikidata.org/wiki/Q3908037)  
+
+### alignments:
+ - [Ponte Tufillo](https://pleiades.stoa.org/places/356090424)
 
 
 ## Q3908039: Ponte Valentino
@@ -60457,13 +60575,6 @@
 
 ### alignments:
  - [Arpadda](https://pleiades.stoa.org/places/122919705)
-
-
-## Q698864: Arpi
-[https://www.wikidata.org/wiki/Q698864](https://www.wikidata.org/wiki/Q698864)  
-
-### alignments:
- - [Argos Hippium/Arpi/Argyripa](https://pleiades.stoa.org/places/442476)
 
 
 ## Q704167: Arsameia
@@ -66992,6 +67103,13 @@
  - [Sarantaporo ancient settlement](https://pleiades.stoa.org/places/99004197)
 
 
+## Saravene (Q20108856)
+[https://www.wikidata.org/wiki/Q20108856](https://www.wikidata.org/wiki/Q20108856)  
+
+### alignments:
+ - [Saraouene](https://pleiades.stoa.org/places/619254)
+
+
 ## Sarazm (Q422929)
 [https://www.wikidata.org/wiki/Q422929](https://www.wikidata.org/wiki/Q422929)  
 
@@ -67032,6 +67150,13 @@
 
 ### alignments:
  - [Sarepta/Makra Kome](https://pleiades.stoa.org/places/678374)
+
+
+## Sargarausene (Q20108858)
+[https://www.wikidata.org/wiki/Q20108858](https://www.wikidata.org/wiki/Q20108858)  
+
+### alignments:
+ - [Sargarausene (region)](https://pleiades.stoa.org/places/629068)
 
 
 ## Sarmizegetusa amphitheatre (Q28996562)
@@ -69064,6 +69189,13 @@
 
 ### alignments:
  - [Wadi Sirhan](https://pleiades.stoa.org/places/29807)
+
+
+## Siricae (Q85801362)
+[https://www.wikidata.org/wiki/Q85801362](https://www.wikidata.org/wiki/Q85801362)  
+
+### alignments:
+ - [Siricis](https://pleiades.stoa.org/places/629081)
 
 
 ## Siris (Q2705822)
@@ -75029,6 +75161,13 @@
  - [Tipasa](https://pleiades.stoa.org/places/295363)
 
 
+## Tipaza amphitheatre (Q28969520)
+[https://www.wikidata.org/wiki/Q28969520](https://www.wikidata.org/wiki/Q28969520)  
+
+### alignments:
+ - [Roman amphitheater at Tipasa](https://pleiades.stoa.org/places/83724488)
+
+
 ## Tiquadra (Q11951934)
 [https://www.wikidata.org/wiki/Q11951934](https://www.wikidata.org/wiki/Q11951934)  
 
@@ -75888,6 +76027,13 @@
 
 ### alignments:
  - [Tomis](https://pleiades.stoa.org/places/217016)
+
+
+## Tomisa (Q11952068)
+[https://www.wikidata.org/wiki/Q11952068](https://www.wikidata.org/wiki/Q11952068)  
+
+### alignments:
+ - [Tomisa](https://pleiades.stoa.org/places/629098)
 
 
 ## Tongeren (Q190113)
@@ -77969,6 +78115,13 @@
  - [Roman amphitheater at Theveste](https://pleiades.stoa.org/places/311930179)
 
 
+## Třebusice (Q2198193)
+[https://www.wikidata.org/wiki/Q2198193](https://www.wikidata.org/wiki/Q2198193)  
+
+### alignments:
+ - [Třebusice](https://pleiades.stoa.org/places/118998)
+
+
 ## Tūlūl al Baqarat (Q109929642)
 [https://www.wikidata.org/wiki/Q109929642](https://www.wikidata.org/wiki/Q109929642)  
 
@@ -78807,6 +78960,13 @@
 
 ### alignments:
  - [Venafrum](https://pleiades.stoa.org/places/433185)
+
+
+## Venasa (Q11954442)
+[https://www.wikidata.org/wiki/Q11954442](https://www.wikidata.org/wiki/Q11954442)  
+
+### alignments:
+ - [Ouenasa](https://pleiades.stoa.org/places/619230)
 
 
 ## Vendôme (Q214575)
@@ -80146,6 +80306,13 @@
 
 ### alignments:
  - [Centroni](https://pleiades.stoa.org/places/422888)
+
+
+## Villa of the frescoes (Q142388257)
+[https://www.wikidata.org/wiki/Q142388257](https://www.wikidata.org/wiki/Q142388257)  
+
+### alignments:
+ - [Villa of the Frescoes](https://pleiades.stoa.org/places/151506429)
 
 
 ## Villa of the Mysteries (Q1241298)
@@ -82366,6 +82533,13 @@
 
 ### alignments:
  - [Åby](https://pleiades.stoa.org/places/20387)
+
+
+## Çadır Höyük (Q6099494)
+[https://www.wikidata.org/wiki/Q6099494](https://www.wikidata.org/wiki/Q6099494)  
+
+### alignments:
+ - [Çadır Höyük](https://pleiades.stoa.org/places/512530799)
 
 
 ## Çankırı (Q209925)

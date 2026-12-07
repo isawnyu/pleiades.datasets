@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with MANTO
-1561 alignments exist in _Pleiades_ place references as of 2026-12-04. The following list of alignments is grouped by zotkey.
+1564 alignments exist in _Pleiades_ place references as of 2026-12-07. The following list of alignments is grouped by zotkey.
 
 ## 10043139: River Asterion (Argolid)
 [https://resource.manto.unh.edu/10043139](https://resource.manto.unh.edu/10043139)  
@@ -461,7 +461,6 @@
 [https://resource.manto.unh.edu/10126185](https://resource.manto.unh.edu/10126185)  
 
 ### alignments:
- - [Akakesion lophon](https://pleiades.stoa.org/places/573060)
  - [Akakesion](https://pleiades.stoa.org/places/573061)
 
 
@@ -4903,6 +4902,13 @@
  - [Clusium](https://pleiades.stoa.org/places/413096)
 
 
+## 11309198: Leban (Crete)
+[https://resource.manto.unh.edu/11309198](https://resource.manto.unh.edu/11309198)  
+
+### alignments:
+ - [Leben](https://pleiades.stoa.org/places/589901)
+
+
 ## 11309241: the Pharmacoussai (islands)
 [https://resource.manto.unh.edu/11309241](https://resource.manto.unh.edu/11309241)  
 
@@ -7485,6 +7491,20 @@
 
 ### alignments:
  - [Rostra](https://pleiades.stoa.org/places/796942355)
+
+
+## 11329169: River Iapyx (S. Italy)
+[https://resource.manto.unh.edu/11329169](https://resource.manto.unh.edu/11329169)  
+
+### alignments:
+ - [Iapyx (river)](https://pleiades.stoa.org/places/446250)
+
+
+## 11329171: Cape Iapygia (S. Italy)
+[https://resource.manto.unh.edu/11329171](https://resource.manto.unh.edu/11329171)  
+
+### alignments:
+ - [Sallentinum/Iapygia](https://pleiades.stoa.org/places/442763)
 
 
 ## 11329242: Trica

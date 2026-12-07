@@ -1,5 +1,12 @@
 # _Pleiades_ alignments with TP (Talbert: CUP)
-2416 alignments exist in _Pleiades_ place references as of 2026-12-04. The following list of alignments is grouped by zotkey.
+2425 alignments exist in _Pleiades_ place references as of 2026-12-07. The following list of alignments is grouped by zotkey.
+
+## 10A1 (Talbert 2447)
+[http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace2447.html](http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace2447.html)  
+
+### alignments:
+ - [Phasis (settlement)](https://pleiades.stoa.org/places/857275)
+
 
 ## 10A1 (Talbert 2448)
 [http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace2448.html](http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace2448.html)  
@@ -62,6 +69,13 @@
 
 ### alignments:
  - [Dagona/Ad Dracones](https://pleiades.stoa.org/places/876612)
+
+
+## 10A2 (Talbert 2450)
+[http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace2450.html](http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace2450.html)  
+
+### alignments:
+ - [Zigan(n)e/Siganeon](https://pleiades.stoa.org/places/857385)
 
 
 ## 10A2 (Talbert 2451)
@@ -307,6 +321,27 @@
 
 ### alignments:
  - [Analib(l)a](https://pleiades.stoa.org/places/628922)
+
+
+## 10B1 (Talbert 2546)
+[https://web.archive.org/web/20260205041244/https://www.cambridge.org/us/talbert/talbertdatabase/TPPlace2546.html](https://web.archive.org/web/20260205041244/https://www.cambridge.org/us/talbert/talbertdatabase/TPPlace2546.html)  
+
+### alignments:
+ - [Arca](https://pleiades.stoa.org/places/628929)
+
+
+## 10B1 (Talbert 2547)
+[https://web.archive.org/web/20260115065609/https://www.cambridge.org/us/talbert/talbertdatabase/TPPlace2547.html](https://web.archive.org/web/20260115065609/https://www.cambridge.org/us/talbert/talbertdatabase/TPPlace2547.html)  
+
+### alignments:
+ - [Nocotesso](https://pleiades.stoa.org/places/631228)
+
+
+## 10B1 (Talbert 2548)
+[http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace2548.html](http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace2548.html)  
+
+### alignments:
+ - [Leugaisa/‘Lagalasso’](https://pleiades.stoa.org/places/629027)
 
 
 ## 10B1 (Talbert 2557)
@@ -8136,7 +8171,7 @@
 [http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace1263.html](http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace1263.html)  
 
 ### alignments:
- - [Castrum Novum](https://pleiades.stoa.org/places/413073)
+ - [Castrum Novum (Picenum)](https://pleiades.stoa.org/places/413073)
 
 
 ## 4B5 (Talbert 1288)
@@ -12427,6 +12462,13 @@
  - [Salinae Inmensae](https://pleiades.stoa.org/places/344475)
 
 
+## 6C4 (Talbert 307)
+[http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace307.html](http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace307.html)  
+
+### alignments:
+ - [Thubactis](https://pleiades.stoa.org/places/344513)
+
+
 ## 6C5 (Talbert 1914)
 [http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace1914.html](http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace1914.html)  
 
@@ -12783,6 +12825,13 @@
 
 ### alignments:
  - [Bastarnae](https://pleiades.stoa.org/places/216728)
+
+
+## 7A3 (Talbert 1929)
+[http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace1929.html](http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace1929.html)  
+
+### alignments:
+ - [Certiae](https://pleiades.stoa.org/places/207025)
 
 
 ## 7A3 (Talbert 1930)
@@ -13728,6 +13777,13 @@
 
 ### alignments:
  - [Priscu Taberna](https://pleiades.stoa.org/places/373877)
+
+
+## 7C3 (Talbert 336)
+[http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace336.html](http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace336.html)  
+
+### alignments:
+ - [Attici/Phenica](https://pleiades.stoa.org/places/373741)
 
 
 ## 7C4 (Talbert 3104)
@@ -15422,6 +15478,13 @@
 
 ### alignments:
  - [Pontus Polemoniacus](https://pleiades.stoa.org/places/981546)
+
+
+## 9A3 (Talbert 2241)
+[http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace2241.html](http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace2241.html)  
+
+### alignments:
+ - [Phabda/Phadisane](https://pleiades.stoa.org/places/857269)
 
 
 ## 9A3 (Talbert 2258)
