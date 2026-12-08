@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with Wikidata
-11813 alignments exist in _Pleiades_ place references as of 2026-12-07. The following list of alignments is grouped by zotkey.
+11826 alignments exist in _Pleiades_ place references as of 2026-12-08. The following list of alignments is grouped by zotkey.
 
 ## 'Adhaim (Q9143945)
 [https://www.wikidata.org/wiki/Q9143945](https://www.wikidata.org/wiki/Q9143945)  
@@ -5885,6 +5885,13 @@
  - [Emporio](https://pleiades.stoa.org/places/550530)
 
 
+## Archaeological site of Jublains (Q3485392)
+[https://www.wikidata.org/wiki/Q3485392](https://www.wikidata.org/wiki/Q3485392)  
+
+### alignments:
+ - [Noiodounon Diablintum](https://pleiades.stoa.org/places/69539)
+
+
 ## archaeological site of Monte Bibele (Q117087323)
 [https://www.wikidata.org/wiki/Q117087323](https://www.wikidata.org/wiki/Q117087323)  
 
@@ -6766,6 +6773,13 @@
 
 ### alignments:
  - [Asampatae](https://pleiades.stoa.org/places/828244)
+
+
+## Ascain Roman bridge (Q12254567)
+[https://www.wikidata.org/wiki/Q12254567](https://www.wikidata.org/wiki/Q12254567)  
+
+### alignments:
+ - [Roman bridge at Ascain](https://pleiades.stoa.org/places/855536858)
 
 
 ## Ascheion (Q17621864)
@@ -8649,6 +8663,13 @@
 
 ### alignments:
  - [Athroula/Laththa](https://pleiades.stoa.org/places/39300)
+
+
+## Barat de Vin Gallo-Roman villa (Q22996798)
+[https://www.wikidata.org/wiki/Q22996798](https://www.wikidata.org/wiki/Q22996798)  
+
+### alignments:
+ - [Barat de Vin Gallo-Roman villa](https://pleiades.stoa.org/places/249908)
 
 
 ## Barbar Temple (Q807317)
@@ -13034,6 +13055,13 @@
  - [Solis Pr.](https://pleiades.stoa.org/places/386778281)
 
 
+## Cap de Begur (Q11912082)
+[https://www.wikidata.org/wiki/Q11912082](https://www.wikidata.org/wiki/Q11912082)  
+
+### alignments:
+ - [Lounarion Akron](https://pleiades.stoa.org/places/246474)
+
+
 ## Cap de Cervera (Q25422882)
 [https://www.wikidata.org/wiki/Q25422882](https://www.wikidata.org/wiki/Q25422882)  
 
@@ -16877,6 +16905,13 @@
  - [Chios (settlement)](https://pleiades.stoa.org/places/550496)
 
 
+## Chiragan Roman villa (Q3558925)
+[https://www.wikidata.org/wiki/Q3558925](https://www.wikidata.org/wiki/Q3558925)  
+
+### alignments:
+ - [Chiragan Roman villa](https://pleiades.stoa.org/places/250000)
+
+
 ## Chirchiq (Q1961081)
 [https://www.wikidata.org/wiki/Q1961081](https://www.wikidata.org/wiki/Q1961081)  
 
@@ -18825,6 +18860,13 @@
  - [Kranae (island)](https://pleiades.stoa.org/places/570379)
 
 
+## Crastus (Q3816845)
+[https://www.wikidata.org/wiki/Q3816845](https://www.wikidata.org/wiki/Q3816845)  
+
+### alignments:
+ - [Krastos](https://pleiades.stoa.org/places/465935)
+
+
 ## Crathis (Q660005)
 [https://www.wikidata.org/wiki/Q660005](https://www.wikidata.org/wiki/Q660005)  
 
@@ -20077,6 +20119,13 @@
 
 ### alignments:
  - [Dere Street](https://pleiades.stoa.org/places/82519025)
+
+
+## Dereion (Q60792061)
+[https://www.wikidata.org/wiki/Q60792061](https://www.wikidata.org/wiki/Q60792061)  
+
+### alignments:
+ - [Dereion](https://pleiades.stoa.org/places/573183)
 
 
 ## Deriana (Q5262560)
@@ -22112,6 +22161,13 @@
  - [Eltynia](https://pleiades.stoa.org/places/589774)
 
 
+## Ely Roman Villa (Q122218712)
+[https://www.wikidata.org/wiki/Q122218712](https://www.wikidata.org/wiki/Q122218712)  
+
+### alignments:
+ - [Ely Roman Villa](https://pleiades.stoa.org/places/79451)
+
+
 ## Elymais (Q1275158)
 [https://www.wikidata.org/wiki/Q1275158](https://www.wikidata.org/wiki/Q1275158)  
 
@@ -22642,6 +22698,13 @@
 
 ### alignments:
  - [Erythras?](https://pleiades.stoa.org/places/550536)
+
+
+## Erzincan (Q136217)
+[https://www.wikidata.org/wiki/Q136217](https://www.wikidata.org/wiki/Q136217)  
+
+### alignments:
+ - [Eriza](https://pleiades.stoa.org/places/874467)
 
 
 ## Erzurum (Q122803)
@@ -30485,6 +30548,13 @@
  - [Iordanes (river)](https://pleiades.stoa.org/places/687932)
 
 
+## Jublains (Samian Ware Discovery Site) (Q103164572)
+[https://www.wikidata.org/wiki/Q103164572](https://www.wikidata.org/wiki/Q103164572)  
+
+### alignments:
+ - [Noiodounon Diablintum](https://pleiades.stoa.org/places/69539)
+
+
 ## Judaea (Q1003997)
 [https://www.wikidata.org/wiki/Q1003997](https://www.wikidata.org/wiki/Q1003997)  
 
@@ -37412,6 +37482,13 @@
  - [Mendolito](https://pleiades.stoa.org/places/462313)
 
 
+## menhir d'Er Grah (Q508651)
+[https://www.wikidata.org/wiki/Q508651](https://www.wikidata.org/wiki/Q508651)  
+
+### alignments:
+ - [Locmariaquer megaliths](https://pleiades.stoa.org/places/729404980)
+
+
 ## Meninx (Q3306003)
 [https://www.wikidata.org/wiki/Q3306003](https://www.wikidata.org/wiki/Q3306003)  
 
@@ -39729,6 +39806,13 @@
 
 ### alignments:
  - [Herkte](https://pleiades.stoa.org/places/465912)
+
+
+## Mount Sipylus (Q532698)
+[https://www.wikidata.org/wiki/Q532698](https://www.wikidata.org/wiki/Q532698)  
+
+### alignments:
+ - [Sipylos/Manisa Dağı](https://pleiades.stoa.org/places/550884)
 
 
 ## Mount Thourion (Q6924107)
@@ -46326,6 +46410,13 @@
  - [Academy/Akademeia/Akademia](https://pleiades.stoa.org/places/479670108)
 
 
+## Pleiae (Q48781617)
+[https://www.wikidata.org/wiki/Q48781617](https://www.wikidata.org/wiki/Q48781617)  
+
+### alignments:
+ - [Palaia/Pleiai](https://pleiades.stoa.org/places/570545)
+
+
 ## Pleistos (Q3537166)
 [https://www.wikidata.org/wiki/Q3537166](https://www.wikidata.org/wiki/Q3537166)  
 
@@ -49026,13 +49117,6 @@
 
 ### alignments:
  - [Hardham](https://pleiades.stoa.org/places/79501)
-
-
-## Q103164572: Jublains (Samian Ware Discovery Site)
-[https://www.wikidata.org/wiki/Q103164572](https://www.wikidata.org/wiki/Q103164572)  
-
-### alignments:
- - [Noiodounon Diablintum](https://pleiades.stoa.org/places/69539)
 
 
 ## Q103195334: Shiptonthorpe (Samian Ware Discovery Site)
@@ -54746,13 +54830,6 @@
  - [Vouni](https://pleiades.stoa.org/places/707642)
 
 
-## Q22996798: Barat de Vin Gallo-Roman villa
-[https://www.wikidata.org/wiki/Q22996798](https://www.wikidata.org/wiki/Q22996798)  
-
-### alignments:
- - [Barat de Vin Gallo-Roman villa](https://pleiades.stoa.org/places/249908)
-
-
 ## Q23069794: Menelaion, Sparta
 [https://www.wikidata.org/wiki/Q23069794](https://www.wikidata.org/wiki/Q23069794)  
 
@@ -55671,13 +55748,6 @@
  - [Roman amphitheater at Lucera](https://pleiades.stoa.org/places/373085765)
 
 
-## Q2844420: Roman amphitheatre of Saintes
-[https://www.wikidata.org/wiki/Q2844420](https://www.wikidata.org/wiki/Q2844420)  
-
-### alignments:
- - [Roman amphitheater of Saintes](https://pleiades.stoa.org/places/348176410)
-
-
 ## Q28457751: Patalene
 [https://www.wikidata.org/wiki/Q28457751](https://www.wikidata.org/wiki/Q28457751)  
 
@@ -56534,13 +56604,6 @@
  - [Šibaniba](https://pleiades.stoa.org/places/237391811)
 
 
-## Q3485392: Archaeological site of Jublains
-[https://www.wikidata.org/wiki/Q3485392](https://www.wikidata.org/wiki/Q3485392)  
-
-### alignments:
- - [Noiodounon Diablintum](https://pleiades.stoa.org/places/69539)
-
-
 ## Q3485401
 [https://www.wikidata.org/wiki/Q3485401](https://www.wikidata.org/wiki/Q3485401)  
 
@@ -56777,13 +56840,6 @@
 
 ### alignments:
  - [Saviniago](https://pleiades.stoa.org/places/246629)
-
-
-## Q3558925: Chiragan Roman villa
-[https://www.wikidata.org/wiki/Q3558925](https://www.wikidata.org/wiki/Q3558925)  
-
-### alignments:
- - [Chiragan Roman villa](https://pleiades.stoa.org/places/250000)
 
 
 ## Q3561276: Mases
@@ -58544,13 +58600,6 @@
 
 ### alignments:
  - [Maes Howe](https://pleiades.stoa.org/places/506158212)
-
-
-## Q508651: menhir d'Er Grah
-[https://www.wikidata.org/wiki/Q508651](https://www.wikidata.org/wiki/Q508651)  
-
-### alignments:
- - [Locmariaquer megaliths](https://pleiades.stoa.org/places/729404980)
 
 
 ## Q510000: Andriaca
@@ -63656,6 +63705,13 @@
 
 ### alignments:
  - [Roman amphitheater at Rusellae](https://pleiades.stoa.org/places/226040114)
+
+
+## Roman amphitheatre of Saintes (Q2844420)
+[https://www.wikidata.org/wiki/Q2844420](https://www.wikidata.org/wiki/Q2844420)  
+
+### alignments:
+ - [Roman amphitheater of Saintes](https://pleiades.stoa.org/places/348176410)
 
 
 ## Roman amphitheatre of Salona (Q2844418)
@@ -69275,6 +69331,13 @@
  - [Barzan (Gallo-Roman Site)](https://pleiades.stoa.org/places/138606)
 
 
+## Site gallo-romain de Jonvelle (Q13518210)
+[https://www.wikidata.org/wiki/Q13518210](https://www.wikidata.org/wiki/Q13518210)  
+
+### alignments:
+ - [Jonvelle](https://pleiades.stoa.org/places/236283388)
+
+
 ## Site gallo-romain de Monterfil (Q22975916)
 [https://www.wikidata.org/wiki/Q22975916](https://www.wikidata.org/wiki/Q22975916)  
 
@@ -71066,6 +71129,13 @@
 
 ### alignments:
  - [Sykai/Ioustinianai/Ioustinianoupolis](https://pleiades.stoa.org/places/523982)
+
+
+## Symbra (Q65058360)
+[https://www.wikidata.org/wiki/Q65058360](https://www.wikidata.org/wiki/Q65058360)  
+
+### alignments:
+ - [Symbra](https://pleiades.stoa.org/places/642561)
 
 
 ## Symi (Q429430)
@@ -74823,6 +74893,13 @@
 
 ### alignments:
  - [Tarvenna](https://pleiades.stoa.org/places/109366)
+
+
+## Théâtre de Jublains (Q22962385)
+[https://www.wikidata.org/wiki/Q22962385](https://www.wikidata.org/wiki/Q22962385)  
+
+### alignments:
+ - [Roman theater, Jublains](https://pleiades.stoa.org/places/511519022)
 
 
 ## Tiber (Q13712)
@@ -79936,6 +80013,13 @@
  - [Herios (river)](https://pleiades.stoa.org/places/138384)
 
 
+## Vilauba (Q20106923)
+[https://www.wikidata.org/wiki/Q20106923](https://www.wikidata.org/wiki/Q20106923)  
+
+### alignments:
+ - [Vilauba Roman Villa](https://pleiades.stoa.org/places/250009)
+
+
 ## Villa Adriana, Pecile (Q101245946)
 [https://www.wikidata.org/wiki/Q101245946](https://www.wikidata.org/wiki/Q101245946)  
 
@@ -81532,6 +81616,13 @@
 
 ### alignments:
  - [Adisathron (mountain)](https://pleiades.stoa.org/places/49838)
+
+
+## Western theater at Laodicea ad Lycum (Q142406144)
+[https://www.wikidata.org/wiki/Q142406144](https://www.wikidata.org/wiki/Q142406144)  
+
+### alignments:
+ - ["Western Theater" at Laodicea ad Lycum](https://pleiades.stoa.org/places/763220261)
 
 
 ## Western Xia Imperial Tombs (Q1069411)

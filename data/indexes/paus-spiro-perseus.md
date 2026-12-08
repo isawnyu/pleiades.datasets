@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with Paus. (Spiro: Perseus)
-585 alignments exist in _Pleiades_ place references as of 2026-12-07. The following list of alignments is grouped by zotkey.
+586 alignments exist in _Pleiades_ place references as of 2026-12-08. The following list of alignments is grouped by zotkey.
 
 ## 1.1.2
 [http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:1.1.2](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:1.1.2)  
@@ -376,6 +376,7 @@
  - [Chaeronea](https://pleiades.stoa.org/places/540701)
  - [Charadros](https://pleiades.stoa.org/places/530829)
  - [Cheimerion? (promontory)](https://pleiades.stoa.org/places/530833)
+ - [Dereion](https://pleiades.stoa.org/places/573183)
  - [Geren(i)a](https://pleiades.stoa.org/places/570261)
  - [Germanicum Mare](https://pleiades.stoa.org/places/20469)
  - [Glaukos (river)](https://pleiades.stoa.org/places/570264)
@@ -383,6 +384,7 @@
  - [Hypsoi](https://pleiades.stoa.org/places/573258)
  - [Hypsous (settlement)](https://pleiades.stoa.org/places/570303)
  - [Kalamai](https://pleiades.stoa.org/places/570323)
+ - [Kelenderis](https://pleiades.stoa.org/places/573281)
  - [Koddinou Petra](https://pleiades.stoa.org/places/550653)
  - [Kyrtones](https://pleiades.stoa.org/places/540898)
  - [Makaria](https://pleiades.stoa.org/places/580018)
@@ -1863,6 +1865,13 @@
 
 ### alignments:
  - [Geronthrai](https://pleiades.stoa.org/places/570263)
+
+
+## 3.22.6
+[http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:3.22.6](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:3.22.6)  
+
+### alignments:
+ - [Palaia/Pleiai](https://pleiades.stoa.org/places/570545)
 
 
 ## 3.22.8

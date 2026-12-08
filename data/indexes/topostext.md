@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with ToposText
-5253 alignments exist in _Pleiades_ place references as of 2026-12-07. The following list of alignments is grouped by zotkey.
+5254 alignments exist in _Pleiades_ place references as of 2026-12-08. The following list of alignments is grouped by zotkey.
 
 ## 000000GEly
 [https://topostext.org/place/000000GEly](https://topostext.org/place/000000GEly)  
@@ -9127,6 +9127,13 @@
 
 ### alignments:
  - [Cotinussa (island)](https://pleiades.stoa.org/places/256138)
+
+
+## Crastus (Sicily)
+[https://topostext.org/place/377136UCra](https://topostext.org/place/377136UCra)  
+
+### alignments:
+ - [Krastos](https://pleiades.stoa.org/places/465935)
 
 
 ## Crathis river (Calabria)
