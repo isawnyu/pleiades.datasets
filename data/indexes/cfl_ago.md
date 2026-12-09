@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with CFL/AGO
-510 alignments exist in _Pleiades_ place references as of 2026-12-08. The following list of alignments is grouped by zotkey.
+510 alignments exist in _Pleiades_ place references as of 2026-12-09. The following list of alignments is grouped by zotkey.
 
 ## 10119: Pteleos, Ftelio
 [https://chronique.efa.gr/?kroute=topo_public&id=10119](https://chronique.efa.gr/?kroute=topo_public&id=10119)  
