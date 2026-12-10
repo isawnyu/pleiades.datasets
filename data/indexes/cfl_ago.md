@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with CFL/AGO
-510 alignments exist in _Pleiades_ place references as of 2026-12-10. The following list of alignments is grouped by zotkey.
+512 alignments exist in _Pleiades_ place references as of 2026-12-10. The following list of alignments is grouped by zotkey.
 
 ## 10119: Pteleos, Ftelio
 [https://chronique.efa.gr/?kroute=topo_public&id=10119](https://chronique.efa.gr/?kroute=topo_public&id=10119)  
@@ -2135,6 +2135,13 @@
  - [Pagania Sanctuary (Aigies, Laconia)](https://pleiades.stoa.org/places/248247811)
 
 
+## Toponyme 20037: Velvitsamos Potamos
+[https://chronique.efa.gr/?r=topo_public&id=20037](https://chronique.efa.gr/?r=topo_public&id=20037)  
+
+### alignments:
+ - [Charadros (river)](https://pleiades.stoa.org/places/570172)
+
+
 ## Toponyme 20814: Dispilion, Dupiakoi, Dispilio
 [https://chronique.efa.gr/?kroute=topo_public&id=20814](https://chronique.efa.gr/?kroute=topo_public&id=20814)  
 
@@ -2828,6 +2835,13 @@
 
 ### alignments:
  - [Hierapytna](https://pleiades.stoa.org/places/589807)
+
+
+## Toponyme 38464: Elounda-Ελούντα, αρχαία Ολους
+[https://chronique.efa.gr/?r=topo_public&id=38464](https://chronique.efa.gr/?r=topo_public&id=38464)  
+
+### alignments:
+ - [Olous](https://pleiades.stoa.org/places/589959)
 
 
 ## Toponyme 38601: Kos island-Κως, νήσος

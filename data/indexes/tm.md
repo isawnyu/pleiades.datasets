@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with TM
-5229 alignments exist in _Pleiades_ place references as of 2026-12-10. The following list of alignments is grouped by zotkey.
+5233 alignments exist in _Pleiades_ place references as of 2026-12-10. The following list of alignments is grouped by zotkey.
 
 ## 
 []()  
@@ -1653,13 +1653,6 @@
  - [Vinaza](https://pleiades.stoa.org/places/344539)
 
 
-## Geo 37599: 37599
-[https://www.trismegistos.org/place/37599](https://www.trismegistos.org/place/37599)  
-
-### alignments:
- - [Lousoi](https://pleiades.stoa.org/places/570438)
-
-
 ## Geo 37606: Kallipolis
 [https://www.trismegistos.org/place/37606](https://www.trismegistos.org/place/37606)  
 
@@ -1903,13 +1896,6 @@
 
 ### alignments:
  - [Suebi](https://pleiades.stoa.org/places/99040)
-
-
-## Geo 38: Achaia
-[https://www.trismegistos.org/place/38](https://www.trismegistos.org/place/38)  
-
-### alignments:
- - [Achaea/Achaia (region)](https://pleiades.stoa.org/places/570028)
 
 
 ## Geo 401: Bargylia (Varvıl)
@@ -11863,6 +11849,13 @@
  - [Manfria](https://pleiades.stoa.org/places/462298)
 
 
+## GEO ID 22315
+[http://www.trismegistos.org/place/22315](http://www.trismegistos.org/place/22315)  
+
+### alignments:
+ - [Lilybaeum](https://pleiades.stoa.org/places/462281)
+
+
 ## GEO ID 22316: Mazara (Mazara del Vallo)
 [http://www.trismegistos.org/place/22316](http://www.trismegistos.org/place/22316)  
 
@@ -11938,6 +11931,13 @@
 
 ### alignments:
  - [Parthenicum](https://pleiades.stoa.org/places/462413)
+
+
+## GEO ID 22333
+[http://www.trismegistos.org/place/22333](http://www.trismegistos.org/place/22333)  
+
+### alignments:
+ - [Herbessos?](https://pleiades.stoa.org/places/462239)
 
 
 ## GEO ID 22334: Hippana (Prizzi)
@@ -21324,6 +21324,13 @@
  - [Leontion](https://pleiades.stoa.org/places/570422)
 
 
+## GEO ID 37599
+[https://www.trismegistos.org/place/37599](https://www.trismegistos.org/place/37599)  
+
+### alignments:
+ - [Lousoi](https://pleiades.stoa.org/places/570438)
+
+
 ## GEO ID 37600: Olenos
 [https://www.trismegistos.org/place/37600](https://www.trismegistos.org/place/37600)  
 
@@ -21448,6 +21455,13 @@
 
 ### alignments:
  - [Bassai](https://pleiades.stoa.org/places/570148)
+
+
+## GEO ID 37678
+[http://www.trismegistos.org/place/37678](http://www.trismegistos.org/place/37678)  
+
+### alignments:
+ - [Bouphagion?](https://pleiades.stoa.org/places/570164)
 
 
 ## GEO ID 37691: Lykouria
@@ -22317,6 +22331,13 @@
 
 ### alignments:
  - [Babylon/al-Fusṭāṭ/Old Cairo](https://pleiades.stoa.org/places/727082)
+
+
+## GEO ID 38: Achaia
+[https://www.trismegistos.org/place/38](https://www.trismegistos.org/place/38)  
+
+### alignments:
+ - [Achaea/Achaia (region)](https://pleiades.stoa.org/places/570028)
 
 
 ## GEO ID 3901: Bonchis (Abshek)
@@ -33586,7 +33607,7 @@
 [https://www.trismegistos.org/place/60729](https://www.trismegistos.org/place/60729)  
 
 ### alignments:
- - [Karyai](https://pleiades.stoa.org/places/573275)
+ - [Karyai (Arcadia)](https://pleiades.stoa.org/places/573275)
 
 
 ## GEO ID 60733: Erasinos
@@ -35136,6 +35157,13 @@
 
 ### alignments:
  - [tribus Papiria](https://pleiades.stoa.org/places/66019947)
+
+
+## GEO ID 7233
+[http://www.trismegistos.org/place/7233http://www.trismegistos.org/place/7233](http://www.trismegistos.org/place/7233http://www.trismegistos.org/place/7233)  
+
+### alignments:
+ - [tribus Menenia](https://pleiades.stoa.org/places/177623366)
 
 
 ## GEO ID 7235: Voturia

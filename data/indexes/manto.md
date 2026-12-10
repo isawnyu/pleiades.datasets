@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with MANTO
-1564 alignments exist in _Pleiades_ place references as of 2026-12-10. The following list of alignments is grouped by zotkey.
+1575 alignments exist in _Pleiades_ place references as of 2026-12-10. The following list of alignments is grouped by zotkey.
 
 ## 10043139: River Asterion (Argolid)
 [https://resource.manto.unh.edu/10043139](https://resource.manto.unh.edu/10043139)  
@@ -1528,6 +1528,13 @@
  - [Teumessos](https://pleiades.stoa.org/places/541133)
 
 
+## 10186998: Mount Tricrena (Arcadia)
+[https://resource.manto.unh.edu/10186998](https://resource.manto.unh.edu/10186998)  
+
+### alignments:
+ - [Trikrena (mountain)](https://pleiades.stoa.org/places/573569)
+
+
 ## 10187004: Mount Sepia (Arcadia)
 [https://resource.manto.unh.edu/10187004](https://resource.manto.unh.edu/10187004)  
 
@@ -1638,6 +1645,13 @@
 
 ### alignments:
  - [Althepia](https://pleiades.stoa.org/places/573079)
+
+
+## 10193059: Lake Alcyonia (Argolid)
+[https://resource.manto.unh.edu/10193059](https://resource.manto.unh.edu/10193059)  
+
+### alignments:
+ - [Alkyonia L.](https://pleiades.stoa.org/places/573074)
 
 
 ## 10193061: the Saronic Gulf
@@ -2732,6 +2746,13 @@
  - [Abai](https://pleiades.stoa.org/places/540582)
 
 
+## 10274693: Olous (Crete)
+[https://resource.manto.unh.edu/10274693](https://resource.manto.unh.edu/10274693)  
+
+### alignments:
+ - [Olous](https://pleiades.stoa.org/places/589959)
+
+
 ## 10274694: Aigeira (Achaia)
 [https://resource.manto.unh.edu/10274694](https://resource.manto.unh.edu/10274694)  
 
@@ -2786,6 +2807,13 @@
 
 ### alignments:
  - [Chaeronea](https://pleiades.stoa.org/places/540701)
+
+
+## 10276472: Aristonautai (Achaia)
+[https://resource.manto.unh.edu/10276472](https://resource.manto.unh.edu/10276472)  
+
+### alignments:
+ - [Aristonautai](https://pleiades.stoa.org/places/570109)
 
 
 ## 10276475: Patara (Lycia)
@@ -2849,6 +2877,13 @@
 
 ### alignments:
  - [Mylasa](https://pleiades.stoa.org/places/599809)
+
+
+## 10474229: Mount Sciathis (Arcadia)
+[https://resource.manto.unh.edu/10474229](https://resource.manto.unh.edu/10474229)  
+
+### alignments:
+ - [Skiathis (mountain)](https://pleiades.stoa.org/places/573516)
 
 
 ## 10764695: Hagnous (Attica)
@@ -3530,6 +3565,13 @@
  - [Pleistos (River)](https://pleiades.stoa.org/places/730150817)
 
 
+## 11296825: Crannon (Thessaly)
+[https://resource.manto.unh.edu/11296825](https://resource.manto.unh.edu/11296825)  
+
+### alignments:
+ - [Krannon/Ephyra](https://pleiades.stoa.org/places/540886)
+
+
 ## 11296826: Mount Pindos (Thessaly)
 [https://resource.manto.unh.edu/11296826](https://resource.manto.unh.edu/11296826)  
 
@@ -3626,6 +3668,13 @@
 
 ### alignments:
  - [Bithynia (region)](https://pleiades.stoa.org/places/511189)
+
+
+## 11297933: Caryai (N. Arcadia)
+[https://resource.manto.unh.edu/11297933](https://resource.manto.unh.edu/11297933)  
+
+### alignments:
+ - [Karyai (Arcadia)](https://pleiades.stoa.org/places/573275)
 
 
 ## 11297941: Carthaia (Ceos)
@@ -4739,6 +4788,13 @@
 
 ### alignments:
  - [Rhion](https://pleiades.stoa.org/places/573501)
+
+
+## 11307794: Hyameitis (Messenia)
+[https://resource.manto.unh.edu/11307794](https://resource.manto.unh.edu/11307794)  
+
+### alignments:
+ - [Hyameia](https://pleiades.stoa.org/places/570297)
 
 
 ## 11307816: Aigys (Laconia)
@@ -6798,6 +6854,13 @@
 
 ### alignments:
  - [Hermonthis](https://pleiades.stoa.org/places/786036)
+
+
+## 11320872: Mount Arachnaion (Argolid)
+[https://resource.manto.unh.edu/11320872](https://resource.manto.unh.edu/11320872)  
+
+### alignments:
+ - [Arachnaion (mountain)](https://pleiades.stoa.org/places/570098)
 
 
 ## 11321274: Tibur (Italy)
@@ -9371,6 +9434,13 @@
  - [Magna Graecia](https://pleiades.stoa.org/places/1113)
 
 
+## 9587572: Lilbaion (Sicily)
+[https://resource.manto.unh.edu/9587572](https://resource.manto.unh.edu/9587572)  
+
+### alignments:
+ - [Lilybaeum](https://pleiades.stoa.org/places/462281)
+
+
 ## 9587576: Corcyra (island)
 [https://resource.manto.unh.edu/9587576](https://resource.manto.unh.edu/9587576)  
 
@@ -10601,6 +10671,13 @@
 
 ### alignments:
  - [Kronios/Kronion](https://pleiades.stoa.org/places/573311)
+
+
+## 9878299: Letrinoi (Elis)
+[https://resource.manto.unh.edu/9878299](https://resource.manto.unh.edu/9878299)  
+
+### alignments:
+ - [Letrinoi](https://pleiades.stoa.org/places/570427)
 
 
 ## 9878333: Zerynthos (Samothrace)

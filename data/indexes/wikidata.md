@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with Wikidata
-11826 alignments exist in _Pleiades_ place references as of 2026-12-10. The following list of alignments is grouped by zotkey.
+11851 alignments exist in _Pleiades_ place references as of 2026-12-10. The following list of alignments is grouped by zotkey.
 
 ## 'Adhaim (Q9143945)
 [https://www.wikidata.org/wiki/Q9143945](https://www.wikidata.org/wiki/Q9143945)  
@@ -2033,6 +2033,13 @@
  - [Aigiai](https://pleiades.stoa.org/places/570044)
 
 
+## Aigila (Q60790908)
+[https://www.wikidata.org/wiki/Q60790908](https://www.wikidata.org/wiki/Q60790908)  
+
+### alignments:
+ - [Aigila](https://pleiades.stoa.org/places/570045)
+
+
 ## Aiginetes (Q65047065)
 [https://www.wikidata.org/wiki/Q65047065](https://www.wikidata.org/wiki/Q65047065)  
 
@@ -2482,6 +2489,13 @@
  - [Alagankulam](https://pleiades.stoa.org/places/49850)
 
 
+## Alagonia (Q3773354)
+[https://www.wikidata.org/wiki/Q3773354](https://www.wikidata.org/wiki/Q3773354)  
+
+### alignments:
+ - [Alagonia?](https://pleiades.stoa.org/places/570061)
+
+
 ## Alahan Monastery (Q94668)
 [https://www.wikidata.org/wiki/Q94668](https://www.wikidata.org/wiki/Q94668)  
 
@@ -2718,6 +2732,13 @@
 
 ### alignments:
  - [Puente romano de Alconetar](https://pleiades.stoa.org/places/257460)
+
+
+## Alcyonian Lake (Q115769195)
+[https://www.wikidata.org/wiki/Q115769195](https://www.wikidata.org/wiki/Q115769195)  
+
+### alignments:
+ - [Alkyonia L.](https://pleiades.stoa.org/places/573074)
 
 
 ## Alcázar de Arriba y Puerta de Marchena (Q43138933)
@@ -3449,6 +3470,13 @@
  - [Trimithis](https://pleiades.stoa.org/places/776235)
 
 
+## Amilos (Q4746288)
+[https://www.wikidata.org/wiki/Q4746288](https://www.wikidata.org/wiki/Q4746288)  
+
+### alignments:
+ - [Amilos](https://pleiades.stoa.org/places/573082)
+
+
 ## Amisus (Q16330562)
 [https://www.wikidata.org/wiki/Q16330562](https://www.wikidata.org/wiki/Q16330562)  
 
@@ -3713,6 +3741,13 @@
 
 ### alignments:
  - [Amphitheatrum Castrense](https://pleiades.stoa.org/places/537585744)
+
+
+## Amphitos (Q122975632)
+[https://www.wikidata.org/wiki/Q122975632](https://www.wikidata.org/wiki/Q122975632)  
+
+### alignments:
+ - [Amphitos (river)](https://pleiades.stoa.org/places/573085)
 
 
 ## Ampitheatre of Castrum Rauracense (Q110895685)
@@ -5493,6 +5528,13 @@
  - [Col. Arausio](https://pleiades.stoa.org/places/148054)
 
 
+## Arba (Q4784583)
+[https://www.wikidata.org/wiki/Q4784583](https://www.wikidata.org/wiki/Q4784583)  
+
+### alignments:
+ - [Arba](https://pleiades.stoa.org/places/573112)
+
+
 ## Arbela (Q56324805)
 [https://www.wikidata.org/wiki/Q56324805](https://www.wikidata.org/wiki/Q56324805)  
 
@@ -6102,6 +6144,13 @@
  - [Ardres](https://pleiades.stoa.org/places/108752)
 
 
+## Area Archeologica delle Sacre Stimmate (Q130967082)
+[https://www.wikidata.org/wiki/Q130967082](https://www.wikidata.org/wiki/Q130967082)  
+
+### alignments:
+ - [Velletri-Stimmate](https://pleiades.stoa.org/places/745915669)
+
+
 ## Area archeologica di Casale di Madonna del Piano (Q135216670)
 [https://www.wikidata.org/wiki/Q135216670](https://www.wikidata.org/wiki/Q135216670)  
 
@@ -6394,6 +6443,13 @@
 
 ### alignments:
  - [House of Aristides](https://pleiades.stoa.org/places/834833177)
+
+
+## Aristonautae (Q16326973)
+[https://www.wikidata.org/wiki/Q16326973](https://www.wikidata.org/wiki/Q16326973)  
+
+### alignments:
+ - [Aristonautai](https://pleiades.stoa.org/places/570109)
 
 
 ## Arkades (Q20013164)
@@ -9398,6 +9454,13 @@
 
 ### alignments:
  - [Botrys](https://pleiades.stoa.org/places/668214)
+
+
+## Battle of Carystum (Q85859786)
+[https://www.wikidata.org/wiki/Q85859786](https://www.wikidata.org/wiki/Q85859786)  
+
+### alignments:
+ - [Carystum](https://pleiades.stoa.org/places/387319)
 
 
 ## Battle of Crocus Field (Q1887681)
@@ -13759,7 +13822,7 @@
 [https://www.wikidata.org/wiki/Q12878817](https://www.wikidata.org/wiki/Q12878817)  
 
 ### alignments:
- - [Karyai](https://pleiades.stoa.org/places/573275)
+ - [Karyai (Arcadia)](https://pleiades.stoa.org/places/573275)
 
 
 ## Carzield, Roman fort (Q56666836)
@@ -18860,6 +18923,13 @@
  - [Kranae (island)](https://pleiades.stoa.org/places/570379)
 
 
+## Cranon (Q56427665)
+[https://www.wikidata.org/wiki/Q56427665](https://www.wikidata.org/wiki/Q56427665)  
+
+### alignments:
+ - [Krannon/Ephyra](https://pleiades.stoa.org/places/540886)
+
+
 ## Crastus (Q3816845)
 [https://www.wikidata.org/wiki/Q3816845](https://www.wikidata.org/wiki/Q3816845)  
 
@@ -21818,6 +21888,13 @@
  - [Eiones/Eion](https://pleiades.stoa.org/places/573195)
 
 
+## Eira (Messenia) (Q16575287)
+[https://www.wikidata.org/wiki/Q16575287](https://www.wikidata.org/wiki/Q16575287)  
+
+### alignments:
+ - [Eira](https://pleiades.stoa.org/places/570209)
+
+
 ## Eisack (Q596901)
 [https://www.wikidata.org/wiki/Q596901](https://www.wikidata.org/wiki/Q596901)  
 
@@ -23693,6 +23770,13 @@
 
 ### alignments:
  - [Pisaurus (river)](https://pleiades.stoa.org/places/413257)
+
+
+## Foinikas (Q12885817)
+[https://www.wikidata.org/wiki/Q12885817](https://www.wikidata.org/wiki/Q12885817)  
+
+### alignments:
+ - [Phoinix (river)](https://pleiades.stoa.org/places/570606)
 
 
 ## Fondi (Q128084)
@@ -26794,6 +26878,13 @@
  - [Haliakmon (river)](https://pleiades.stoa.org/places/491614)
 
 
+## Haliartos (Q359627)
+[https://www.wikidata.org/wiki/Q359627](https://www.wikidata.org/wiki/Q359627)  
+
+### alignments:
+ - [Haliartos](https://pleiades.stoa.org/places/540801)
+
+
 ## Halicarnassus (Q5843680)
 [https://www.wikidata.org/wiki/Q5843680](https://www.wikidata.org/wiki/Q5843680)  
 
@@ -28936,6 +29027,13 @@
  - [Manios Kolpos](https://pleiades.stoa.org/places/197369)
 
 
+## Hyameia (Q87986778)
+[https://www.wikidata.org/wiki/Q87986778](https://www.wikidata.org/wiki/Q87986778)  
+
+### alignments:
+ - [Hyameia](https://pleiades.stoa.org/places/570297)
+
+
 ## Hyampolis (Q1534902)
 [https://www.wikidata.org/wiki/Q1534902](https://www.wikidata.org/wiki/Q1534902)  
 
@@ -29291,6 +29389,13 @@
 
 ### alignments:
  - [Iasos](https://pleiades.stoa.org/places/599664)
+
+
+## Iasos (Q60791654)
+[https://www.wikidata.org/wiki/Q60791654](https://www.wikidata.org/wiki/Q60791654)  
+
+### alignments:
+ - [Karyai?/Iasos?](https://pleiades.stoa.org/places/570335)
 
 
 ## Iaza (Q85768814)
@@ -32145,6 +32250,13 @@
  - [Klukhor Pass](https://pleiades.stoa.org/places/857192)
 
 
+## Knakadion (Q124613900)
+[https://www.wikidata.org/wiki/Q124613900](https://www.wikidata.org/wiki/Q124613900)  
+
+### alignments:
+ - [Knakadion M.](https://pleiades.stoa.org/places/573292)
+
+
 ## Knidos (Q690575)
 [https://www.wikidata.org/wiki/Q690575](https://www.wikidata.org/wiki/Q690575)  
 
@@ -34449,6 +34561,13 @@
  - [Letoon](https://pleiades.stoa.org/places/638958)
 
 
+## Letrini (Q12880141)
+[https://www.wikidata.org/wiki/Q12880141](https://www.wikidata.org/wiki/Q12880141)  
+
+### alignments:
+ - [Letrinoi](https://pleiades.stoa.org/places/570427)
+
+
 ## Leucae (Q25203117)
 [https://www.wikidata.org/wiki/Q25203117](https://www.wikidata.org/wiki/Q25203117)  
 
@@ -34706,6 +34825,13 @@
 
 ### alignments:
  - [Lelantus (river)](https://pleiades.stoa.org/places/540912)
+
+
+## Lilibaeum (Q2260811)
+[https://www.wikidata.org/wiki/Q2260811](https://www.wikidata.org/wiki/Q2260811)  
+
+### alignments:
+ - [Lilybaeum](https://pleiades.stoa.org/places/462281)
 
 
 ## Lillium (Q65089817)
@@ -35595,6 +35721,13 @@
 
 ### alignments:
  - [Sanctuary of Zeus Lykaios](https://pleiades.stoa.org/places/570764)
+
+
+## Lykone (Q134396333)
+[https://www.wikidata.org/wiki/Q134396333](https://www.wikidata.org/wiki/Q134396333)  
+
+### alignments:
+ - [Lykone (mountain)](https://pleiades.stoa.org/places/570443)
 
 
 ## Lykosoura sanctuary of the Mistress (Q38281257)
@@ -37480,6 +37613,13 @@
 
 ### alignments:
  - [Mendolito](https://pleiades.stoa.org/places/462313)
+
+
+## Menenia (Q3538798)
+[https://www.wikidata.org/wiki/Q3538798](https://www.wikidata.org/wiki/Q3538798)  
+
+### alignments:
+ - [tribus Menenia](https://pleiades.stoa.org/places/177623366)
 
 
 ## menhir d'Er Grah (Q508651)
@@ -42951,6 +43091,13 @@
  - [Olophyxos](https://pleiades.stoa.org/places/501535)
 
 
+## Olous (Q2215268)
+[https://www.wikidata.org/wiki/Q2215268](https://www.wikidata.org/wiki/Q2215268)  
+
+### alignments:
+ - [Olous](https://pleiades.stoa.org/places/589959)
+
+
 ## Olpae (Q16613536)
 [https://www.wikidata.org/wiki/Q16613536](https://www.wikidata.org/wiki/Q16613536)  
 
@@ -44890,6 +45037,13 @@
  - [Peel Gap Tower](https://pleiades.stoa.org/places/967060397)
 
 
+## Peirae (Q60791428)
+[https://www.wikidata.org/wiki/Q60791428](https://www.wikidata.org/wiki/Q60791428)  
+
+### alignments:
+ - [Peirai](https://pleiades.stoa.org/places/573431)
+
+
 ## Peiros (Q3555219)
 [https://www.wikidata.org/wiki/Q3555219](https://www.wikidata.org/wiki/Q3555219)  
 
@@ -45576,6 +45730,13 @@
  - [Phegous](https://pleiades.stoa.org/places/585945)
 
 
+## Phelloe (Q16473204)
+[https://www.wikidata.org/wiki/Q16473204](https://www.wikidata.org/wiki/Q16473204)  
+
+### alignments:
+ - [Phelloe](https://pleiades.stoa.org/places/570594)
+
+
 ## Phellus (Q7181244)
 [https://www.wikidata.org/wiki/Q7181244](https://www.wikidata.org/wiki/Q7181244)  
 
@@ -46149,6 +46310,13 @@
 
 ### alignments:
  - [Akyphas/Pindos](https://pleiades.stoa.org/places/540618)
+
+
+## Pineios (Q1233866)
+[https://www.wikidata.org/wiki/Q1233866](https://www.wikidata.org/wiki/Q1233866)  
+
+### alignments:
+ - [Peneios (river)](https://pleiades.stoa.org/places/570579)
 
 
 ## Pineios (Q376328)
@@ -51018,13 +51186,6 @@
  - [Gerulata](https://pleiades.stoa.org/places/128399)
 
 
-## Q130967082
-[https://www.wikidata.org/wiki/Q130967082](https://www.wikidata.org/wiki/Q130967082)  
-
-### alignments:
- - [Velletri-Stimmate](https://pleiades.stoa.org/places/745915669)
-
-
 ## Q1309744: Castra Lambaesis
 [https://www.wikidata.org/wiki/Q1309744](https://www.wikidata.org/wiki/Q1309744)  
 
@@ -53587,13 +53748,6 @@
 
 ### alignments:
  - [Arch of Augustus (Susa)](https://pleiades.stoa.org/places/978854625)
-
-
-## Q189236: Velletri
-[https://www.wikidata.org/wiki/Q189236](https://www.wikidata.org/wiki/Q189236)  
-
-### alignments:
- - [Velitrae](https://pleiades.stoa.org/places/423117)
 
 
 ## Q1892445: Zama Regia
@@ -56889,13 +57043,6 @@
 
 ### alignments:
  - [Madonna del Parto](https://pleiades.stoa.org/places/111489261)
-
-
-## Q359627: Haliartos
-[https://www.wikidata.org/wiki/Q359627](https://www.wikidata.org/wiki/Q359627)  
-
-### alignments:
- - [Haliartos](https://pleiades.stoa.org/places/540801)
 
 
 ## Q3604733: Caldaccoli Aqueduct
@@ -63560,6 +63707,13 @@
  - [Roman forum at Thessalonica](https://pleiades.stoa.org/places/688857980)
 
 
+## Roman amphitheater at Spoleto (Q112054237)
+[https://www.wikidata.org/wiki/Q112054237](https://www.wikidata.org/wiki/Q112054237)  
+
+### alignments:
+ - [Roman amphitheater at Spoletium](https://pleiades.stoa.org/places/272709531)
+
+
 ## Roman amphitheater of Forum Traiani (Q130559339)
 [https://www.wikidata.org/wiki/Q130559339](https://www.wikidata.org/wiki/Q130559339)  
 
@@ -69462,6 +69616,13 @@
 
 ### alignments:
  - [Skellig Michael](https://pleiades.stoa.org/places/298351810)
+
+
+## Skiathis (Q117842465)
+[https://www.wikidata.org/wiki/Q117842465](https://www.wikidata.org/wiki/Q117842465)  
+
+### alignments:
+ - [Skiathis (mountain)](https://pleiades.stoa.org/places/573516)
 
 
 ## Skiathos (Q7534982)
@@ -77163,6 +77324,13 @@
  - [Titos (river)](https://pleiades.stoa.org/places/69576)
 
 
+## Trifanum (Q132485573)
+[https://www.wikidata.org/wiki/Q132485573](https://www.wikidata.org/wiki/Q132485573)  
+
+### alignments:
+ - [Trifanum](https://pleiades.stoa.org/places/438857)
+
+
 ## Trigno (Q71768)
 [https://www.wikidata.org/wiki/Q71768](https://www.wikidata.org/wiki/Q71768)  
 
@@ -79023,6 +79191,13 @@
 
 ### alignments:
  - [Vellavi](https://pleiades.stoa.org/places/167958)
+
+
+## Velletri (Q189236)
+[https://www.wikidata.org/wiki/Q189236](https://www.wikidata.org/wiki/Q189236)  
+
+### alignments:
+ - [Velitrae](https://pleiades.stoa.org/places/423117)
 
 
 ## Velsen (Samian Ware Discovery Site) (Q103198883)

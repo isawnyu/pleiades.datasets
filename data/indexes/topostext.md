@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with ToposText
-5254 alignments exist in _Pleiades_ place references as of 2026-12-10. The following list of alignments is grouped by zotkey.
+5261 alignments exist in _Pleiades_ place references as of 2026-12-10. The following list of alignments is grouped by zotkey.
 
 ## 000000GEly
 [https://topostext.org/place/000000GEly](https://topostext.org/place/000000GEly)  
@@ -4337,6 +4337,13 @@
  - [Araxos](https://pleiades.stoa.org/places/570101)
 
 
+## Arba /Ano Kastritsi (Achaia)
+[https://topostext.org/place/383218UArb](https://topostext.org/place/383218UArb)  
+
+### alignments:
+ - [Arba](https://pleiades.stoa.org/places/573112)
+
+
 ## Arbela (Mesopotamia)
 [https://topostext.org/place/362440UArb](https://topostext.org/place/362440UArb)  
 
@@ -8504,6 +8511,13 @@
 
 ### alignments:
  - [[Khuvar]/Choara/Apameia (Rhagiane)?](https://pleiades.stoa.org/places/942286)
+
+
+## Choireios torrent/valley (Messenia)
+[https://topostext.org/place/370223WCho](https://topostext.org/place/370223WCho)  
+
+### alignments:
+ - [Choireios (river)](https://pleiades.stoa.org/places/570177)
 
 
 ## Choirokoitia exc. (Cyprus) Khirokitia - Χοιροκοιτία
@@ -14690,6 +14704,13 @@
  - [Agios Vasileios, Laconia](https://pleiades.stoa.org/places/403621799)
 
 
+## Hyameia (Messenia)
+[https://topostext.org/place/370220UHya](https://topostext.org/place/370220UHya)  
+
+### alignments:
+ - [Hyameia](https://pleiades.stoa.org/places/570297)
+
+
 ## Hyampolis (Phthiotida)
 [https://topostext.org/place/386229PHya](https://topostext.org/place/386229PHya)  
 
@@ -15024,6 +15045,13 @@
 
 ### alignments:
  - [Iasos](https://pleiades.stoa.org/places/599664)
+
+
+## Iasos (Lakonia)
+[https://topostext.org/place/373224UIas](https://topostext.org/place/373224UIas)  
+
+### alignments:
+ - [Karyai?/Iasos?](https://pleiades.stoa.org/places/570335)
 
 
 ## Iaza (Lydia)
@@ -16529,7 +16557,7 @@
 [https://topostext.org/place/378223UKar](https://topostext.org/place/378223UKar)  
 
 ### alignments:
- - [Karyai](https://pleiades.stoa.org/places/573275)
+ - [Karyai (Arcadia)](https://pleiades.stoa.org/places/573275)
 
 
 ## Karyanda (Caria)
@@ -27048,6 +27076,13 @@
  - [Phoenice (region)](https://pleiades.stoa.org/places/678334)
 
 
+## Phoenix river (Achaia)
+[https://topostext.org/place/383220WPho](https://topostext.org/place/383220WPho)  
+
+### alignments:
+ - [Phoinix (river)](https://pleiades.stoa.org/places/570606)
+
+
 ## Phoibaion (Sparta) 4 Sparta - Φοιβαίον
 [https://topostext.org/place/371224SPho](https://topostext.org/place/371224SPho)  
 
@@ -31646,6 +31681,13 @@
  - [Skepsis](https://pleiades.stoa.org/places/550890)
 
 
+## Skiathis mountain (Pheneos)
+[https://topostext.org/place/378223LSki](https://topostext.org/place/378223LSki)  
+
+### alignments:
+ - [Skiathis (mountain)](https://pleiades.stoa.org/places/573516)
+
+
 ## Skillous (Eleia)
 [https://topostext.org/place/376216PSki](https://topostext.org/place/376216PSki)  
 
@@ -35024,6 +35066,13 @@
 
 ### alignments:
  - [Trikrana (island)](https://pleiades.stoa.org/places/570752)
+
+
+## Trikrena (Arkadia)
+[https://topostext.org/place/378224LTri](https://topostext.org/place/378224LTri)  
+
+### alignments:
+ - [Trikrena (mountain)](https://pleiades.stoa.org/places/573569)
 
 
 ## Trimammium fort (Moesia) 3 Mechka - Τριμάμμιον

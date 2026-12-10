@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with Paus. (Spiro: Perseus)
-586 alignments exist in _Pleiades_ place references as of 2026-12-10. The following list of alignments is grouped by zotkey.
+615 alignments exist in _Pleiades_ place references as of 2026-12-10. The following list of alignments is grouped by zotkey.
 
 ## 1.1.2
 [http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:1.1.2](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:1.1.2)  
@@ -363,6 +363,7 @@
 [http://data.perseus.org/texts/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1](http://data.perseus.org/texts/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1)  
 
 ### alignments:
+ - [Abia](https://pleiades.stoa.org/places/573047)
  - [Achelous (river)](https://pleiades.stoa.org/places/554173)
  - [Aidoneus (river)](https://pleiades.stoa.org/places/550416)
  - [Akakesion lophon](https://pleiades.stoa.org/places/573060)
@@ -377,6 +378,7 @@
  - [Charadros](https://pleiades.stoa.org/places/530829)
  - [Cheimerion? (promontory)](https://pleiades.stoa.org/places/530833)
  - [Dereion](https://pleiades.stoa.org/places/573183)
+ - [Eileoi](https://pleiades.stoa.org/places/570207)
  - [Geren(i)a](https://pleiades.stoa.org/places/570261)
  - [Germanicum Mare](https://pleiades.stoa.org/places/20469)
  - [Glaukos (river)](https://pleiades.stoa.org/places/570264)
@@ -1037,6 +1039,7 @@
 [http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:2.12.2](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:2.12.2)  
 
 ### alignments:
+ - [Aristonautai](https://pleiades.stoa.org/places/570109)
  - [Helisson (river in modern Sikyona municipality)](https://pleiades.stoa.org/places/570283)
  - [Pellene](https://pleiades.stoa.org/places/570576)
 
@@ -1168,6 +1171,13 @@
 ### alignments:
  - [Larisa Fortress (Argolid)](https://pleiades.stoa.org/places/492759697)
  - [Sanctuaries of Apollo Deiradiotes and Athena Oxyderkes](https://pleiades.stoa.org/places/939076786)
+
+
+## 2.24.5
+[http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-eng1:2.24.5](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-eng1:2.24.5)  
+
+### alignments:
+ - [Lykone (mountain)](https://pleiades.stoa.org/places/570443)
 
 
 ## 2.24.6
@@ -1464,6 +1474,13 @@
 
 ### alignments:
  - [Amymone](https://pleiades.stoa.org/places/573086)
+
+
+## 2.37.5
+[http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:2.37.5](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:2.37.5)  
+
+### alignments:
+ - [Alkyonia L.](https://pleiades.stoa.org/places/573074)
 
 
 ## 2.38.1
@@ -1948,6 +1965,29 @@
  - [Kyphanta](https://pleiades.stoa.org/places/570398)
 
 
+## 3.24.6
+[http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:3.24.6](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:3.24.6)  
+
+### alignments:
+ - [Asia M.](https://pleiades.stoa.org/places/573123)
+ - [Ilios M.](https://pleiades.stoa.org/places/573264)
+ - [Knakadion M.](https://pleiades.stoa.org/places/573292)
+
+
+## 3.24.7
+[http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:3.24.7](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:3.24.7)  
+
+### alignments:
+ - [Galako](https://pleiades.stoa.org/places/573228)
+
+
+## 3.24.9
+[http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:3.24.9](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:3.24.9)  
+
+### alignments:
+ - [Smenos (river)](https://pleiades.stoa.org/places/570680)
+
+
 ## 3.25.10
 [http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:3.25.10](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:3.25.10)  
 
@@ -1961,6 +2001,7 @@
 ### alignments:
  - [(Ps)Amathous](https://pleiades.stoa.org/places/570635)
  - [Achilleios Limen](https://pleiades.stoa.org/places/570031)
+ - [Issorion M.](https://pleiades.stoa.org/places/573268)
 
 
 ## 3.25.9
@@ -1977,6 +2018,8 @@
 [http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:3.26.11](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:3.26.11)  
 
 ### alignments:
+ - [Alagonia?](https://pleiades.stoa.org/places/570061)
+ - [Kalathion (mountain)](https://pleiades.stoa.org/places/570324)
  - [Sanctuary of Artemis Limnatis in the Taygetos](https://pleiades.stoa.org/places/570120)
 
 
@@ -2044,6 +2087,29 @@
  - [Klazomenai (later)](https://pleiades.stoa.org/places/550651)
 
 
+## 4.1.1
+[http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:4.1.1](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:4.1.1)  
+
+### alignments:
+ - [Choireios (river)](https://pleiades.stoa.org/places/570177)
+ - [Choirios Nape](https://pleiades.stoa.org/places/573172)
+ - [Lelegia](https://pleiades.stoa.org/places/573334)
+
+
+## 4.1.6
+[http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:4.1.6](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:4.1.6)  
+
+### alignments:
+ - [Elaeos M.](https://pleiades.stoa.org/places/573196)
+
+
+## 4.14.3
+[http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:4.14.3](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:4.14.3)  
+
+### alignments:
+ - [Hyameia](https://pleiades.stoa.org/places/570297)
+
+
 ## 4.15.4
 [http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:4.15.4](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:4.15.4)  
 
@@ -2063,6 +2129,20 @@
 
 ### alignments:
  - [Pherai](https://pleiades.stoa.org/places/570596)
+
+
+## 4.17.10
+[http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:4.17.10](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:4.17.10)  
+
+### alignments:
+ - [Eira](https://pleiades.stoa.org/places/570209)
+
+
+## 4.17.1
+[http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:4.17.1](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:4.17.1)  
+
+### alignments:
+ - [Aigila](https://pleiades.stoa.org/places/570045)
 
 
 ## 4.18.1
@@ -2100,6 +2180,13 @@
  - [Aptera](https://pleiades.stoa.org/places/589704)
 
 
+## 4.22.1-4
+[http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:4.22.1](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:4.22.1)  
+
+### alignments:
+ - [Eira](https://pleiades.stoa.org/places/570209)
+
+
 ## 4.27.9
 [http://www.perseus.tufts.edu/hopper/text?doc=Paus.%204.27.9&lang=original](http://www.perseus.tufts.edu/hopper/text?doc=Paus.%204.27.9&lang=original)  
 
@@ -2134,6 +2221,14 @@
 
 ### alignments:
  - [Abia](https://pleiades.stoa.org/places/570027)
+
+
+## 4.30.1
+[http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:4.30.1](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:4.30.1)  
+
+### alignments:
+ - [Choireios (river)](https://pleiades.stoa.org/places/570177)
+ - [Choirios Nape](https://pleiades.stoa.org/places/573172)
 
 
 ## 4.31.1
@@ -2225,6 +2320,7 @@
 [http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:4.33.3](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:4.33.3)  
 
 ### alignments:
+ - [Amphitos (river)](https://pleiades.stoa.org/places/573085)
  - [Leukasia (river)](https://pleiades.stoa.org/places/573338)
 
 
@@ -2271,6 +2367,7 @@
 
 ### alignments:
  - [Ak(r)itas Pr.](https://pleiades.stoa.org/places/570057)
+ - [Phoinikous](https://pleiades.stoa.org/places/570605)
 
 
 ## 4.34.1
@@ -2294,6 +2391,13 @@
 ### alignments:
  - [Messenia](https://pleiades.stoa.org/places/570480)
  - [Pamisos (river of Messenia)](https://pleiades.stoa.org/places/570551)
+
+
+## 4.34.5
+[http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:4.34.5](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:4.34.5)  
+
+### alignments:
+ - [Aipeia](https://pleiades.stoa.org/places/573056)
 
 
 ## 4.34.7
@@ -2324,6 +2428,13 @@
 
 ### alignments:
  - [Cave of Nestor](https://pleiades.stoa.org/places/473155336)
+
+
+## 4.36.7
+[http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:4.36.7](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:4.36.7)  
+
+### alignments:
+ - [Aulon](https://pleiades.stoa.org/places/573131)
 
 
 ## 4.4.2
@@ -2554,10 +2665,18 @@
  - [Skillous](https://pleiades.stoa.org/places/570674)
 
 
+## 5.6.7
+[http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:5.6.7](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:5.6.7)  
+
+### alignments:
+ - [Typaion (mountain)](https://pleiades.stoa.org/places/570757)
+
+
 ## 5.7.1
 [http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:5.7.1](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:5.7.1)  
 
 ### alignments:
+ - [Bouphagion?](https://pleiades.stoa.org/places/570164)
  - [Gortynios/Lousios (river)](https://pleiades.stoa.org/places/570266)
  - [Kladeos (river)](https://pleiades.stoa.org/places/570358)
 
@@ -2682,6 +2801,13 @@
  - [Tomb of Oinomaos (Olympia)](https://pleiades.stoa.org/places/986089274)
 
 
+## 6.21.4
+[http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:6.21.4](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:6.21.4)  
+
+### alignments:
+ - [Diagon (river)](https://pleiades.stoa.org/places/570195)
+
+
 ## 6.21.5
 [http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:6.21.5](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:6.21.5)  
 
@@ -2732,6 +2858,13 @@
 ### alignments:
  - [Kyther(i)os (river)](https://pleiades.stoa.org/places/570399)
  - [The Sanctuary of the Nymph Ionides](https://pleiades.stoa.org/places/463282370)
+
+
+## 6.22.8
+[http://www.perseus.tufts.edu/hopper/text?doc=Paus.%206.22.8&lang=original](http://www.perseus.tufts.edu/hopper/text?doc=Paus.%206.22.8&lang=original)  
+
+### alignments:
+ - [Letrinoi](https://pleiades.stoa.org/places/570427)
 
 
 ## 6.23.1-3
@@ -2814,12 +2947,20 @@
  - [Corinthus/Korinthos](https://pleiades.stoa.org/places/570182)
 
 
+## 7.13.7
+[http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:7.13.7](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:7.13.7)  
+
+### alignments:
+ - [Karyai?/Iasos?](https://pleiades.stoa.org/places/570335)
+
+
 ## 7.18.1
 [http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:7.18.1](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:7.18.1)  
 
 ### alignments:
  - [Euryteiai](https://pleiades.stoa.org/places/573225)
  - [Olenos](https://pleiades.stoa.org/places/570528)
+ - [Peirai](https://pleiades.stoa.org/places/573431)
 
 
 ## 7.18.2-4
@@ -2918,6 +3059,13 @@
  - [Panormos (harbor)](https://pleiades.stoa.org/places/570556)
 
 
+## 7.22.11
+[http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-eng1:7.22.11](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-eng1:7.22.11)  
+
+### alignments:
+ - [Charadros (river)](https://pleiades.stoa.org/places/570172)
+
+
 ## 7.22.1
 [http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-eng1:7.22.1](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-eng1:7.22.1)  
 
@@ -2969,6 +3117,7 @@
 
 ### alignments:
  - [Meiganitas (river)](https://pleiades.stoa.org/places/570471)
+ - [Phoinix (river)](https://pleiades.stoa.org/places/570606)
 
 
 ## 7.24.4
@@ -3003,6 +3152,7 @@
 [http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:7.25.11](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:7.25.11)  
 
 ### alignments:
+ - [Krathis (mountain)](https://pleiades.stoa.org/places/570382)
  - [Krathis (river)](https://pleiades.stoa.org/places/570381)
 
 
@@ -3021,11 +3171,25 @@
  - [Keryneiai Ore](https://pleiades.stoa.org/places/573286)
 
 
+## 7.26.10
+[http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:7.26.10](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:7.26.10)  
+
+### alignments:
+ - [Phelloe](https://pleiades.stoa.org/places/570594)
+
+
 ## 7.26.13
 [http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:7.26.13](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:7.26.13)  
 
 ### alignments:
  - [Donoussa](https://pleiades.stoa.org/places/573188)
+
+
+## 7.26.14
+[http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:7.26.14](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:7.26.14)  
+
+### alignments:
+ - [Aristonautai](https://pleiades.stoa.org/places/570109)
 
 
 ## 7.27.11
@@ -3169,10 +3333,18 @@
  - [Ostrakina (mountain)](https://pleiades.stoa.org/places/573421)
 
 
+## 8.12.4
+[http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:8.12.4](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:8.12.4)  
+
+### alignments:
+ - [Kissa](https://pleiades.stoa.org/places/573288)
+
+
 ## 8.12.7
 [http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:8.12.7](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:8.12.7)  
 
 ### alignments:
+ - [Alalkomeneia](https://pleiades.stoa.org/places/573069)
  - [Ptolis](https://pleiades.stoa.org/places/573488)
 
 
@@ -3197,11 +3369,27 @@
  - [Anchisia (mountain)](https://pleiades.stoa.org/places/570078)
 
 
+## 8.13.4
+[http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-eng1:8.13.4](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-eng1:8.13.4)  
+
+### alignments:
+ - [Trachy (mountain)](https://pleiades.stoa.org/places/570744)
+
+
+## 8.13.5
+[http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:8.13.5](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:8.13.5)  
+
+### alignments:
+ - [Amilos](https://pleiades.stoa.org/places/573082)
+ - [Teneai](https://pleiades.stoa.org/places/573546)
+
+
 ## 8.13.6
 [http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:8.13.6](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:8.13.6)  
 
 ### alignments:
- - [Karyai](https://pleiades.stoa.org/places/573275)
+ - [Kaphyatike Petra](https://pleiades.stoa.org/places/573272)
+ - [Karyai (Arcadia)](https://pleiades.stoa.org/places/573275)
 
 
 ## 8.14.1
@@ -3211,6 +3399,13 @@
  - [Pheneos](https://pleiades.stoa.org/places/570595)
 
 
+## 8.14.1
+[http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:8.14.1](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:8.14.1)  
+
+### alignments:
+ - [Skiathis (mountain)](https://pleiades.stoa.org/places/573516)
+
+
 ## 8.15.6
 [http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:8.15.6](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:8.15.6)  
 
@@ -3218,11 +3413,26 @@
  - [Oinoe](https://pleiades.stoa.org/places/573400)
 
 
+## 8.15.8
+[http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-eng1:8.15.8](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-eng1:8.15.8)  
+
+### alignments:
+ - [Krathis (mountain)](https://pleiades.stoa.org/places/570382)
+
+
+## 8.15.8
+[http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:8.15.8](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:8.15.8)  
+
+### alignments:
+ - [Porinas](https://pleiades.stoa.org/places/573476)
+
+
 ## 8.16.1
 [http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:8.16.1](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:8.16.1)  
 
 ### alignments:
  - [Geronteon (mountain)](https://pleiades.stoa.org/places/570262)
+ - [Trikrena (mountain)](https://pleiades.stoa.org/places/573569)
 
 
 ## 8.16.2
@@ -3230,6 +3440,7 @@
 
 ### alignments:
  - [Sepia (mountain)](https://pleiades.stoa.org/places/573514)
+ - [Trikrena (mountain)](https://pleiades.stoa.org/places/573569)
 
 
 ## 8.16.4
@@ -3273,6 +3484,13 @@
 
 ### alignments:
  - [Aroania (mountain)](https://pleiades.stoa.org/places/570112)
+
+
+## 8.19.3
+[http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:8.19.3](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:8.19.3)  
+
+### alignments:
+ - [Alyssos](https://pleiades.stoa.org/places/573081)
 
 
 ## 8.19.4
@@ -3447,8 +3665,16 @@
 [http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:8.26.8](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:8.26.8)  
 
 ### alignments:
+ - [Bouphagion?](https://pleiades.stoa.org/places/570164)
  - [Bouphagos](https://pleiades.stoa.org/places/573151)
  - [Melainai/Malainai (Arcadia)](https://pleiades.stoa.org/places/573363)
+
+
+## 8.27.17
+[http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:8.27.17](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:8.27.17)  
+
+### alignments:
+ - [Bouphagion?](https://pleiades.stoa.org/places/570164)
 
 
 ## 8.27.1
