@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with TM
-5233 alignments exist in _Pleiades_ place references as of 2026-12-10. The following list of alignments is grouped by zotkey.
+5248 alignments exist in _Pleiades_ place references as of 2026-12-11. The following list of alignments is grouped by zotkey.
 
 ## 
 []()  
@@ -3139,6 +3139,13 @@
  - [Pelousiakon Stoma](https://pleiades.stoa.org/places/727191)
 
 
+## GEO ID 1116: Kleopatra
+[http://www.trismegistos.org/place/1116](http://www.trismegistos.org/place/1116)  
+
+### alignments:
+ - [Kleopatra](https://pleiades.stoa.org/places/756586)
+
+
 ## GEO ID 11182: Oasitai
 [http://www.trismegistos.org/place/11182](http://www.trismegistos.org/place/11182)  
 
@@ -3343,11 +3350,25 @@
  - [Boubastites Nomos](https://pleiades.stoa.org/places/727089)
 
 
+## GEO ID 11746: Paroa (Fareig)
+[http://www.trismegistos.org/place/11746](http://www.trismegistos.org/place/11746)  
+
+### alignments:
+ - [Paroa](https://pleiades.stoa.org/places/805646)
+
+
 ## GEO ID 1174
 [https://www.trismegistos.org/place/1174](https://www.trismegistos.org/place/1174)  
 
 ### alignments:
  - [Kourion](https://pleiades.stoa.org/places/707549)
+
+
+## GEO ID 11769: Isauria
+[https://www.trismegistos.org/place/11769](https://www.trismegistos.org/place/11769)  
+
+### alignments:
+ - [Isauria](https://pleiades.stoa.org/places/648653)
 
 
 ## GEO ID 1176
@@ -3453,6 +3474,13 @@
 
 ### alignments:
  - [Melzi/Melz/Milz](https://pleiades.stoa.org/places/321679)
+
+
+## GEO ID 1183: Krokodilopolis
+[http://www.trismegistos.org/place/1183](http://www.trismegistos.org/place/1183)  
+
+### alignments:
+ - [Krokodilopolis/Terkythis](https://pleiades.stoa.org/places/786055)
 
 
 ## GEO ID 11840: Oea (Tripoli)
@@ -3714,11 +3742,32 @@
  - [Homeritai](https://pleiades.stoa.org/places/39350)
 
 
+## GEO ID 11960: Galis (Gelissi Isle?)
+[http://www.trismegistos.org/place/11960](http://www.trismegistos.org/place/11960)  
+
+### alignments:
+ - [Galim](https://pleiades.stoa.org/places/805612)
+
+
+## GEO ID 11962: Breves
+[http://www.trismegistos.org/place/11962](http://www.trismegistos.org/place/11962)  
+
+### alignments:
+ - [Breues](https://pleiades.stoa.org/places/805598)
+
+
 ## GEO ID 1196: Kynopolis (El-Qeis)
 [http://www.trismegistos.org/place/1196](http://www.trismegistos.org/place/1196)  
 
 ### alignments:
  - [Kynopolis/Sko/Euergetis](https://pleiades.stoa.org/places/736949)
+
+
+## GEO ID 11977: Souara (Sor-tod)
+[http://www.trismegistos.org/place/11977](http://www.trismegistos.org/place/11977)  
+
+### alignments:
+ - [Suara](https://pleiades.stoa.org/places/805657)
 
 
 ## GEO ID 11989
@@ -3782,6 +3831,13 @@
 
 ### alignments:
  - [Anopolis](https://pleiades.stoa.org/places/589694)
+
+
+## GEO ID 12043
+[http://www.trismegistos.org/place/12043](http://www.trismegistos.org/place/12043)  
+
+### alignments:
+ - [Aiane](https://pleiades.stoa.org/places/491511)
 
 
 ## GEO ID 12049: Apollonia (Nea Apollonia)
@@ -3859,6 +3915,13 @@
 
 ### alignments:
  - [Hypata](https://pleiades.stoa.org/places/540827)
+
+
+## GEO ID 12111: Photike (Liboni)
+[http://www.trismegistos.org/place/12111](http://www.trismegistos.org/place/12111)  
+
+### alignments:
+ - [Photike](https://pleiades.stoa.org/places/531064)
 
 
 ## GEO ID 12117: Homolion
@@ -4931,6 +4994,13 @@
 
 ### alignments:
  - [Cavallino](https://pleiades.stoa.org/places/442538)
+
+
+## GEO ID 14264
+[http://www.trismegistos.org/place/14264](http://www.trismegistos.org/place/14264)  
+
+### alignments:
+ - [Francavilla](https://pleiades.stoa.org/places/442587)
 
 
 ## GEO ID 14266: Gioia del Colle
@@ -6999,6 +7069,13 @@
  - [Noviomagus](https://pleiades.stoa.org/places/79622)
 
 
+## GEO ID 15322
+[http://www.trismegistos.org/place/15322](http://www.trismegistos.org/place/15322)  
+
+### alignments:
+ - [Cilurnum](https://pleiades.stoa.org/places/89144)
+
+
 ## GEO ID 15324: Deva (Chester)
 [http://www.trismegistos.org/place/15324](http://www.trismegistos.org/place/15324)  
 
@@ -7259,6 +7336,13 @@
 
 ### alignments:
  - [Barkway](https://pleiades.stoa.org/places/875809153)
+
+
+## GEO ID 15493: Bardsey Island
+[http://www.trismegistos.org/place/15493](http://www.trismegistos.org/place/15493)  
+
+### alignments:
+ - [Bardsey Island](https://pleiades.stoa.org/places/723198389)
 
 
 ## GEO ID 15504: Baldock
@@ -8107,6 +8191,13 @@
 
 ### alignments:
  - [Gazioura](https://pleiades.stoa.org/places/857134)
+
+
+## GEO ID 16413: Palaia Isaura (Bozkır)
+[http://www.trismegistos.org/place/16413](http://www.trismegistos.org/place/16413)  
+
+### alignments:
+ - [Isaura Vetus/Isauropolis?](https://pleiades.stoa.org/places/648652)
 
 
 ## GEO ID 16417: Lycia et Pamphylia
@@ -13698,6 +13789,13 @@
  - [Carmo](https://pleiades.stoa.org/places/256058)
 
 
+## GEO ID 26216
+[http://www.trismegistos.org/place/26216](http://www.trismegistos.org/place/26216)  
+
+### alignments:
+ - [Ilipula Minor](https://pleiades.stoa.org/places/256224)
+
+
 ## GEO ID 26217: Orippum (Dos Hermanas)
 [http://www.trismegistos.org/place/26217](http://www.trismegistos.org/place/26217)  
 
@@ -15573,6 +15671,13 @@
 
 ### alignments:
  - [Baloie](https://pleiades.stoa.org/places/197158)
+
+
+## GEO ID 2954: Nagogis (Nawai)
+[https://www.trismegistos.org/place/2954](https://www.trismegistos.org/place/2954)  
+
+### alignments:
+ - [Nagos](https://pleiades.stoa.org/places/756607)
 
 
 ## GEO ID 29550: Ad Drinum (Zvornik)

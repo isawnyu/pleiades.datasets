@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with CFL/AGO
-512 alignments exist in _Pleiades_ place references as of 2026-12-10. The following list of alignments is grouped by zotkey.
+513 alignments exist in _Pleiades_ place references as of 2026-12-11. The following list of alignments is grouped by zotkey.
 
 ## 10119: Pteleos, Ftelio
 [https://chronique.efa.gr/?kroute=topo_public&id=10119](https://chronique.efa.gr/?kroute=topo_public&id=10119)  
@@ -2442,6 +2442,13 @@
 
 ### alignments:
  - [Sellasia](https://pleiades.stoa.org/places/570662)
+
+
+## Toponyme 31179: Paramythia-Δ.Δ.Παραμυθίας
+[https://chronique.efa.gr/?r=topo_public&id=31179](https://chronique.efa.gr/?r=topo_public&id=31179)  
+
+### alignments:
+ - [Photike](https://pleiades.stoa.org/places/531064)
 
 
 ## Toponyme 31180: Parapotamos, Varfani

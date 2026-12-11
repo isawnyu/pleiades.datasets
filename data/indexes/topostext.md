@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with ToposText
-5261 alignments exist in _Pleiades_ place references as of 2026-12-10. The following list of alignments is grouped by zotkey.
+5263 alignments exist in _Pleiades_ place references as of 2026-12-11. The following list of alignments is grouped by zotkey.
 
 ## 000000GEly
 [https://topostext.org/place/000000GEly](https://topostext.org/place/000000GEly)  
@@ -7655,6 +7655,13 @@
 
 ### alignments:
  - [Campus Martius](https://pleiades.stoa.org/places/422863)
+
+
+## Candavia Mt. (Illyria)
+[https://topostext.org/place/411203LCan](https://topostext.org/place/411203LCan)  
+
+### alignments:
+ - [Candaviae (mountain)](https://pleiades.stoa.org/places/481781)
 
 
 ## Cannae (Apulia)
@@ -18600,6 +18607,13 @@
 
 ### alignments:
  - [Krokodilopolis/Ptolemais Euergetis](https://pleiades.stoa.org/places/736948)
+
+
+## Krokodilopolis/Terkythis (Egypt)
+[https://topostext.org/place/255324UKro](https://topostext.org/place/255324UKro)  
+
+### alignments:
+ - [Krokodilopolis/Terkythis](https://pleiades.stoa.org/places/786055)
 
 
 ## Krokyleion (Phokis)

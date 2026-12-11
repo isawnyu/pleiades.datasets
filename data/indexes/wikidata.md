@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with Wikidata
-11851 alignments exist in _Pleiades_ place references as of 2026-12-10. The following list of alignments is grouped by zotkey.
+11863 alignments exist in _Pleiades_ place references as of 2026-12-11. The following list of alignments is grouped by zotkey.
 
 ## 'Adhaim (Q9143945)
 [https://www.wikidata.org/wiki/Q9143945](https://www.wikidata.org/wiki/Q9143945)  
@@ -1975,6 +1975,13 @@
 
 ### alignments:
  - [Aiakeion](https://pleiades.stoa.org/places/770861329)
+
+
+## Aiane (Q47530410)
+[https://www.wikidata.org/wiki/Q47530410](https://www.wikidata.org/wiki/Q47530410)  
+
+### alignments:
+ - [Aiane](https://pleiades.stoa.org/places/491511)
 
 
 ## Aiano-Torraccia di Chiusi Roman villa (Q105106998)
@@ -4196,6 +4203,13 @@
 
 ### alignments:
  - [Foro Romano](https://pleiades.stoa.org/places/207859673)
+
+
+## Ancient Roman house of Vespasia Polla (Q18709981)
+[https://www.wikidata.org/wiki/Q18709981](https://www.wikidata.org/wiki/Q18709981)  
+
+### alignments:
+ - [Domus of Vespasia Polla](https://pleiades.stoa.org/places/533786623)
 
 
 ## Ancient Roman imperial palace of Milan (Q3891628)
@@ -8796,6 +8810,13 @@
 
 ### alignments:
  - [Bardili Turduli](https://pleiades.stoa.org/places/260506)
+
+
+## Bardsey Island (Q1991483)
+[https://www.wikidata.org/wiki/Q1991483](https://www.wikidata.org/wiki/Q1991483)  
+
+### alignments:
+ - [Bardsey Island](https://pleiades.stoa.org/places/723198389)
 
 
 ## Bargylia (Q808168)
@@ -19084,6 +19105,13 @@
  - [‘Crouciaconnum’](https://pleiades.stoa.org/places/69495)
 
 
+## Crocodilopolis (Q23952057)
+[https://www.wikidata.org/wiki/Q23952057](https://www.wikidata.org/wiki/Q23952057)  
+
+### alignments:
+ - [Krokodilopolis/Terkythis](https://pleiades.stoa.org/places/786055)
+
+
 ## Crocus Field (Q63806485)
 [https://www.wikidata.org/wiki/Q63806485](https://www.wikidata.org/wiki/Q63806485)  
 
@@ -24332,6 +24360,13 @@
  - [Frampton](https://pleiades.stoa.org/places/79468)
 
 
+## Francavilla Fontana (Q51866)
+[https://www.wikidata.org/wiki/Q51866](https://www.wikidata.org/wiki/Q51866)  
+
+### alignments:
+ - [Francavilla](https://pleiades.stoa.org/places/442587)
+
+
 ## Francavilla Marittima (Q53882)
 [https://www.wikidata.org/wiki/Q53882](https://www.wikidata.org/wiki/Q53882)  
 
@@ -26561,6 +26596,13 @@
 
 ### alignments:
  - [Ionios Kolpos/Tarentinus Sinus](https://pleiades.stoa.org/places/442621)
+
+
+## Gulf of Trieste (Q209757)
+[https://www.wikidata.org/wiki/Q209757](https://www.wikidata.org/wiki/Q209757)  
+
+### alignments:
+ - [Tergestinus Sinus](https://pleiades.stoa.org/places/187579)
 
 
 ## Gulf of Zula (Q3773167)
@@ -30027,6 +30069,13 @@
 
 ### alignments:
  - [Isaflenses](https://pleiades.stoa.org/places/299002)
+
+
+## Isauria (Q914218)
+[https://www.wikidata.org/wiki/Q914218](https://www.wikidata.org/wiki/Q914218)  
+
+### alignments:
+ - [Isauria](https://pleiades.stoa.org/places/648653)
 
 
 ## Isca Augusta (Q929778)
@@ -36333,6 +36382,13 @@
  - [Maleme](https://pleiades.stoa.org/places/865194824)
 
 
+## Mali i Polisit (Q22005551)
+[https://www.wikidata.org/wiki/Q22005551](https://www.wikidata.org/wiki/Q22005551)  
+
+### alignments:
+ - [Candaviae (mountain)](https://pleiades.stoa.org/places/481781)
+
+
 ## Malian Antikyra (Q16483484)
 [https://www.wikidata.org/wiki/Q16483484](https://www.wikidata.org/wiki/Q16483484)  
 
@@ -37094,6 +37150,13 @@
 
 ### alignments:
  - [Mausoleum of Clesippus Geganius](https://pleiades.stoa.org/places/636076369)
+
+
+## Mausoleum of Galla Placidia (Q644288)
+[https://www.wikidata.org/wiki/Q644288](https://www.wikidata.org/wiki/Q644288)  
+
+### alignments:
+ - [Mausoleum of Galla Placidia](https://pleiades.stoa.org/places/122702818)
 
 
 ## Mausoleum of Gasr Doga (Q20396636)
@@ -40072,6 +40135,13 @@
 
 ### alignments:
  - [Mumrills](https://pleiades.stoa.org/places/89246)
+
+
+## Munda (Q20089083)
+[https://www.wikidata.org/wiki/Q20089083](https://www.wikidata.org/wiki/Q20089083)  
+
+### alignments:
+ - [Munda](https://pleiades.stoa.org/places/256314)
 
 
 ## Mundelsheim Mithraeum (Q106856863)
@@ -45961,6 +46031,13 @@
  - [Pholoe (mountain)](https://pleiades.stoa.org/places/570607)
 
 
+## Photice (Q110935607)
+[https://www.wikidata.org/wiki/Q110935607](https://www.wikidata.org/wiki/Q110935607)  
+
+### alignments:
+ - [Photike](https://pleiades.stoa.org/places/531064)
+
+
 ## Photograph your local culture, help Wikipedia and win! Hide College of the Augustales (Herculaneum) (Q16542950)
 [https://www.wikidata.org/wiki/Q16542950](https://www.wikidata.org/wiki/Q16542950)  
 
@@ -46170,6 +46247,13 @@
 
 ### alignments:
  - [Picentino (river)](https://pleiades.stoa.org/places/544710173)
+
+
+## Picentinus Ager (Q142462222)
+[https://www.wikidata.org/wiki/Q142462222](https://www.wikidata.org/wiki/Q142462222)  
+
+### alignments:
+ - [Picentinus Ager](https://pleiades.stoa.org/places/433024)
 
 
 ## Pichvnari (Q25542486)
@@ -49803,13 +49887,6 @@
 
 ### alignments:
  - [Tomba Torlonia](https://pleiades.stoa.org/places/722252928)
-
-
-## Q1091447
-[https://www.wikidata.org/wiki/Q1091447](https://www.wikidata.org/wiki/Q1091447)  
-
-### alignments:
- - [Roman Amphitheater at Syracuse](https://pleiades.stoa.org/places/473876126)
 
 
 ## Q109377741
@@ -54695,13 +54772,6 @@
 
 ### alignments:
  - [Anaphe (island)](https://pleiades.stoa.org/places/599492)
-
-
-## Q2176743: Roman Theatre of Spoleto
-[https://www.wikidata.org/wiki/Q2176743](https://www.wikidata.org/wiki/Q2176743)  
-
-### alignments:
- - [Roman theater at Spoletium](https://pleiades.stoa.org/places/889907634)
 
 
 ## Q2177455: Vicus Jugarius
@@ -63882,6 +63952,13 @@
  - [Roman amphitheater at Santa Maria Capua Vetere](https://pleiades.stoa.org/places/93820013)
 
 
+## Roman amphitheatre of Syracuse (Q1091447)
+[https://www.wikidata.org/wiki/Q1091447](https://www.wikidata.org/wiki/Q1091447)  
+
+### alignments:
+ - [Roman Amphitheater at Syracuse](https://pleiades.stoa.org/places/473876126)
+
+
 ## Roman amphitheatre of Tours (Q2844421)
 [https://www.wikidata.org/wiki/Q2844421](https://www.wikidata.org/wiki/Q2844421)  
 
@@ -64811,6 +64888,13 @@
 
 ### alignments:
  - [Roman theater at Suessa Aurunca](https://pleiades.stoa.org/places/895280110)
+
+
+## Roman Theatre of Spoleto (Q2176743)
+[https://www.wikidata.org/wiki/Q2176743](https://www.wikidata.org/wiki/Q2176743)  
+
+### alignments:
+ - [Roman theater at Spoletium](https://pleiades.stoa.org/places/889907634)
 
 
 ## Roman Theatre of Sybaris (Q56476980)
