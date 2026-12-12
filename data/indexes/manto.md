@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with MANTO
-1575 alignments exist in _Pleiades_ place references as of 2026-12-11. The following list of alignments is grouped by zotkey.
+1578 alignments exist in _Pleiades_ place references as of 2026-12-12. The following list of alignments is grouped by zotkey.
 
 ## 10043139: River Asterion (Argolid)
 [https://resource.manto.unh.edu/10043139](https://resource.manto.unh.edu/10043139)  
@@ -4811,6 +4811,13 @@
  - [Hypaipa](https://pleiades.stoa.org/places/550585)
 
 
+## 11307869: Daphnous (Phocis)
+[https://resource.manto.unh.edu/11307869](https://resource.manto.unh.edu/11307869)  
+
+### alignments:
+ - [Daphnous](https://pleiades.stoa.org/places/540722)
+
+
 ## 11307892: Narycon (Locris)
 [https://resource.manto.unh.edu/11307892](https://resource.manto.unh.edu/11307892)  
 
@@ -6443,6 +6450,13 @@
  - [House of the King of Prussia](https://pleiades.stoa.org/places/812734415)
 
 
+## 11319202: Casa delle Nozze di Ercole VII 9, 47 (Pompeii)
+[https://resource.manto.unh.edu/11319202](https://resource.manto.unh.edu/11319202)  
+
+### alignments:
+ - [Casa di Marte e Venere](https://pleiades.stoa.org/places/364736858)
+
+
 ## 11319206: Private Dwelling VIII 2, 14-16 (Pompeii)
 [https://resource.manto.unh.edu/11319206](https://resource.manto.unh.edu/11319206)  
 
@@ -6483,6 +6497,13 @@
 
 ### alignments:
  - [Casa del Gallo I](https://pleiades.stoa.org/places/509508245)
+
+
+## 11319223: Casa della Calce VIII 5, 28 (Pompeii)
+[https://resource.manto.unh.edu/11319223](https://resource.manto.unh.edu/11319223)  
+
+### alignments:
+ - [House of Popidius Celsinus](https://pleiades.stoa.org/places/520361491)
 
 
 ## 11319224: Casa delle Pareti Rosse VIII 5, 37 (Pompeii)

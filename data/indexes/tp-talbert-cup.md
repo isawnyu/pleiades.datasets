@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with TP (Talbert: CUP)
-2426 alignments exist in _Pleiades_ place references as of 2026-12-11. The following list of alignments is grouped by zotkey.
+2428 alignments exist in _Pleiades_ place references as of 2026-12-12. The following list of alignments is grouped by zotkey.
 
 ## 10A1 (Talbert 2447)
 [http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace2447.html](http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace2447.html)  
@@ -7617,6 +7617,20 @@
 
 ### alignments:
  - [Centum Cellae](https://pleiades.stoa.org/places/413076)
+
+
+## 4B2 (Talbert 1618)
+[http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace1618.html](http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace1618.html)  
+
+### alignments:
+ - [Senia](https://pleiades.stoa.org/places/197505)
+
+
+## 4B2 (Talbert 1619)
+[https://web.archive.org/web/20190613004943/http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace1619.html](https://web.archive.org/web/20190613004943/http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace1619.html)  
+
+### alignments:
+ - [Ad Turres](https://pleiades.stoa.org/places/197088)
 
 
 ## 4B2 (Talbert 2967)

@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with ToposText
-5263 alignments exist in _Pleiades_ place references as of 2026-12-11. The following list of alignments is grouped by zotkey.
+5267 alignments exist in _Pleiades_ place references as of 2026-12-12. The following list of alignments is grouped by zotkey.
 
 ## 000000GEly
 [https://topostext.org/place/000000GEly](https://topostext.org/place/000000GEly)  
@@ -7550,6 +7550,13 @@
 
 ### alignments:
  - [Cale](https://pleiades.stoa.org/places/236396)
+
+
+## Calecula/Callicula (Iberia)
+[https://topostext.org/place/372000UCal](https://topostext.org/place/372000UCal)  
+
+### alignments:
+ - [Calecula/Callicula](https://pleiades.stoa.org/places/265835)
 
 
 ## Caledonia (Europe)
@@ -23341,6 +23348,13 @@
  - [Nertobriga Concordia Iulia](https://pleiades.stoa.org/places/256325)
 
 
+## Nesactium (Istria)
+[https://topostext.org/place/449140UNes](https://topostext.org/place/449140UNes)  
+
+### alignments:
+ - [Nesactium](https://pleiades.stoa.org/places/197405)
+
+
 ## Nesope (Lesvos)
 [https://topostext.org/place/392258INes](https://topostext.org/place/392258INes)  
 
@@ -31035,6 +31049,13 @@
  - [Sena Gallica](https://pleiades.stoa.org/places/413310)
 
 
+## Senia (Dalmatia)
+[https://topostext.org/place/450149USen](https://topostext.org/place/450149USen)  
+
+### alignments:
+ - [Senia](https://pleiades.stoa.org/places/197505)
+
+
 ## Sentinum (Italy)
 [https://topostext.org/place/434129USen](https://topostext.org/place/434129USen)  
 
@@ -32958,6 +32979,13 @@
 
 ### alignments:
  - [Tarra](https://pleiades.stoa.org/places/590072)
+
+
+## Tarsatica (Dalmatia)
+[https://topostext.org/place/453145UTar](https://topostext.org/place/453145UTar)  
+
+### alignments:
+ - [Tarsatica](https://pleiades.stoa.org/places/197541)
 
 
 ## Tarsus (Anatolia)

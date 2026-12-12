@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with Wikidata
-11863 alignments exist in _Pleiades_ place references as of 2026-12-11. The following list of alignments is grouped by zotkey.
+11872 alignments exist in _Pleiades_ place references as of 2026-12-12. The following list of alignments is grouped by zotkey.
 
 ## 'Adhaim (Q9143945)
 [https://www.wikidata.org/wiki/Q9143945](https://www.wikidata.org/wiki/Q9143945)  
@@ -28593,6 +28593,13 @@
  - [House of Many Colors](https://pleiades.stoa.org/places/170572803)
 
 
+## House of Mars and Venus (VII.9.47) (Q27687483)
+[https://www.wikidata.org/wiki/Q27687483](https://www.wikidata.org/wiki/Q27687483)  
+
+### alignments:
+ - [Casa di Marte e Venere](https://pleiades.stoa.org/places/364736858)
+
+
 ## House of Meleager (Q27686284)
 [https://www.wikidata.org/wiki/Q27686284](https://www.wikidata.org/wiki/Q27686284)  
 
@@ -28654,6 +28661,13 @@
 
 ### alignments:
  - [House of Plotilla](https://pleiades.stoa.org/places/583930486)
+
+
+## House of Popidius Celsinus (Q27688265)
+[https://www.wikidata.org/wiki/Q27688265](https://www.wikidata.org/wiki/Q27688265)  
+
+### alignments:
+ - [House of Popidius Celsinus](https://pleiades.stoa.org/places/520361491)
 
 
 ## House of Primigenia (IX.8.8) (Q27688567)
@@ -36284,6 +36298,13 @@
  - [Maison Carrée](https://pleiades.stoa.org/places/353133531)
 
 
+## Makarska (Q272009)
+[https://www.wikidata.org/wiki/Q272009](https://www.wikidata.org/wiki/Q272009)  
+
+### alignments:
+ - [Muccurum](https://pleiades.stoa.org/places/197386)
+
+
 ## Makli Necropolis (Q155043)
 [https://www.wikidata.org/wiki/Q155043](https://www.wikidata.org/wiki/Q155043)  
 
@@ -41376,6 +41397,13 @@
  - [Neroua (river)](https://pleiades.stoa.org/places/246517)
 
 
+## Nesactium (Q923561)
+[https://www.wikidata.org/wiki/Q923561](https://www.wikidata.org/wiki/Q923561)  
+
+### alignments:
+ - [Nesactium](https://pleiades.stoa.org/places/197405)
+
+
 ## Nesebar (Q193241)
 [https://www.wikidata.org/wiki/Q193241](https://www.wikidata.org/wiki/Q193241)  
 
@@ -46408,6 +46436,13 @@
 
 ### alignments:
  - [Peneios (river)](https://pleiades.stoa.org/places/541022)
+
+
+## Pinos Puente (Q24011322)
+[https://www.wikidata.org/wiki/Q24011322](https://www.wikidata.org/wiki/Q24011322)  
+
+### alignments:
+ - [Calecula/Callicula](https://pleiades.stoa.org/places/265835)
 
 
 ## Piomba (Q3905437)
@@ -68511,6 +68546,13 @@
  - [Sena Gallica](https://pleiades.stoa.org/places/413310)
 
 
+## Senia (Q133281817)
+[https://www.wikidata.org/wiki/Q133281817](https://www.wikidata.org/wiki/Q133281817)  
+
+### alignments:
+ - [Senia](https://pleiades.stoa.org/places/197505)
+
+
 ## Senlis (Samian Ware Discovery Site) (Q103194995)
 [https://www.wikidata.org/wiki/Q103194995](https://www.wikidata.org/wiki/Q103194995)  
 
@@ -71299,6 +71341,13 @@
  - [Suteans](https://pleiades.stoa.org/places/417249577)
 
 
+## Sutlej (Q171675)
+[https://www.wikidata.org/wiki/Q171675](https://www.wikidata.org/wiki/Q171675)  
+
+### alignments:
+ - [Zadadros/Hypasis/Sydrus (river)](https://pleiades.stoa.org/places/60110)
+
+
 ## Sutri (Q177741)
 [https://www.wikidata.org/wiki/Q177741](https://www.wikidata.org/wiki/Q177741)  
 
@@ -71998,6 +72047,13 @@
 
 ### alignments:
  - [Tarrenz](https://pleiades.stoa.org/places/187569)
+
+
+## Tarsatica (Q12643347)
+[https://www.wikidata.org/wiki/Q12643347](https://www.wikidata.org/wiki/Q12643347)  
+
+### alignments:
+ - [Tarsatica](https://pleiades.stoa.org/places/197541)
 
 
 ## Tarsus (Q134287)
@@ -73499,6 +73555,13 @@
 
 ### alignments:
  - [Temple of Mars Ultor](https://pleiades.stoa.org/places/823121346)
+
+
+## Temple of Minerva (Q11836)
+[https://www.wikidata.org/wiki/Q11836](https://www.wikidata.org/wiki/Q11836)  
+
+### alignments:
+ - [Santa Maria Sopra Minerva (Assisi)](https://pleiades.stoa.org/places/617667450)
 
 
 ## Temple of Monthu (Q3517593)
