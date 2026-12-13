@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with Wikidata
-11872 alignments exist in _Pleiades_ place references as of 2026-12-12. The following list of alignments is grouped by zotkey.
+11885 alignments exist in _Pleiades_ place references as of 2026-12-13. The following list of alignments is grouped by zotkey.
 
 ## 'Adhaim (Q9143945)
 [https://www.wikidata.org/wiki/Q9143945](https://www.wikidata.org/wiki/Q9143945)  
@@ -3902,6 +3902,13 @@
 
 ### alignments:
  - [Anariakai?](https://pleiades.stoa.org/places/884117)
+
+
+## Anartes (Q699194)
+[https://www.wikidata.org/wiki/Q699194](https://www.wikidata.org/wiki/Q699194)  
+
+### alignments:
+ - [Anartioi](https://pleiades.stoa.org/places/211407)
 
 
 ## Anatilii (Q115802890)
@@ -12887,6 +12894,13 @@
  - [Camerinum](https://pleiades.stoa.org/places/413060)
 
 
+## Camisa (Q85750267)
+[https://www.wikidata.org/wiki/Q85750267](https://www.wikidata.org/wiki/Q85750267)  
+
+### alignments:
+ - [Kamisa/Comassa](https://pleiades.stoa.org/places/628997)
+
+
 ## Camp de César (Q2935253)
 [https://www.wikidata.org/wiki/Q2935253](https://www.wikidata.org/wiki/Q2935253)  
 
@@ -14908,6 +14922,13 @@
 
 ### alignments:
  - [Castra Caecilia](https://pleiades.stoa.org/places/256083)
+
+
+## Castra Campona (Q973274)
+[https://www.wikidata.org/wiki/Q973274](https://www.wikidata.org/wiki/Q973274)  
+
+### alignments:
+ - [Campona](https://pleiades.stoa.org/places/197187)
 
 
 ## Castra Caput Stenarum (Q499858)
@@ -22728,6 +22749,13 @@
  - [Eridu](https://pleiades.stoa.org/places/912845)
 
 
+## Erikeia (Q13518342)
+[https://www.wikidata.org/wiki/Q13518342](https://www.wikidata.org/wiki/Q13518342)  
+
+### alignments:
+ - [Erikeia?](https://pleiades.stoa.org/places/579926)
+
+
 ## Erineus (Q12877275)
 [https://www.wikidata.org/wiki/Q12877275](https://www.wikidata.org/wiki/Q12877275)  
 
@@ -22756,6 +22784,13 @@
  - [Ermine Street](https://pleiades.stoa.org/places/203193875)
 
 
+## Ernaginum (Q3056779)
+[https://www.wikidata.org/wiki/Q3056779](https://www.wikidata.org/wiki/Q3056779)  
+
+### alignments:
+ - [Ernaginum](https://pleiades.stoa.org/places/148074)
+
+
 ## Eroiadai (Q13422941)
 [https://www.wikidata.org/wiki/Q13422941](https://www.wikidata.org/wiki/Q13422941)  
 
@@ -22768,6 +22803,13 @@
 
 ### alignments:
  - [Erymanthos (river)](https://pleiades.stoa.org/places/570237)
+
+
+## Erymna (Q6031359)
+[https://www.wikidata.org/wiki/Q6031359](https://www.wikidata.org/wiki/Q6031359)  
+
+### alignments:
+ - [Erymna](https://pleiades.stoa.org/places/638831)
 
 
 ## Erythini (Q65073095)
@@ -24386,6 +24428,13 @@
 
 ### alignments:
  - [Franclens](https://pleiades.stoa.org/places/167773)
+
+
+## Franks (Q43482)
+[https://www.wikidata.org/wiki/Q43482](https://www.wikidata.org/wiki/Q43482)  
+
+### alignments:
+ - [Franci](https://pleiades.stoa.org/places/108991)
 
 
 ## Franks Roman Villa (Q17647299)
@@ -32010,6 +32059,13 @@
 
 ### alignments:
  - [Kikynna?](https://pleiades.stoa.org/places/579979)
+
+
+## Kilaraza (Q85774361)
+[https://www.wikidata.org/wiki/Q85774361](https://www.wikidata.org/wiki/Q85774361)  
+
+### alignments:
+ - [*Kilaraza](https://pleiades.stoa.org/places/638920)
 
 
 ## Kilis (Q206881)
@@ -40186,6 +40242,13 @@
  - [Dard(...)](https://pleiades.stoa.org/places/207069)
 
 
+## Municipium Iasorum (Q6936623)
+[https://www.wikidata.org/wiki/Q6936623](https://www.wikidata.org/wiki/Q6936623)  
+
+### alignments:
+ - [Aquae Balissae/Municipium Iasorum](https://pleiades.stoa.org/places/197126)
+
+
 ## Mura di Fiesole (Q3328000)
 [https://www.wikidata.org/wiki/Q3328000](https://www.wikidata.org/wiki/Q3328000)  
 
@@ -44743,6 +44806,13 @@
  - [La Pared de los Moros](https://pleiades.stoa.org/places/545419657)
 
 
+## Parentium (Q21095212)
+[https://www.wikidata.org/wiki/Q21095212](https://www.wikidata.org/wiki/Q21095212)  
+
+### alignments:
+ - [Parentium](https://pleiades.stoa.org/places/197427)
+
+
 ## Parion, Theatre (Q112662697)
 [https://www.wikidata.org/wiki/Q112662697](https://www.wikidata.org/wiki/Q112662697)  
 
@@ -46163,6 +46233,13 @@
 
 ### alignments:
  - [Phyllos](https://pleiades.stoa.org/places/541056)
+
+
+## Physcus (Q6090071)
+[https://www.wikidata.org/wiki/Q6090071](https://www.wikidata.org/wiki/Q6090071)  
+
+### alignments:
+ - [Physkos](https://pleiades.stoa.org/places/599888)
 
 
 ## Pi-Ramesses (Q937930)
@@ -67495,6 +67572,13 @@
  - [Sarmizegetusa Roman amphitheater](https://pleiades.stoa.org/places/524360868)
 
 
+## Sarmizegetusa Regia (Q739802)
+[https://www.wikidata.org/wiki/Q739802](https://www.wikidata.org/wiki/Q739802)  
+
+### alignments:
+ - [Sarmizegetusa (Regia)](https://pleiades.stoa.org/places/207425)
+
+
 ## Sarno (Q1084625)
 [https://www.wikidata.org/wiki/Q1084625](https://www.wikidata.org/wiki/Q1084625)  
 
@@ -69770,6 +69854,13 @@
 
 ### alignments:
  - [Skolopoeis](https://pleiades.stoa.org/places/599940)
+
+
+## Skopelos (Q7536281)
+[https://www.wikidata.org/wiki/Q7536281](https://www.wikidata.org/wiki/Q7536281)  
+
+### alignments:
+ - [Peparethos](https://pleiades.stoa.org/places/541023)
 
 
 ## Skopje Aqueduct (Q862032)

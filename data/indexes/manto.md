@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with MANTO
-1578 alignments exist in _Pleiades_ place references as of 2026-12-12. The following list of alignments is grouped by zotkey.
+1579 alignments exist in _Pleiades_ place references as of 2026-12-13. The following list of alignments is grouped by zotkey.
 
 ## 10043139: River Asterion (Argolid)
 [https://resource.manto.unh.edu/10043139](https://resource.manto.unh.edu/10043139)  
@@ -5342,6 +5342,13 @@
 
 ### alignments:
  - [Glaukos/Telmessicus Sinus](https://pleiades.stoa.org/places/638844)
+
+
+## 11311098: Physcos (Caria)
+[https://resource.manto.unh.edu/11311098](https://resource.manto.unh.edu/11311098)  
+
+### alignments:
+ - [Physkos](https://pleiades.stoa.org/places/599888)
 
 
 ## 11311137: Rhode (Iberia)

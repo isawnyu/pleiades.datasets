@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with TP (Talbert: CUP)
-2428 alignments exist in _Pleiades_ place references as of 2026-12-12. The following list of alignments is grouped by zotkey.
+2433 alignments exist in _Pleiades_ place references as of 2026-12-13. The following list of alignments is grouped by zotkey.
 
 ## 10A1 (Talbert 2447)
 [http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace2447.html](http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace2447.html)  
@@ -3247,6 +3247,13 @@
 
 ### alignments:
  - [Theline/Col. Arelate/Constantina](https://pleiades.stoa.org/places/148217)
+
+
+## 1B5 (Talbert 785)
+[http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace785.html](http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace785.html)  
+
+### alignments:
+ - [Ernaginum](https://pleiades.stoa.org/places/148074)
 
 
 ## 1B5 (Talbert 786)
@@ -6973,6 +6980,13 @@
  - [Bulla Regia](https://pleiades.stoa.org/places/314912)
 
 
+## 4A1 (Talbert 1524)
+[http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace1524.html](http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace1524.html)  
+
+### alignments:
+ - [‘Tartursanis’](https://pleiades.stoa.org/places/197542)
+
+
 ## 4A1 (Talbert 1537)
 [http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace1537.html](http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace1537.html)  
 
@@ -7013,6 +7027,13 @@
 
 ### alignments:
  - [Vindobona](https://pleiades.stoa.org/places/128537)
+
+
+## 4A1 (Talbert 1565)
+[http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace1565.html](http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace1565.html)  
+
+### alignments:
+ - [‘Viscellis’](https://pleiades.stoa.org/places/197584)
 
 
 ## 4A1 (Talbert 1584)
@@ -7169,6 +7190,13 @@
  - [Neviodunum](https://pleiades.stoa.org/places/197408)
 
 
+## 4A3 (Talbert 1549)
+[http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace1549.html](http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace1549.html)  
+
+### alignments:
+ - [Arrabona](https://pleiades.stoa.org/places/197141)
+
+
 ## 4A3 (Talbert 1550)
 [http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace1550.html](http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace1550.html)  
 
@@ -7188,6 +7216,13 @@
 
 ### alignments:
  - [Aqua Viva](https://pleiades.stoa.org/places/197129)
+
+
+## 4A3 (Talbert 1592)
+[http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace1592.html](http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace1592.html)  
+
+### alignments:
+ - [Populi](https://pleiades.stoa.org/places/197454)
 
 
 ## 4A3 (Talbert 1606)

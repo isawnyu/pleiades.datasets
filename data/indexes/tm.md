@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with TM
-5249 alignments exist in _Pleiades_ place references as of 2026-12-12. The following list of alignments is grouped by zotkey.
+5255 alignments exist in _Pleiades_ place references as of 2026-12-13. The following list of alignments is grouped by zotkey.
 
 ## 
 []()  
@@ -15358,6 +15358,13 @@
  - [Romula](https://pleiades.stoa.org/places/197477)
 
 
+## GEO ID 29112
+[http://www.trismegistos.org/place/29112](http://www.trismegistos.org/place/29112)  
+
+### alignments:
+ - [Aquae Balissae/Municipium Iasorum](https://pleiades.stoa.org/places/197126)
+
+
 ## GEO ID 29115: Siscia (Sisak)
 [https://www.trismegistos.org/place/29115](https://www.trismegistos.org/place/29115)  
 
@@ -15720,6 +15727,13 @@
 
 ### alignments:
  - [In Alperio](https://pleiades.stoa.org/places/197318)
+
+
+## GEO ID 29588
+[http://www.trismegistos.org/place/29588](http://www.trismegistos.org/place/29588)  
+
+### alignments:
+ - [*Malves(i)a](https://pleiades.stoa.org/places/207263)
 
 
 ## GEO ID 29601: Municipium S( ) (Pljevlja)
@@ -20113,6 +20127,13 @@
  - [Loryma](https://pleiades.stoa.org/places/599774)
 
 
+## GEO ID 34221
+[http://www.trismegistos.org/place/34221](http://www.trismegistos.org/place/34221)  
+
+### alignments:
+ - [Physkos](https://pleiades.stoa.org/places/599888)
+
+
 ## GEO ID 34222: Pidasa (Cert Osman Kale)
 [https://www.trismegistos.org/place/34222](https://www.trismegistos.org/place/34222)  
 
@@ -20790,6 +20811,13 @@
 
 ### alignments:
  - [Antiana](https://pleiades.stoa.org/places/197120)
+
+
+## GEO ID 35869
+[http://www.trismegistos.org/place/35869](http://www.trismegistos.org/place/35869)  
+
+### alignments:
+ - [Ad Militare](https://pleiades.stoa.org/places/197073)
 
 
 ## GEO ID 3586: Aphrodisias (Geira)
@@ -30254,6 +30282,13 @@
  - [Latobici](https://pleiades.stoa.org/places/197344)
 
 
+## GEO ID 43943
+[http://www.trismegistos.org/place/43943](http://www.trismegistos.org/place/43943)  
+
+### alignments:
+ - [Darnithithi](https://pleiades.stoa.org/places/211426)
+
+
 ## GEO ID 43946: Naulochos
 [http://www.trismegistos.org/place/43946](http://www.trismegistos.org/place/43946)  
 
@@ -33573,6 +33608,13 @@
 
 ### alignments:
  - [Pambotadai](https://pleiades.stoa.org/places/585940)
+
+
+## GEO ID 60682
+[https://www.trismegistos.org/place/60682](https://www.trismegistos.org/place/60682)  
+
+### alignments:
+ - [Erikeia?](https://pleiades.stoa.org/places/579926)
 
 
 ## GEO ID 60683: Anakaia (Mygdaleza)

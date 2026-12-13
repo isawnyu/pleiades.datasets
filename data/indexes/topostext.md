@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with ToposText
-5267 alignments exist in _Pleiades_ place references as of 2026-12-12. The following list of alignments is grouped by zotkey.
+5270 alignments exist in _Pleiades_ place references as of 2026-12-13. The following list of alignments is grouped by zotkey.
 
 ## 000000GEly
 [https://topostext.org/place/000000GEly](https://topostext.org/place/000000GEly)  
@@ -11708,6 +11708,13 @@
 
 ### alignments:
  - [Erineos](https://pleiades.stoa.org/places/540769)
+
+
+## Ernaginum (Narbonensis)
+[https://topostext.org/place/438047UErn](https://topostext.org/place/438047UErn)  
+
+### alignments:
+ - [Ernaginum](https://pleiades.stoa.org/places/148074)
 
 
 ## Erochos (Phokida)
@@ -25758,6 +25765,13 @@
  - [Parauaea](https://pleiades.stoa.org/places/481945)
 
 
+## Parentium (Istria)
+[https://topostext.org/place/452136UPar](https://topostext.org/place/452136UPar)  
+
+### alignments:
+ - [Parentium](https://pleiades.stoa.org/places/197427)
+
+
 ## Pargasa/Bargasa (Caria)
 [https://topostext.org/place/370278UPar](https://topostext.org/place/370278UPar)  
 
@@ -30584,6 +30598,13 @@
 
 ### alignments:
  - [Sarka](https://pleiades.stoa.org/places/707618)
+
+
+## Sarmizegetusa Regia (Dacia)
+[https://topostext.org/place/456233SSar](https://topostext.org/place/456233SSar)  
+
+### alignments:
+ - [Sarmizegetusa (Regia)](https://pleiades.stoa.org/places/207425)
 
 
 ## Sarmizegetusa Ulpia Traiana (Dacia)
