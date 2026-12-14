@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with Paus. (Spiro: Perseus)
-615 alignments exist in _Pleiades_ place references as of 2026-12-13. The following list of alignments is grouped by zotkey.
+620 alignments exist in _Pleiades_ place references as of 2026-12-14. The following list of alignments is grouped by zotkey.
 
 ## 1.1.2
 [http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:1.1.2](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:1.1.2)  
@@ -387,6 +387,7 @@
  - [Hypsous (settlement)](https://pleiades.stoa.org/places/570303)
  - [Kalamai](https://pleiades.stoa.org/places/570323)
  - [Kelenderis](https://pleiades.stoa.org/places/573281)
+ - [Kerausion (mountain)](https://pleiades.stoa.org/places/573285)
  - [Koddinou Petra](https://pleiades.stoa.org/places/550653)
  - [Kyrtones](https://pleiades.stoa.org/places/540898)
  - [Makaria](https://pleiades.stoa.org/places/580018)
@@ -3615,10 +3616,19 @@
 
 
 ## 8.25.1
+[http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-eng1:8.25.1](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-eng1:8.25.1)  
+
+### alignments:
+ - [Arsen (river)](https://pleiades.stoa.org/places/570115)
+
+
+## 8.25.1
 [http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:8.25.1](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:8.25.1)  
 
 ### alignments:
  - [Aphrodision (mountain)](https://pleiades.stoa.org/places/570094)
+ - [Aphrodision](https://pleiades.stoa.org/places/573102)
+ - [Kaous](https://pleiades.stoa.org/places/573271)
  - [Methana/Arsinoe](https://pleiades.stoa.org/places/570482)
  - [Psophis](https://pleiades.stoa.org/places/570638)
  - [Tropaia](https://pleiades.stoa.org/places/573575)
@@ -3701,6 +3711,7 @@
 ### alignments:
  - [Akontion (Arcadian settlement)](https://pleiades.stoa.org/places/573066)
  - [Belmina](https://pleiades.stoa.org/places/570151)
+ - [Dipoinai/Dipoina](https://pleiades.stoa.org/places/573187)
  - [Gortys](https://pleiades.stoa.org/places/570267)
  - [Kalliai/Kallia](https://pleiades.stoa.org/places/573270)
  - [Kynouria (Arcadia)](https://pleiades.stoa.org/places/573322)
@@ -3754,6 +3765,7 @@
 [http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:8.28.7](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:8.28.7)  
 
 ### alignments:
+ - [Brentheates (river)](https://pleiades.stoa.org/places/573154)
  - [Brenthe](https://pleiades.stoa.org/places/570168)
  - [Paraebasium](https://pleiades.stoa.org/places/958446605)
 
@@ -3763,6 +3775,7 @@
 
 ### alignments:
  - [Bathos](https://pleiades.stoa.org/places/570149)
+ - [Bathos](https://pleiades.stoa.org/places/573139)
 
 
 ## 8.29.5
@@ -3847,7 +3860,15 @@
 [http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:8.34.6](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:8.34.6)  
 
 ### alignments:
+ - [Hermaion](https://pleiades.stoa.org/places/573249)
  - [Nymphas](https://pleiades.stoa.org/places/573392)
+
+
+## 8.34
+[http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-eng1:8.34](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-eng1:8.34)  
+
+### alignments:
+ - [Gatheai](https://pleiades.stoa.org/places/570255)
 
 
 ## 8.35.10
@@ -3855,6 +3876,7 @@
 
 ### alignments:
  - [Polou](https://pleiades.stoa.org/places/573471)
+ - [Schoineus](https://pleiades.stoa.org/places/573507)
 
 
 ## 8.35.1
@@ -3864,6 +3886,14 @@
  - [Malous](https://pleiades.stoa.org/places/573356)
  - [Phaidrias](https://pleiades.stoa.org/places/573442)
  - [Skyros (river)](https://pleiades.stoa.org/places/573527)
+
+
+## 8.35.3
+[http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:8.35.3](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:8.35.3)  
+
+### alignments:
+ - [Hermaion](https://pleiades.stoa.org/places/573250)
+ - [Theious (river)](https://pleiades.stoa.org/places/570719)
 
 
 ## 8.35.5
@@ -3914,6 +3944,13 @@
 
 
 ## 8.36.1-2
+[http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-eng1:8.36.1](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-eng1:8.36.1)  
+
+### alignments:
+ - [Mylaon? (river)](https://pleiades.stoa.org/places/570492)
+
+
+## 8.36.1-2
 [http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:8.36.1](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:8.36.1)  
 
 ### alignments:
@@ -3953,6 +3990,7 @@
 
 ### alignments:
  - [Elaphos (river)](https://pleiades.stoa.org/places/570214)
+ - [Lykoa](https://pleiades.stoa.org/places/570442)
  - [Mainalion Pedion](https://pleiades.stoa.org/places/570450)
  - [Paliskios](https://pleiades.stoa.org/places/573424)
 
@@ -3986,6 +4024,7 @@
 [http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:8.38.2](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:8.38.2)  
 
 ### alignments:
+ - [Olympos](https://pleiades.stoa.org/places/573407)
  - [Sanctuary of Zeus Lykaios](https://pleiades.stoa.org/places/570764)
 
 
@@ -4077,6 +4116,7 @@
 
 ### alignments:
  - [Kotilion (mountain)](https://pleiades.stoa.org/places/570377)
+ - [Kotilon](https://pleiades.stoa.org/places/573306)
 
 
 ## 8.41.2
@@ -4112,6 +4152,13 @@
 
 ### alignments:
  - [Palatinus Mons](https://pleiades.stoa.org/places/971691208)
+
+
+## 8.43.4
+[http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:8.43.4](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:8.43.4)  
+
+### alignments:
+ - [Gainounia](https://pleiades.stoa.org/places/92145)
 
 
 ## 8.44.2
@@ -4334,6 +4381,7 @@
 [http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-eng1:9.19.3](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-eng1:9.19.3)  
 
 ### alignments:
+ - [Glisas](https://pleiades.stoa.org/places/540791)
  - [Thermodon (river)](https://pleiades.stoa.org/places/543884)
 
 
@@ -4448,6 +4496,7 @@
 
 ### alignments:
  - [Thisbe](https://pleiades.stoa.org/places/541146)
+ - [Unnamed levee (near Thisbe)](https://pleiades.stoa.org/places/541337)
 
 
 ## 9.32.4

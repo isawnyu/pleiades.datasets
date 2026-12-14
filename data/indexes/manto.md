@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with MANTO
-1579 alignments exist in _Pleiades_ place references as of 2026-12-13. The following list of alignments is grouped by zotkey.
+1587 alignments exist in _Pleiades_ place references as of 2026-12-14. The following list of alignments is grouped by zotkey.
 
 ## 10043139: River Asterion (Argolid)
 [https://resource.manto.unh.edu/10043139](https://resource.manto.unh.edu/10043139)  
@@ -658,6 +658,13 @@
 
 ### alignments:
  - [Soumateon/Soumetia](https://pleiades.stoa.org/places/573529)
+
+
+## 10137166: Lycoa (Arcadia)
+[https://resource.manto.unh.edu/10137166](https://resource.manto.unh.edu/10137166)  
+
+### alignments:
+ - [Lykoa](https://pleiades.stoa.org/places/570442)
 
 
 ## 10137168: Alipheira
@@ -2907,6 +2914,13 @@
  - [Hekale?](https://pleiades.stoa.org/places/579944)
 
 
+## 10769600: Bathos (Arcadia)
+[https://resource.manto.unh.edu/10769600](https://resource.manto.unh.edu/10769600)  
+
+### alignments:
+ - [Bathos](https://pleiades.stoa.org/places/573139)
+
+
 ## 10769639: Ascalon (the Levant)
 [https://resource.manto.unh.edu/10769639](https://resource.manto.unh.edu/10769639)  
 
@@ -3586,6 +3600,13 @@
  - [Pactolus (river)](https://pleiades.stoa.org/places/550794)
 
 
+## 11296880: Caous (Arcadia)
+[https://resource.manto.unh.edu/11296880](https://resource.manto.unh.edu/11296880)  
+
+### alignments:
+ - [Kaous](https://pleiades.stoa.org/places/573271)
+
+
 ## 11296888: Old Mantineia (Arcadia)
 [https://resource.manto.unh.edu/11296888](https://resource.manto.unh.edu/11296888)  
 
@@ -4249,6 +4270,13 @@
 
 ### alignments:
  - [Aretias/Areonesos (islands)](https://pleiades.stoa.org/places/857042)
+
+
+## 11303812: Lipara (city)
+[https://resource.manto.unh.edu/11303812](https://resource.manto.unh.edu/11303812)  
+
+### alignments:
+ - [Lipara (settlement)](https://pleiades.stoa.org/places/462283)
 
 
 ## 11304146: Selinous (Sicily)
@@ -6079,6 +6107,13 @@
  - [Melita/Malta (island)](https://pleiades.stoa.org/places/462311)
 
 
+## 11315280: Cape Pachynos (Sicily)
+[https://resource.manto.unh.edu/11315280](https://resource.manto.unh.edu/11315280)  
+
+### alignments:
+ - [Pachynum (promontory)](https://pleiades.stoa.org/places/462405)
+
+
 ## 11315307: Rhaicalos (Chalcidice)
 [https://resource.manto.unh.edu/11315307](https://resource.manto.unh.edu/11315307)  
 
@@ -7136,6 +7171,13 @@
  - [Olynthos](https://pleiades.stoa.org/places/491678)
 
 
+## 11324089: River Acis (Sicily)
+[https://resource.manto.unh.edu/11324089](https://resource.manto.unh.edu/11324089)  
+
+### alignments:
+ - [Acis (river)](https://pleiades.stoa.org/places/462066)
+
+
 ## 11324108: Acte (Chalcidice)
 [https://resource.manto.unh.edu/11324108](https://resource.manto.unh.edu/11324108)  
 
@@ -7911,6 +7953,13 @@
 
 ### alignments:
  - [Campus Martius](https://pleiades.stoa.org/places/422863)
+
+
+## 11332169: River Amenanus (Sicily)
+[https://resource.manto.unh.edu/11332169](https://resource.manto.unh.edu/11332169)  
+
+### alignments:
+ - [Amenanus (river)](https://pleiades.stoa.org/places/462092)
 
 
 ## 11332172: Tauromenium (Sicily)
@@ -9915,6 +9964,13 @@
 
 ### alignments:
  - [Coronea](https://pleiades.stoa.org/places/540717)
+
+
+## 9651957: Glisas (Boiotia)
+[https://resource.manto.unh.edu/9651957](https://resource.manto.unh.edu/9651957)  
+
+### alignments:
+ - [Glisas](https://pleiades.stoa.org/places/540791)
 
 
 ## 9688190: Enete (Paphlagonia)

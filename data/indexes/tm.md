@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with TM
-5255 alignments exist in _Pleiades_ place references as of 2026-12-13. The following list of alignments is grouped by zotkey.
+5257 alignments exist in _Pleiades_ place references as of 2026-12-14. The following list of alignments is grouped by zotkey.
 
 ## 
 []()  
@@ -19350,6 +19350,13 @@
  - [Delion](https://pleiades.stoa.org/places/540725)
 
 
+## GEO ID 33348
+[http://www.trismegistos.org/place/33348](http://www.trismegistos.org/place/33348)  
+
+### alignments:
+ - [Glisas](https://pleiades.stoa.org/places/540791)
+
+
 ## GEO ID 33349: Haliartos (Kastri Maziou)
 [http://www.trismegistos.org/place/33349](http://www.trismegistos.org/place/33349)  
 
@@ -25167,6 +25174,13 @@
 
 ### alignments:
  - [Iustiniani Pons](https://pleiades.stoa.org/places/844957)
+
+
+## GEO ID 41370
+[http://www.trismegistos.org/place/41370](http://www.trismegistos.org/place/41370)  
+
+### alignments:
+ - [‘Potomia Cepora’](https://pleiades.stoa.org/places/845046)
 
 
 ## GEO ID 41373: Virasia (Doğantepe)

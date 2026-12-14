@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with TP (Talbert: CUP)
-2433 alignments exist in _Pleiades_ place references as of 2026-12-13. The following list of alignments is grouped by zotkey.
+2435 alignments exist in _Pleiades_ place references as of 2026-12-14. The following list of alignments is grouped by zotkey.
 
 ## 10A1 (Talbert 2447)
 [http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace2447.html](http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace2447.html)  
@@ -2687,6 +2687,13 @@
 
 ### alignments:
  - [Fanum Martis/Civitas Coriosolitum](https://pleiades.stoa.org/places/69507)
+
+
+## 1B2 (Talbert 672)
+[http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace672.html](http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace672.html)  
+
+### alignments:
+ - [Conbaristum?](https://pleiades.stoa.org/places/138303)
 
 
 ## 1B2 (Talbert 687)
@@ -14106,6 +14113,13 @@
 
 ### alignments:
  - [‘Mandris’](https://pleiades.stoa.org/places/845010)
+
+
+## 8A3 (Talbert 2115)
+[http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace2115.html](http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace2115.html)  
+
+### alignments:
+ - [‘Potomia Cepora’](https://pleiades.stoa.org/places/845046)
 
 
 ## 8A3 (Talbert 3126)

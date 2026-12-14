@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with Wikidata
-11885 alignments exist in _Pleiades_ place references as of 2026-12-13. The following list of alignments is grouped by zotkey.
+11893 alignments exist in _Pleiades_ place references as of 2026-12-14. The following list of alignments is grouped by zotkey.
 
 ## 'Adhaim (Q9143945)
 [https://www.wikidata.org/wiki/Q9143945](https://www.wikidata.org/wiki/Q9143945)  
@@ -20647,6 +20647,13 @@
  - [Dionysiades (islands)](https://pleiades.stoa.org/places/589763)
 
 
+## Dipoena (Q48781570)
+[https://www.wikidata.org/wiki/Q48781570](https://www.wikidata.org/wiki/Q48781570)  
+
+### alignments:
+ - [Dipoinai/Dipoina](https://pleiades.stoa.org/places/573187)
+
+
 ## Dipylon (Q3708916)
 [https://www.wikidata.org/wiki/Q3708916](https://www.wikidata.org/wiki/Q3708916)  
 
@@ -25153,6 +25160,13 @@
  - [Gimtu](https://pleiades.stoa.org/places/889522884)
 
 
+## Gatheae (Q60791914)
+[https://www.wikidata.org/wiki/Q60791914](https://www.wikidata.org/wiki/Q60791914)  
+
+### alignments:
+ - [Gatheai](https://pleiades.stoa.org/places/570255)
+
+
 ## Gaugamela (Q180179)
 [https://www.wikidata.org/wiki/Q180179](https://www.wikidata.org/wiki/Q180179)  
 
@@ -25734,6 +25748,13 @@
 
 ### alignments:
  - [Glenlochar Roman Fort](https://pleiades.stoa.org/places/92163)
+
+
+## Glisas (Q11924352)
+[https://www.wikidata.org/wiki/Q11924352](https://www.wikidata.org/wiki/Q11924352)  
+
+### alignments:
+ - [Glisas](https://pleiades.stoa.org/places/540791)
 
 
 ## Glyfa ancient cemetery (Q38281183)
@@ -31185,6 +31206,13 @@
  - [Kānī Shāyah](https://pleiades.stoa.org/places/743192303)
 
 
+## Kaous (Q16329953)
+[https://www.wikidata.org/wiki/Q16329953](https://www.wikidata.org/wiki/Q16329953)  
+
+### alignments:
+ - [Kaous](https://pleiades.stoa.org/places/573271)
+
+
 ## Kara Tepe (Q4213429)
 [https://www.wikidata.org/wiki/Q4213429](https://www.wikidata.org/wiki/Q4213429)  
 
@@ -31737,6 +31765,13 @@
 
 ### alignments:
  - [Hieron/Arbion? M.](https://pleiades.stoa.org/places/589808)
+
+
+## Kerausion (Q133810034)
+[https://www.wikidata.org/wiki/Q133810034](https://www.wikidata.org/wiki/Q133810034)  
+
+### alignments:
+ - [Kerausion (mountain)](https://pleiades.stoa.org/places/573285)
 
 
 ## Kerkenes (Q1336601)
@@ -35142,6 +35177,13 @@
  - [Litas (river)](https://pleiades.stoa.org/places/678268)
 
 
+## Lithares (Q38281816)
+[https://www.wikidata.org/wiki/Q38281816](https://www.wikidata.org/wiki/Q38281816)  
+
+### alignments:
+ - [Trapheia?](https://pleiades.stoa.org/places/541158)
+
+
 ## Little Ararat (Q4278782)
 [https://www.wikidata.org/wiki/Q4278782](https://www.wikidata.org/wiki/Q4278782)  
 
@@ -35800,6 +35842,13 @@
  - [Lycian League](https://pleiades.stoa.org/places/68843864)
 
 
+## Lycoa (Q11934312)
+[https://www.wikidata.org/wiki/Q11934312](https://www.wikidata.org/wiki/Q11934312)  
+
+### alignments:
+ - [Lykoa](https://pleiades.stoa.org/places/570442)
+
+
 ## Lycoreia (Q5975192)
 [https://www.wikidata.org/wiki/Q5975192](https://www.wikidata.org/wiki/Q5975192)  
 
@@ -35973,6 +36022,7 @@
  - [Regio VII, Pompeii](https://pleiades.stoa.org/places/599902893)
  - [Roman Odeon of Gortyn](https://pleiades.stoa.org/places/481346137)
  - [Sanctuary of the Muses](https://pleiades.stoa.org/places/540951)
+ - [Schoineus](https://pleiades.stoa.org/places/573507)
  - [Side](https://pleiades.stoa.org/places/570669)
  - [Siriopaiones](https://pleiades.stoa.org/places/501614)
  - [Small Temple of Bel](https://pleiades.stoa.org/places/246255506)
@@ -45091,6 +45141,13 @@
 
 ### alignments:
  - [Patronus tomb](https://pleiades.stoa.org/places/52737372)
+
+
+## Patsouria Rema (Q25014828)
+[https://www.wikidata.org/wiki/Q25014828](https://www.wikidata.org/wiki/Q25014828)  
+
+### alignments:
+ - [Arsen (river)](https://pleiades.stoa.org/places/570115)
 
 
 ## Paulenca (Q6067426)

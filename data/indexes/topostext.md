@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with ToposText
-5270 alignments exist in _Pleiades_ place references as of 2026-12-13. The following list of alignments is grouped by zotkey.
+5273 alignments exist in _Pleiades_ place references as of 2026-12-14. The following list of alignments is grouped by zotkey.
 
 ## 000000GEly
 [https://topostext.org/place/000000GEly](https://topostext.org/place/000000GEly)  
@@ -680,6 +680,13 @@
 
 ### alignments:
  - [Acinippo/Ronda la Vieja](https://pleiades.stoa.org/places/255950)
+
+
+## Acis (Sicily)
+[https://topostext.org/place/378153WAci](https://topostext.org/place/378153WAci)  
+
+### alignments:
+ - [Acis (river)](https://pleiades.stoa.org/places/462066)
 
 
 ## Acrae (Sicily)
@@ -3560,6 +3567,13 @@
  - [Aphrodision](https://pleiades.stoa.org/places/707468)
 
 
+## Aphrodision forest (Arkadia)
+[https://topostext.org/place/378219LAph](https://topostext.org/place/378219LAph)  
+
+### alignments:
+ - [Aphrodision](https://pleiades.stoa.org/places/573102)
+
+
 ## Aphrodisios R. (Lesbos)  Kavouropotamos - Αφροδίσιος
 [https://topostext.org/place/393263WAph](https://topostext.org/place/393263WAph)  
 
@@ -4832,6 +4846,13 @@
 
 ### alignments:
  - [Arsada](https://pleiades.stoa.org/places/638764)
+
+
+## Arsen R. (Eleia)
+[https://topostext.org/place/378218WArs](https://topostext.org/place/378218WArs)  
+
+### alignments:
+ - [Arsen (river)](https://pleiades.stoa.org/places/570115)
 
 
 ## Arsenal (Athens Agora)
