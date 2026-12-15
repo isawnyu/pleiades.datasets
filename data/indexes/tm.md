@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with TM
-5257 alignments exist in _Pleiades_ place references as of 2026-12-14. The following list of alignments is grouped by zotkey.
+5266 alignments exist in _Pleiades_ place references as of 2026-12-15. The following list of alignments is grouped by zotkey.
 
 ## 
 []()  
@@ -3980,6 +3980,13 @@
  - [Bouthroton](https://pleiades.stoa.org/places/530824)
 
 
+## GEO ID 12134
+[http://www.trismegistos.org/place/12134](http://www.trismegistos.org/place/12134)  
+
+### alignments:
+ - [Byllis](https://pleiades.stoa.org/places/481777)
+
+
 ## GEO ID 1213: Laconia
 [http://www.trismegistos.org/place/1213](http://www.trismegistos.org/place/1213)  
 
@@ -3992,6 +3999,13 @@
 
 ### alignments:
  - [Herakleia Sintike](https://pleiades.stoa.org/places/491616)
+
+
+## GEO ID 12146
+[http://www.trismegistos.org/place/12146](http://www.trismegistos.org/place/12146)  
+
+### alignments:
+ - [Ceramia(e)?](https://pleiades.stoa.org/places/481784)
 
 
 ## GEO ID 12156: Stobi (Kavadarci)
@@ -4027,6 +4041,13 @@
 
 ### alignments:
  - [Neapolis/Theodosias](https://pleiades.stoa.org/places/707587)
+
+
+## GEO ID 12186
+[https://www.trismegistos.org/place/12186](https://www.trismegistos.org/place/12186)  
+
+### alignments:
+ - [Neapolis Theodorias](https://pleiades.stoa.org/places/373864)
 
 
 ## GEO ID 12219: Apulia
@@ -4097,6 +4118,13 @@
 
 ### alignments:
  - [Laodicea](https://pleiades.stoa.org/places/668290)
+
+
+## GEO ID 12240
+[http://www.trismegistos.org/place/12240](http://www.trismegistos.org/place/12240)  
+
+### alignments:
+ - [Humagum](https://pleiades.stoa.org/places/197308)
 
 
 ## GEO ID 12244: Acelum (Asolo)
@@ -4470,6 +4498,13 @@
  - [Podandus](https://pleiades.stoa.org/places/648742)
 
 
+## GEO ID 1298
+[http://www.trismegistos.org/place/1298](http://www.trismegistos.org/place/1298)  
+
+### alignments:
+ - [[Manlau]](https://pleiades.stoa.org/places/756599)
+
+
 ## GEO ID 13097: Beroia (Aleppo)
 [http://www.trismegistos.org/place/13097](http://www.trismegistos.org/place/13097)  
 
@@ -4575,6 +4610,13 @@
  - [Saqqarah](https://pleiades.stoa.org/places/796289136)
 
 
+## GEO ID 1350
+[http://www.trismegistos.org/place/1350](http://www.trismegistos.org/place/1350)  
+
+### alignments:
+ - [Mendes](https://pleiades.stoa.org/places/741518)
+
+
 ## GEO ID 13524: Ipet-sout (Karnak)
 [http://www.trismegistos.org/place/13524](http://www.trismegistos.org/place/13524)  
 
@@ -4594,6 +4636,13 @@
 
 ### alignments:
  - [Kephisos (river)](https://pleiades.stoa.org/places/579974)
+
+
+## GEO ID 13584
+[http://www.trismegistos.org/place/13584](http://www.trismegistos.org/place/13584)  
+
+### alignments:
+ - [Alphe(i)os (river)](https://pleiades.stoa.org/places/570067)
 
 
 ## GEO ID 1359: Mermertha
@@ -4910,6 +4959,13 @@
 
 ### alignments:
  - [Nabla](https://pleiades.stoa.org/places/741527)
+
+
+## GEO ID 1415
+[http://www.trismegistos.org/place/1415](http://www.trismegistos.org/place/1415)  
+
+### alignments:
+ - [Nagidos](https://pleiades.stoa.org/places/648717)
 
 
 ## GEO ID 14167: Saronikos Pontos
@@ -10438,6 +10494,13 @@
 
 ### alignments:
  - [Frisii](https://pleiades.stoa.org/places/98962)
+
+
+## GEO ID 19868
+[http://www.trismegistos.org/place/19868](http://www.trismegistos.org/place/19868)  
+
+### alignments:
+ - [Sequani](https://pleiades.stoa.org/places/167922)
 
 
 ## GEO ID 19875: Caurium (Coria)

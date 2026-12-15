@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with MANTO
-1587 alignments exist in _Pleiades_ place references as of 2026-12-14. The following list of alignments is grouped by zotkey.
+1597 alignments exist in _Pleiades_ place references as of 2026-12-15. The following list of alignments is grouped by zotkey.
 
 ## 10043139: River Asterion (Argolid)
 [https://resource.manto.unh.edu/10043139](https://resource.manto.unh.edu/10043139)  
@@ -4209,6 +4209,13 @@
  - [Sigeion](https://pleiades.stoa.org/places/550877)
 
 
+## 11303240: Mendes (Egypt)
+[https://resource.manto.unh.edu/11303240](https://resource.manto.unh.edu/11303240)  
+
+### alignments:
+ - [Mendes](https://pleiades.stoa.org/places/727156)
+
+
 ## 11303256: Aiolia
 [https://resource.manto.unh.edu/11303256](https://resource.manto.unh.edu/11303256)  
 
@@ -4685,6 +4692,13 @@
  - [Thebai Phthiotides](https://pleiades.stoa.org/places/541137)
 
 
+## 11307380: Coroneia (Thessaly)
+[https://resource.manto.unh.edu/11307380](https://resource.manto.unh.edu/11307380)  
+
+### alignments:
+ - [Koroneia](https://pleiades.stoa.org/places/543756)
+
+
 ## 11307381: Thaumacoi (Thessaly)
 [https://resource.manto.unh.edu/11307381](https://resource.manto.unh.edu/11307381)  
 
@@ -4830,6 +4844,13 @@
 
 ### alignments:
  - [Aigys](https://pleiades.stoa.org/places/570052)
+
+
+## 11307842: Mount Phalacra (Troad)
+[https://resource.manto.unh.edu/11307842](https://resource.manto.unh.edu/11307842)  
+
+### alignments:
+ - [Phalakrai](https://pleiades.stoa.org/places/550818)
 
 
 ## 11307857: Hypaipa (Lydia/Maionia)
@@ -5000,6 +5021,13 @@
  - [Leben](https://pleiades.stoa.org/places/589901)
 
 
+## 11309237: Polichne (Megarid)
+[https://resource.manto.unh.edu/11309237](https://resource.manto.unh.edu/11309237)  
+
+### alignments:
+ - [Polichne (Megaris)](https://pleiades.stoa.org/places/73380485)
+
+
 ## 11309241: the Pharmacoussai (islands)
 [https://resource.manto.unh.edu/11309241](https://resource.manto.unh.edu/11309241)  
 
@@ -5040,6 +5068,13 @@
 
 ### alignments:
  - [Kephisia](https://pleiades.stoa.org/places/579972)
+
+
+## 11309386: Oitaia (Thessaly)
+[https://resource.manto.unh.edu/11309386](https://resource.manto.unh.edu/11309386)  
+
+### alignments:
+ - [Oetaea](https://pleiades.stoa.org/places/459079593)
 
 
 ## 11309420: Cranioi (Cephallenia)
@@ -5512,6 +5547,13 @@
  - [Saraceno di Favara](https://pleiades.stoa.org/places/462484)
 
 
+## 11312019: Castabala (Cappadocia)
+[https://resource.manto.unh.edu/11312019](https://resource.manto.unh.edu/11312019)  
+
+### alignments:
+ - [Hierapolis/Kastabala](https://pleiades.stoa.org/places/658481)
+
+
 ## 11312024: Tieion (Paphlagonia)
 [https://resource.manto.unh.edu/11312024](https://resource.manto.unh.edu/11312024)  
 
@@ -5839,6 +5881,13 @@
 
 ### alignments:
  - [Pyrgi](https://pleiades.stoa.org/places/433061)
+
+
+## 11313692: Lavinium (Italy)
+[https://resource.manto.unh.edu/11313692](https://resource.manto.unh.edu/11313692)  
+
+### alignments:
+ - [Lavinium](https://pleiades.stoa.org/places/422960)
 
 
 ## 11313695: Ardea (Italy)
@@ -7969,6 +8018,13 @@
  - [Tauromenium](https://pleiades.stoa.org/places/462506)
 
 
+## 11332174: Thapsos (Sicily)
+[https://resource.manto.unh.edu/11332174](https://resource.manto.unh.edu/11332174)  
+
+### alignments:
+ - [Thapsos](https://pleiades.stoa.org/places/462511)
+
+
 ## 11332908: Deultum (Thrace)
 [https://resource.manto.unh.edu/11332908](https://resource.manto.unh.edu/11332908)  
 
@@ -8873,6 +8929,13 @@
  - [Euenos (river)](https://pleiades.stoa.org/places/540780)
 
 
+## 8253985: River Alpheios (Peloponnese)
+[https://resource.manto.unh.edu/8253985](https://resource.manto.unh.edu/8253985)  
+
+### alignments:
+ - [Alphe(i)os (river)](https://pleiades.stoa.org/places/570067)
+
+
 ## 8253986: River Peneios (river in Elis)
 [https://resource.manto.unh.edu/8253986](https://resource.manto.unh.edu/8253986)  
 
@@ -9740,6 +9803,13 @@
 
 ### alignments:
  - [Eleutherai](https://pleiades.stoa.org/places/540756)
+
+
+## 9613051: Spring and River Dirce (Thebes)
+[https://resource.manto.unh.edu/9613051](https://resource.manto.unh.edu/9613051)  
+
+### alignments:
+ - [Dirke Spring](https://pleiades.stoa.org/places/987497830)
 
 
 ## 9613077: Mount Sipylos (Lydia)

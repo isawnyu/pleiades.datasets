@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with TP (Talbert: CUP)
-2435 alignments exist in _Pleiades_ place references as of 2026-12-14. The following list of alignments is grouped by zotkey.
+2436 alignments exist in _Pleiades_ place references as of 2026-12-15. The following list of alignments is grouped by zotkey.
 
 ## 10A1 (Talbert 2447)
 [http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace2447.html](http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace2447.html)  
@@ -15618,6 +15618,13 @@
 
 ### alignments:
  - [Zephyrion](https://pleiades.stoa.org/places/857383)
+
+
+## 9A3 (Talbert 3196)
+[https://www.cambridge.org/us/talbert/talbertdatabase/TPPlace3196.html](https://www.cambridge.org/us/talbert/talbertdatabase/TPPlace3196.html)  
+
+### alignments:
+ - [Potamiae](https://pleiades.stoa.org/places/149368736)
 
 
 ## 9A4 (Talbert 2243)

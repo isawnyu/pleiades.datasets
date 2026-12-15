@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with Wikidata
-11893 alignments exist in _Pleiades_ place references as of 2026-12-14. The following list of alignments is grouped by zotkey.
+11916 alignments exist in _Pleiades_ place references as of 2026-12-15. The following list of alignments is grouped by zotkey.
 
 ## 'Adhaim (Q9143945)
 [https://www.wikidata.org/wiki/Q9143945](https://www.wikidata.org/wiki/Q9143945)  
@@ -3104,6 +3104,13 @@
 
 ### alignments:
  - [Albaniana](https://pleiades.stoa.org/places/98908)
+
+
+## Alpheus (Q911084)
+[https://www.wikidata.org/wiki/Q911084](https://www.wikidata.org/wiki/Q911084)  
+
+### alignments:
+ - [Alphe(i)os (river)](https://pleiades.stoa.org/places/570067)
 
 
 ## Alps (Q1286)
@@ -12201,6 +12208,13 @@
  - [Bylazora](https://pleiades.stoa.org/places/491557)
 
 
+## Byllis (Q1018544)
+[https://www.wikidata.org/wiki/Q1018544](https://www.wikidata.org/wiki/Q1018544)  
+
+### alignments:
+ - [Byllis](https://pleiades.stoa.org/places/481777)
+
+
 ## Byzacena (Q1018744)
 [https://www.wikidata.org/wiki/Q1018744](https://www.wikidata.org/wiki/Q1018744)  
 
@@ -14448,6 +14462,13 @@
  - [Castellina del Marangone](https://pleiades.stoa.org/places/440105873)
 
 
+## Castellina di Grotte Pinza (Q142540982)
+[https://www.wikidata.org/wiki/Q142540982](https://www.wikidata.org/wiki/Q142540982)  
+
+### alignments:
+ - [Castellina di Grotte Pinza](https://pleiades.stoa.org/places/821171823)
+
+
 ## Castellina Marittima (Q103058)
 [https://www.wikidata.org/wiki/Q103058](https://www.wikidata.org/wiki/Q103058)  
 
@@ -16602,6 +16623,13 @@
 
 ### alignments:
  - [Chalcidice](https://pleiades.stoa.org/places/491561)
+
+
+## Chalkodonio (Q129855189)
+[https://www.wikidata.org/wiki/Q129855189](https://www.wikidata.org/wiki/Q129855189)  
+
+### alignments:
+ - [Chalkodonion (mountain)](https://pleiades.stoa.org/places/249404039)
 
 
 ## Chalkotheke (Q668598)
@@ -18782,6 +18810,13 @@
  - [Korone](https://pleiades.stoa.org/places/570371)
 
 
+## Coroneia (Q16553134)
+[https://www.wikidata.org/wiki/Q16553134](https://www.wikidata.org/wiki/Q16553134)  
+
+### alignments:
+ - [Koroneia](https://pleiades.stoa.org/places/543756)
+
+
 ## Coropissus (Q111526770)
 [https://www.wikidata.org/wiki/Q111526770](https://www.wikidata.org/wiki/Q111526770)  
 
@@ -20680,6 +20715,13 @@
 
 ### alignments:
  - [Achates (river)](https://pleiades.stoa.org/places/462065)
+
+
+## Dirke spring (Q106226259)
+[https://www.wikidata.org/wiki/Q106226259](https://www.wikidata.org/wiki/Q106226259)  
+
+### alignments:
+ - [Dirke Spring](https://pleiades.stoa.org/places/987497830)
 
 
 ## Disei (Q3710299)
@@ -27905,6 +27947,13 @@
 
 ### alignments:
  - [heroon of Aeneas](https://pleiades.stoa.org/places/952037562)
+
+
+## Heroon of Ptoios (Q111665868)
+[https://www.wikidata.org/wiki/Q111665868](https://www.wikidata.org/wiki/Q111665868)  
+
+### alignments:
+ - [Hero Ptoos shrine (Boeotia)](https://pleiades.stoa.org/places/149368737)
 
 
 ## Heroon of Trysa (Q1613842)
@@ -36544,6 +36593,13 @@
  - [Malkata](https://pleiades.stoa.org/places/223974299)
 
 
+## Mallawi (Q393498)
+[https://www.wikidata.org/wiki/Q393498](https://www.wikidata.org/wiki/Q393498)  
+
+### alignments:
+ - [[Manlau]](https://pleiades.stoa.org/places/756599)
+
+
 ## Malling Roman fort (Q132752616)
 [https://www.wikidata.org/wiki/Q132752616](https://www.wikidata.org/wiki/Q132752616)  
 
@@ -37796,6 +37852,13 @@
 
 ### alignments:
  - [Mende](https://pleiades.stoa.org/places/501515)
+
+
+## Mendes (Q1427162)
+[https://www.wikidata.org/wiki/Q1427162](https://www.wikidata.org/wiki/Q1427162)  
+
+### alignments:
+ - [Mendes](https://pleiades.stoa.org/places/727156)
 
 
 ## Mendolito (Q1920365)
@@ -40740,6 +40803,13 @@
  - [Nagara/Dionysopolis](https://pleiades.stoa.org/places/59942)
 
 
+## Nagidos (Q1963565)
+[https://www.wikidata.org/wiki/Q1963565](https://www.wikidata.org/wiki/Q1963565)  
+
+### alignments:
+ - [Nagidos](https://pleiades.stoa.org/places/648717)
+
+
 ## Nagnata (Q17011895)
 [https://www.wikidata.org/wiki/Q17011895](https://www.wikidata.org/wiki/Q17011895)  
 
@@ -40955,6 +41025,13 @@
 
 ### alignments:
  - [Naucratis](https://pleiades.stoa.org/places/727169)
+
+
+## Naumachia Augusti (Q16482017)
+[https://www.wikidata.org/wiki/Q16482017](https://www.wikidata.org/wiki/Q16482017)  
+
+### alignments:
+ - [Naumachia Augusti](https://pleiades.stoa.org/places/867360480)
 
 
 ## Nauplia (Q56399740)
@@ -42280,6 +42357,13 @@
  - [Nuraghe Armungia](https://pleiades.stoa.org/places/26249986)
 
 
+## nuraghe Arrubiu (Q2005265)
+[https://www.wikidata.org/wiki/Q2005265](https://www.wikidata.org/wiki/Q2005265)  
+
+### alignments:
+ - [Nuraghe Arrubiu](https://pleiades.stoa.org/places/580365842)
+
+
 ## Nuraghe Bardalazzu (Q114942965)
 [https://www.wikidata.org/wiki/Q114942965](https://www.wikidata.org/wiki/Q114942965)  
 
@@ -42742,6 +42826,13 @@
  - [(W)Axos](https://pleiades.stoa.org/places/590095)
 
 
+## Obelisk of Montecitorio (Q740755)
+[https://www.wikidata.org/wiki/Q740755](https://www.wikidata.org/wiki/Q740755)  
+
+### alignments:
+ - [Obelisk of Montecitorio](https://pleiades.stoa.org/places/707913354)
+
+
 ## Obelisk of Theodosius (Q763854)
 [https://www.wikidata.org/wiki/Q763854](https://www.wikidata.org/wiki/Q763854)  
 
@@ -43022,6 +43113,13 @@
  - [Oisyme](https://pleiades.stoa.org/places/501533)
 
 
+## Oetaea (Q60790179)
+[https://www.wikidata.org/wiki/Q60790179](https://www.wikidata.org/wiki/Q60790179)  
+
+### alignments:
+ - [Oetaea](https://pleiades.stoa.org/places/459079593)
+
+
 ## Oetylus (Q11921115)
 [https://www.wikidata.org/wiki/Q11921115](https://www.wikidata.org/wiki/Q11921115)  
 
@@ -43139,6 +43237,13 @@
 
 ### alignments:
  - [Olbia](https://pleiades.stoa.org/places/471987)
+
+
+## Olbia (Q1569279)
+[https://www.wikidata.org/wiki/Q1569279](https://www.wikidata.org/wiki/Q1569279)  
+
+### alignments:
+ - [Neapolis Theodorias](https://pleiades.stoa.org/places/373864)
 
 
 ## Olcinium (Q21095202)
@@ -45472,6 +45577,13 @@
  - [Brompton Roman fort](https://pleiades.stoa.org/places/148479467)
 
 
+## Pentri (Q1077232)
+[https://www.wikidata.org/wiki/Q1077232](https://www.wikidata.org/wiki/Q1077232)  
+
+### alignments:
+ - [Pentri](https://pleiades.stoa.org/places/433017)
+
+
 ## Penydarren (Samian Ware Discovery Site) (Q103189159)
 [https://www.wikidata.org/wiki/Q103189159](https://www.wikidata.org/wiki/Q103189159)  
 
@@ -45498,6 +45610,13 @@
 
 ### alignments:
  - [Peraithea](https://pleiades.stoa.org/places/570583)
+
+
+## Perati (Q60827916)
+[https://www.wikidata.org/wiki/Q60827916](https://www.wikidata.org/wiki/Q60827916)  
+
+### alignments:
+ - [Perati](https://pleiades.stoa.org/places/327079092)
 
 
 ## Percote (Q3558595)
@@ -47076,6 +47195,13 @@
  - [Polichne](https://pleiades.stoa.org/places/570625)
 
 
+## Polichne (Q21686010)
+[https://www.wikidata.org/wiki/Q21686010](https://www.wikidata.org/wiki/Q21686010)  
+
+### alignments:
+ - [Polichne (Megaris)](https://pleiades.stoa.org/places/73380485)
+
+
 ## Polimartium (Q11942205)
 [https://www.wikidata.org/wiki/Q11942205](https://www.wikidata.org/wiki/Q11942205)  
 
@@ -47109,6 +47235,13 @@
 
 ### alignments:
  - [Pollentia](https://pleiades.stoa.org/places/383745)
+
+
+## Pollia (Q3760095)
+[https://www.wikidata.org/wiki/Q3760095](https://www.wikidata.org/wiki/Q3760095)  
+
+### alignments:
+ - [tribus Pollia](https://pleiades.stoa.org/places/484501230)
 
 
 ## Polonnaruwa Vatadage (Q7225955)
@@ -47193,6 +47326,13 @@
 
 ### alignments:
  - [Pompey's pillar](https://pleiades.stoa.org/places/941771944)
+
+
+## Pomptinus ager (Q142587662)
+[https://www.wikidata.org/wiki/Q142587662](https://www.wikidata.org/wiki/Q142587662)  
+
+### alignments:
+ - [Pomptinus Ager](https://pleiades.stoa.org/places/433034)
 
 
 ## Pons Aelius (Q7227963)
@@ -57172,13 +57312,6 @@
  - [tribus Pomptina](https://pleiades.stoa.org/places/114815757)
 
 
-## Q3538806: Quirina
-[https://www.wikidata.org/wiki/Q3538806](https://www.wikidata.org/wiki/Q3538806)  
-
-### alignments:
- - [tribus Quirina](https://pleiades.stoa.org/places/954023893)
-
-
 ## Q3538807: Romilia
 [https://www.wikidata.org/wiki/Q3538807](https://www.wikidata.org/wiki/Q3538807)  
 
@@ -58768,13 +58901,6 @@
 
 ### alignments:
  - [Aqua Iulia](https://pleiades.stoa.org/places/423564)
-
-
-## Q477728: Thapsos
-[https://www.wikidata.org/wiki/Q477728](https://www.wikidata.org/wiki/Q477728)  
-
-### alignments:
- - [Thapsos](https://pleiades.stoa.org/places/462511)
 
 
 ## Q4784228: Araplos
@@ -62683,6 +62809,13 @@
 
 ### alignments:
  - [The Queen's Megaron (Palace of Minos)](https://pleiades.stoa.org/places/271668241)
+
+
+## Quirina (Q3538806)
+[https://www.wikidata.org/wiki/Q3538806](https://www.wikidata.org/wiki/Q3538806)  
+
+### alignments:
+ - [tribus Quirina](https://pleiades.stoa.org/places/954023893)
 
 
 ## Quirinal Hill (Q207896)
@@ -68765,6 +68898,13 @@
  - [Sepulcrum Hirtii](https://pleiades.stoa.org/places/345477552)
 
 
+## Sequani (Q852935)
+[https://www.wikidata.org/wiki/Q852935](https://www.wikidata.org/wiki/Q852935)  
+
+### alignments:
+ - [Sequani](https://pleiades.stoa.org/places/167922)
+
+
 ## Serabit el-Khadim (Q1462523)
 [https://www.wikidata.org/wiki/Q1462523](https://www.wikidata.org/wiki/Q1462523)  
 
@@ -72442,6 +72582,13 @@
  - [Teichioussa](https://pleiades.stoa.org/places/599957)
 
 
+## Teichos of Athena (Q111672487)
+[https://www.wikidata.org/wiki/Q111672487](https://www.wikidata.org/wiki/Q111672487)  
+
+### alignments:
+ - [Teichos of Athena](https://pleiades.stoa.org/places/766713803)
+
+
 ## Teithras (Q13526343)
 [https://www.wikidata.org/wiki/Q13526343](https://www.wikidata.org/wiki/Q13526343)  
 
@@ -74494,6 +74641,13 @@
 
 ### alignments:
  - [Thapsacus](https://pleiades.stoa.org/places/674270)
+
+
+## Thapsos (Q477728)
+[https://www.wikidata.org/wiki/Q477728](https://www.wikidata.org/wiki/Q477728)  
+
+### alignments:
+ - [Thapsos](https://pleiades.stoa.org/places/462511)
 
 
 ## Thasos (Q204096)
@@ -78807,6 +78961,13 @@
 
 ### alignments:
  - [Ulurtini](https://pleiades.stoa.org/places/446302)
+
+
+## Umag (Q221184)
+[https://www.wikidata.org/wiki/Q221184](https://www.wikidata.org/wiki/Q221184)  
+
+### alignments:
+ - [Humagum](https://pleiades.stoa.org/places/197308)
 
 
 ## Umayyad Mosque (Q183562)

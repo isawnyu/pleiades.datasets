@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with ToposText
-5273 alignments exist in _Pleiades_ place references as of 2026-12-14. The following list of alignments is grouped by zotkey.
+5282 alignments exist in _Pleiades_ place references as of 2026-12-15. The following list of alignments is grouped by zotkey.
 
 ## 000000GEly
 [https://topostext.org/place/000000GEly](https://topostext.org/place/000000GEly)  
@@ -10155,6 +10155,13 @@
  - [Dipylon Gate](https://pleiades.stoa.org/places/310115518)
 
 
+## Dirke (Boeotia) (383233WDir)
+[https://topostext.org/place/383233WDir](https://topostext.org/place/383233WDir)  
+
+### alignments:
+ - [Dirke Spring](https://pleiades.stoa.org/places/987497830)
+
+
 ## Dirphys Mt. (Euboea) 10 Dirfis - Δίρφυς
 [https://topostext.org/place/386238LDir](https://topostext.org/place/386238LDir)  
 
@@ -14378,6 +14385,13 @@
 
 ### alignments:
  - [Hernici](https://pleiades.stoa.org/places/422944)
+
+
+## Hero Ptoos shrine (Boeotia) Kastraki
+[https://topostext.org/place/385232SHPt](https://topostext.org/place/385232SHPt)  
+
+### alignments:
+ - [Hero Ptoos shrine (Boeotia)](https://pleiades.stoa.org/places/149368737)
 
 
 ## Herodeion (Palestine)
@@ -22316,6 +22330,13 @@
  - [Ancient harbour (submerged) at Aegina](https://pleiades.stoa.org/places/201100501)
 
 
+## Milonia (Italia) 4 Casei/Colle Cavallo?
+[https://topostext.org/place/420137UMil](https://topostext.org/place/420137UMil)  
+
+### alignments:
+ - [Milionia](https://pleiades.stoa.org/places/438786)
+
+
 ## Mimas (Gallia)
 [https://topostext.org/place/445035UXMi](https://topostext.org/place/445035UXMi)  
 
@@ -22560,6 +22581,13 @@
 
 ### alignments:
  - [Monte Saraceno di Cercemaggiore](https://pleiades.stoa.org/places/432963)
+
+
+## Montecitorio Obelisk (Rome)
+[https://topostext.org/place/419125AOMn](https://topostext.org/place/419125AOMn)  
+
+### alignments:
+ - [Obelisk of Montecitorio](https://pleiades.stoa.org/places/707913354)
 
 
 ## Montescaglioso (Lucania) Montescaglioso
@@ -26369,6 +26397,13 @@
  - [Perakastro](https://pleiades.stoa.org/places/599877)
 
 
+## Perati Myc. Cemetery (Attica)
+[https://topostext.org/place/379240GPer](https://topostext.org/place/379240GPer)  
+
+### alignments:
+ - [Perati](https://pleiades.stoa.org/places/327079092)
+
+
 ## Pereia (Magnesia)
 [https://topostext.org/place/391226UPer](https://topostext.org/place/391226UPer)  
 
@@ -26640,6 +26675,13 @@
 
 ### alignments:
  - [Phakoussa](https://pleiades.stoa.org/places/727194)
+
+
+## Phalacra (mountain peak) (8139)
+[https://topostext.org/people/8139](https://topostext.org/people/8139)  
+
+### alignments:
+ - [Phalakrai](https://pleiades.stoa.org/places/550818)
 
 
 ## Phalaisiai (Arkadia)
@@ -28365,6 +28407,13 @@
 
 ### alignments:
  - [Polichne](https://pleiades.stoa.org/places/570625)
+
+
+## Polichne, unlocated deme (Megarid) (380233UPol)
+[https://topostext.org/place/380233UPol](https://topostext.org/place/380233UPol)  
+
+### alignments:
+ - [Polichne (Megaris)](https://pleiades.stoa.org/places/73380485)
 
 
 ## Poliochni exc. (Lemnos)
@@ -32313,6 +32362,13 @@
  - [Sanctuary of Athena Hygieia](https://pleiades.stoa.org/places/130769474)
 
 
+## Stavropodi fortification (Argolid)
+[https://topostext.org/place/375231FSta](https://topostext.org/place/375231FSta)  
+
+### alignments:
+ - [Stavropodi fortification (Argolid)](https://pleiades.stoa.org/places/872939134)
+
+
 ## Steiria (Attica)
 [https://topostext.org/place/379240DSte](https://topostext.org/place/379240DSte)  
 
@@ -33203,6 +33259,13 @@
 
 ### alignments:
  - [Teichos Dymaion](https://pleiades.stoa.org/places/570708)
+
+
+## Teichos of Athena (Achaia)
+[https://topostext.org/place/383219FTeA](https://topostext.org/place/383219FTeA)  
+
+### alignments:
+ - [Teichos of Athena](https://pleiades.stoa.org/places/766713803)
 
 
 ## Teithras (Attica)

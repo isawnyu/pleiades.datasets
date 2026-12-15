@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with Paus. (Spiro: Perseus)
-620 alignments exist in _Pleiades_ place references as of 2026-12-14. The following list of alignments is grouped by zotkey.
+621 alignments exist in _Pleiades_ place references as of 2026-12-15. The following list of alignments is grouped by zotkey.
 
 ## 1.1.2
 [http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:1.1.2](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:1.1.2)  
@@ -408,6 +408,7 @@
  - [Skyras (river)](https://pleiades.stoa.org/places/573526)
  - [Stektorion](https://pleiades.stoa.org/places/609535)
  - [Stenykleros (plain)](https://pleiades.stoa.org/places/570690)
+ - [Teichos of Athena](https://pleiades.stoa.org/places/766713803)
  - [Temple of Apollo Patroos](https://pleiades.stoa.org/places/240065109)
  - [Tenerikon Pedion](https://pleiades.stoa.org/places/541132)
  - [Teuthis](https://pleiades.stoa.org/places/570713)
@@ -4426,6 +4427,13 @@
 
 ### alignments:
  - [Neistan Gate (Thebes)](https://pleiades.stoa.org/places/907860743)
+
+
+## 9.25.3
+[http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:9.25.3](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:9.25.3)  
+
+### alignments:
+ - [Dirke Spring](https://pleiades.stoa.org/places/987497830)
 
 
 ## 9.25.5
