@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with MANTO
-1597 alignments exist in _Pleiades_ place references as of 2026-12-15. The following list of alignments is grouped by zotkey.
+1598 alignments exist in _Pleiades_ place references as of 2026-12-16. The following list of alignments is grouped by zotkey.
 
 ## 10043139: River Asterion (Argolid)
 [https://resource.manto.unh.edu/10043139](https://resource.manto.unh.edu/10043139)  
@@ -7106,6 +7106,13 @@
 
 ### alignments:
  - [Thysdrus](https://pleiades.stoa.org/places/324835)
+
+
+## 11321544: the Sanctuary of Apollo at Cumae (Italy)
+[https://resource.manto.unh.edu/11321544](https://resource.manto.unh.edu/11321544)  
+
+### alignments:
+ - [Sanctuary of Apollo (Cumae)](https://pleiades.stoa.org/places/911305759)
 
 
 ## 11321574: Stabiae (Italy)

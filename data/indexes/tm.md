@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with TM
-5266 alignments exist in _Pleiades_ place references as of 2026-12-15. The following list of alignments is grouped by zotkey.
+5272 alignments exist in _Pleiades_ place references as of 2026-12-16. The following list of alignments is grouped by zotkey.
 
 ## 
 []()  
@@ -15582,6 +15582,13 @@
  - [Taurunum](https://pleiades.stoa.org/places/207488)
 
 
+## GEO ID 29309
+[http://www.trismegistos.org/place/29309](http://www.trismegistos.org/place/29309)  
+
+### alignments:
+ - [Promona](https://pleiades.stoa.org/places/197458)
+
+
 ## GEO ID 29319: Corinium (Gornji Karin)
 [https://www.trismegistos.org/place/29319](https://www.trismegistos.org/place/29319)  
 
@@ -15608,6 +15615,13 @@
 
 ### alignments:
  - [Tragurium](https://pleiades.stoa.org/places/197555)
+
+
+## GEO ID 29387
+[http://www.trismegistos.org/place/29387](http://www.trismegistos.org/place/29387)  
+
+### alignments:
+ - [Burnum](https://pleiades.stoa.org/places/197184)
 
 
 ## GEO ID 29399: Tarsatica (Rijeka)
@@ -16667,6 +16681,13 @@
  - [Sethroites Nomos](https://pleiades.stoa.org/places/727230)
 
 
+## GEO ID 30902
+[http://www.trismegistos.org/place/30902](http://www.trismegistos.org/place/30902)  
+
+### alignments:
+ - [Histria](https://pleiades.stoa.org/places/197304)
+
+
 ## GEO ID 3090: Mendesios
 [https://www.trismegistos.org/place/3090](https://www.trismegistos.org/place/3090)  
 
@@ -17584,6 +17605,13 @@
 
 ### alignments:
  - [Interamna Lirenas](https://pleiades.stoa.org/places/432884)
+
+
+## GEO ID 321
+[https://www.trismegistos.org/place/321](https://www.trismegistos.org/place/321)  
+
+### alignments:
+ - [Arsinoe](https://pleiades.stoa.org/places/648571)
 
 
 ## GEO ID 32203: Fanum Fortunae (Fano)
@@ -20237,6 +20265,13 @@
 
 ### alignments:
  - [Tymnos](https://pleiades.stoa.org/places/599994)
+
+
+## GEO ID 34243
+[https://www.trismegistos.org/place/34243](https://www.trismegistos.org/place/34243)  
+
+### alignments:
+ - [Adrasos](https://pleiades.stoa.org/places/648549)
 
 
 ## GEO ID 34244: Alahan
@@ -23312,6 +23347,13 @@
 
 ### alignments:
  - [Meto](https://pleiades.stoa.org/places/452381)
+
+
+## GEO ID 40511
+[http://www.trismegistos.org/place/40511](http://www.trismegistos.org/place/40511)  
+
+### alignments:
+ - [Tacina](https://pleiades.stoa.org/places/452461)
 
 
 ## GEO ID 40514: Subsicivo

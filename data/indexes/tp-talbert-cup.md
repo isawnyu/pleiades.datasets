@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with TP (Talbert: CUP)
-2436 alignments exist in _Pleiades_ place references as of 2026-12-15. The following list of alignments is grouped by zotkey.
+2441 alignments exist in _Pleiades_ place references as of 2026-12-16. The following list of alignments is grouped by zotkey.
 
 ## 10A1 (Talbert 2447)
 [http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace2447.html](http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace2447.html)  
@@ -8721,6 +8721,13 @@
  - [Cigisa](https://pleiades.stoa.org/places/314931)
 
 
+## 5A1 (Talbert 1627)
+[http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace1627.html](http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace1627.html)  
+
+### alignments:
+ - [Burnum](https://pleiades.stoa.org/places/197184)
+
+
 ## 5A1 (Talbert 1634)
 [http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace1634.html](http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace1634.html)  
 
@@ -8796,6 +8803,13 @@
 
 ### alignments:
  - [Aemate](https://pleiades.stoa.org/places/197093)
+
+
+## 5A1 (Talbert 1682)
+[http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace1682.html](http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace1682.html)  
+
+### alignments:
+ - [Promona](https://pleiades.stoa.org/places/197458)
 
 
 ## 5A1 (Talbert 1710)
@@ -14213,6 +14227,13 @@
  - [Karambis (Pontus)](https://pleiades.stoa.org/places/844970)
 
 
+## 8A5 (Talbert 2826)
+[https://www.cambridge.org/us/talbert/talbertdatabase/TPPlace2826.html](https://www.cambridge.org/us/talbert/talbertdatabase/TPPlace2826.html)  
+
+### alignments:
+ - [Aorsoi](https://pleiades.stoa.org/places/825224)
+
+
 ## 8A5 (Talbert 2828)
 [http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace2828.html](http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace2828.html)  
 
@@ -15480,6 +15501,13 @@
  - [Achaia (region)](https://pleiades.stoa.org/places/825220)
 
 
+## 9A1 (Talbert 3176)
+[https://www.cambridge.org/us/talbert/talbertdatabase/TPPlace3176.html](https://www.cambridge.org/us/talbert/talbertdatabase/TPPlace3176.html)  
+
+### alignments:
+ - [Aorsoi](https://pleiades.stoa.org/places/825224)
+
+
 ## 9A1-9A3 (Talbert 3178)
 [http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace3178.html](http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace3178.html)  
 
@@ -16080,6 +16108,13 @@
 
 ### alignments:
  - [Selinous/Traianopolis](https://pleiades.stoa.org/places/648772)
+
+
+## 9B2 (Talbert 2361)
+[https://www.cambridge.org/us/talbert/talbertdatabase/TPPlace2361.html](https://www.cambridge.org/us/talbert/talbertdatabase/TPPlace2361.html)  
+
+### alignments:
+ - [Arsinoe](https://pleiades.stoa.org/places/648571)
 
 
 ## 9B2 (Talbert 2388)

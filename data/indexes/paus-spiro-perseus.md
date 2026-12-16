@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with Paus. (Spiro: Perseus)
-621 alignments exist in _Pleiades_ place references as of 2026-12-15. The following list of alignments is grouped by zotkey.
+622 alignments exist in _Pleiades_ place references as of 2026-12-16. The following list of alignments is grouped by zotkey.
 
 ## 1.1.2
 [http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:1.1.2](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:1.1.2)  
@@ -3574,6 +3574,13 @@
 ### alignments:
  - [Erymanthos (mountain)](https://pleiades.stoa.org/places/570238)
  - [Lampeia (mountain)](https://pleiades.stoa.org/places/570410)
+
+
+## 8.24.5
+[http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:8.24.5](http://data.perseus.org/citations/urn:cts:greekLit:tlg0525.tlg001.perseus-grc1:8.24.5)  
+
+### alignments:
+ - [Sanctuary of Apollo (Cumae)](https://pleiades.stoa.org/places/911305759)
 
 
 ## 8.24.6

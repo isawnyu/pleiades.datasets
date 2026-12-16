@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with Wikidata
-11916 alignments exist in _Pleiades_ place references as of 2026-12-15. The following list of alignments is grouped by zotkey.
+11935 alignments exist in _Pleiades_ place references as of 2026-12-16. The following list of alignments is grouped by zotkey.
 
 ## 'Adhaim (Q9143945)
 [https://www.wikidata.org/wiki/Q9143945](https://www.wikidata.org/wiki/Q9143945)  
@@ -1162,6 +1162,13 @@
 
 ### alignments:
  - [Adranon](https://pleiades.stoa.org/places/462074)
+
+
+## Adrasus (Q85739851)
+[https://www.wikidata.org/wiki/Q85739851](https://www.wikidata.org/wiki/Q85739851)  
+
+### alignments:
+ - [Adrasos](https://pleiades.stoa.org/places/648549)
 
 
 ## Adriatic Veneti (Q220379)
@@ -5339,6 +5346,13 @@
  - [Aquae Calidae Neapolitanorum](https://pleiades.stoa.org/places/471882)
 
 
+## Aquae Pincianae (Q142608775)
+[https://www.wikidata.org/wiki/Q142608775](https://www.wikidata.org/wiki/Q142608775)  
+
+### alignments:
+ - [Aquae Pincianae](https://pleiades.stoa.org/places/466592)
+
+
 ## Aquae Saravenae (Q85742537)
 [https://www.wikidata.org/wiki/Q85742537](https://www.wikidata.org/wiki/Q85742537)  
 
@@ -6732,6 +6746,13 @@
  - [Arsinoe](https://pleiades.stoa.org/places/707483)
 
 
+## Arsinoe (Q4796558)
+[https://www.wikidata.org/wiki/Q4796558](https://www.wikidata.org/wiki/Q4796558)  
+
+### alignments:
+ - [Arsinoe](https://pleiades.stoa.org/places/648571)
+
+
 ## Arsinoe (Q4796560)
 [https://www.wikidata.org/wiki/Q4796560](https://www.wikidata.org/wiki/Q4796560)  
 
@@ -7809,6 +7830,13 @@
 
 ### alignments:
  - [Aula Palatina](https://pleiades.stoa.org/places/780510607)
+
+
+## Aulae (Q65090157)
+[https://www.wikidata.org/wiki/Q65090157](https://www.wikidata.org/wiki/Q65090157)  
+
+### alignments:
+ - [Aulai?](https://pleiades.stoa.org/places/648578)
 
 
 ## Aulon (Q11907271)
@@ -12103,6 +12131,20 @@
  - [Burmageçit tomb](https://pleiades.stoa.org/places/908428262)
 
 
+## Burnum (Q548862)
+[https://www.wikidata.org/wiki/Q548862](https://www.wikidata.org/wiki/Q548862)  
+
+### alignments:
+ - [Burnum](https://pleiades.stoa.org/places/197184)
+
+
+## Burnum (Samian Ware Discovery Site) (Q103157948)
+[https://www.wikidata.org/wiki/Q103157948](https://www.wikidata.org/wiki/Q103157948)  
+
+### alignments:
+ - [Burnum](https://pleiades.stoa.org/places/197184)
+
+
 ## Burnum amphitheatre (Q28971092)
 [https://www.wikidata.org/wiki/Q28971092](https://www.wikidata.org/wiki/Q28971092)  
 
@@ -13342,11 +13384,25 @@
  - [Sacrum Pr.](https://pleiades.stoa.org/places/256410)
 
 
+## Cape Three Forks (Q2937164)
+[https://www.wikidata.org/wiki/Q2937164](https://www.wikidata.org/wiki/Q2937164)  
+
+### alignments:
+ - [Rusaddi(r) Pr.](https://pleiades.stoa.org/places/285511)
+
+
 ## Capena (Q241968)
 [https://www.wikidata.org/wiki/Q241968](https://www.wikidata.org/wiki/Q241968)  
 
 ### alignments:
  - [Capena](https://pleiades.stoa.org/places/413062)
+
+
+## Capera (Q2580972)
+[https://www.wikidata.org/wiki/Q2580972](https://www.wikidata.org/wiki/Q2580972)  
+
+### alignments:
+ - [Capera](https://pleiades.stoa.org/places/236405)
 
 
 ## Capestrano (Q50063)
@@ -13389,6 +13445,13 @@
 
 ### alignments:
  - [Capitolium Vetus](https://pleiades.stoa.org/places/194913213)
+
+
+## Capitulum Hernicum (Q134810637)
+[https://www.wikidata.org/wiki/Q134810637](https://www.wikidata.org/wiki/Q134810637)  
+
+### alignments:
+ - [Capitulum Hernicum](https://pleiades.stoa.org/places/438705)
 
 
 ## Capizzi (Q493461)
@@ -16609,6 +16672,13 @@
 
 ### alignments:
  - [Chaldaea](https://pleiades.stoa.org/places/915843)
+
+
+## Chaldia (Q1059551)
+[https://www.wikidata.org/wiki/Q1059551](https://www.wikidata.org/wiki/Q1059551)  
+
+### alignments:
+ - [Chaldia/Tzanike](https://pleiades.stoa.org/places/857082)
 
 
 ## Chalkidian League (Q2042616)
@@ -30400,6 +30470,13 @@
  - [Isthmos](https://pleiades.stoa.org/places/570317)
 
 
+## Istria (Q639912)
+[https://www.wikidata.org/wiki/Q639912](https://www.wikidata.org/wiki/Q639912)  
+
+### alignments:
+ - [Histria](https://pleiades.stoa.org/places/197304)
+
+
 ## Istvaeones (Q371290)
 [https://www.wikidata.org/wiki/Q371290](https://www.wikidata.org/wiki/Q371290)  
 
@@ -35226,6 +35303,13 @@
  - [Litas (river)](https://pleiades.stoa.org/places/678268)
 
 
+## Liternum (Q898417)
+[https://www.wikidata.org/wiki/Q898417](https://www.wikidata.org/wiki/Q898417)  
+
+### alignments:
+ - [Liternum](https://pleiades.stoa.org/places/432911)
+
+
 ## Lithares (Q38281816)
 [https://www.wikidata.org/wiki/Q38281816](https://www.wikidata.org/wiki/Q38281816)  
 
@@ -37894,6 +37978,13 @@
 
 ### alignments:
  - [Menios (river)](https://pleiades.stoa.org/places/573369)
+
+
+## Menoncaleni (Q140640694)
+[https://www.wikidata.org/wiki/Q140640694](https://www.wikidata.org/wiki/Q140640694)  
+
+### alignments:
+ - [Menoncaleni](https://pleiades.stoa.org/places/203139)
 
 
 ## Menorca (Q52636)
@@ -48810,6 +48901,13 @@
 
 ### alignments:
  - [Proitidian Gate (Thebes)](https://pleiades.stoa.org/places/291401357)
+
+
+## Promona (Q6645688)
+[https://www.wikidata.org/wiki/Q6645688](https://www.wikidata.org/wiki/Q6645688)  
+
+### alignments:
+ - [Promona](https://pleiades.stoa.org/places/197458)
 
 
 ## Pron (Q115795907)
@@ -65878,6 +65976,13 @@
  - [Rura (river)](https://pleiades.stoa.org/places/109293)
 
 
+## Rusaddir (Q7380627)
+[https://www.wikidata.org/wiki/Q7380627](https://www.wikidata.org/wiki/Q7380627)  
+
+### alignments:
+ - [Rusaddir](https://pleiades.stoa.org/places/285512)
+
+
 ## Rusahinili (Q1521344)
 [https://www.wikidata.org/wiki/Q1521344](https://www.wikidata.org/wiki/Q1521344)  
 
@@ -67041,6 +67146,13 @@
  - [Sanctuary of Aphrodite Paphia](https://pleiades.stoa.org/places/828989863)
 
 
+## Sanctuary of Apollo at Cumae in Campania (Q134036730)
+[https://www.wikidata.org/wiki/Q134036730](https://www.wikidata.org/wiki/Q134036730)  
+
+### alignments:
+ - [Sanctuary of Apollo (Cumae)](https://pleiades.stoa.org/places/911305759)
+
+
 ## Sanctuary of Apollo Korythos (Q25164241)
 [https://www.wikidata.org/wiki/Q25164241](https://www.wikidata.org/wiki/Q25164241)  
 
@@ -68132,6 +68244,13 @@
 
 ### alignments:
  - [Scarborough Castle](https://pleiades.stoa.org/places/272290638)
+
+
+## Scardona (Q11947910)
+[https://www.wikidata.org/wiki/Q11947910](https://www.wikidata.org/wiki/Q11947910)  
+
+### alignments:
+ - [Scardona](https://pleiades.stoa.org/places/197502)
 
 
 ## Scarphe (Q3475188)
@@ -78809,6 +78928,13 @@
  - [Roman amphitheater at Theveste](https://pleiades.stoa.org/places/311930179)
 
 
+## Tāwurghā’ (Q106496129)
+[https://www.wikidata.org/wiki/Q106496129](https://www.wikidata.org/wiki/Q106496129)  
+
+### alignments:
+ - [Base](https://pleiades.stoa.org/places/344308)
+
+
 ## Třebusice (Q2198193)
 [https://www.wikidata.org/wiki/Q2198193](https://www.wikidata.org/wiki/Q2198193)  
 
@@ -81736,6 +81862,13 @@
 
 ### alignments:
  - [Volturnus (river)](https://pleiades.stoa.org/places/433211)
+
+
+## Volturnum (Q3563844)
+[https://www.wikidata.org/wiki/Q3563844](https://www.wikidata.org/wiki/Q3563844)  
+
+### alignments:
+ - [Volturnum](https://pleiades.stoa.org/places/433210)
 
 
 ## Volubilis (Q391215)

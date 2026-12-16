@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with ToposText
-5282 alignments exist in _Pleiades_ place references as of 2026-12-15. The following list of alignments is grouped by zotkey.
+5291 alignments exist in _Pleiades_ place references as of 2026-12-16. The following list of alignments is grouped by zotkey.
 
 ## 000000GEly
 [https://topostext.org/place/000000GEly](https://topostext.org/place/000000GEly)  
@@ -841,6 +841,13 @@
 
 ### alignments:
  - [Monte Adranone (Adranon?)](https://pleiades.stoa.org/places/462073)
+
+
+## Adrassos (Cilicia) Balabolu - Αδρασσεύς
+[https://topostext.org/place/367331UAdr](https://topostext.org/place/367331UAdr)  
+
+### alignments:
+ - [Adrasos](https://pleiades.stoa.org/places/648549)
 
 
 ## Adrasteia (Mysia)
@@ -2998,6 +3005,13 @@
 
 ### alignments:
  - [Andesina](https://pleiades.stoa.org/places/114765)
+
+
+## Andetrium (Illyria)
+[https://topostext.org/place/437165UAnd](https://topostext.org/place/437165UAnd)  
+
+### alignments:
+ - [Andetrium](https://pleiades.stoa.org/places/197115)
 
 
 ## Andriake (Lycia)
@@ -5899,6 +5913,13 @@
  - [Augustoritum](https://pleiades.stoa.org/places/138203)
 
 
+## Aulae (Cilicia)
+[https://topostext.org/place/368347UAul](https://topostext.org/place/368347UAul)  
+
+### alignments:
+ - [Aulai?](https://pleiades.stoa.org/places/648578)
+
+
 ## Aulis (Euboea)
 [https://topostext.org/place/384236UAul](https://topostext.org/place/384236UAul)  
 
@@ -7377,6 +7398,13 @@
  - [Buridava Roman Fort and Vicus](https://pleiades.stoa.org/places/216741)
 
 
+## Burnum (Dalmatia)
+[https://topostext.org/place/440160UBur](https://topostext.org/place/440160UBur)  
+
+### alignments:
+ - [Burnum](https://pleiades.stoa.org/places/197184)
+
+
 ## Butuntum (Apulia) 5 Bitonto
 [https://topostext.org/place/410167UBut](https://topostext.org/place/410167UBut)  
 
@@ -7720,6 +7748,13 @@
  - [Capena](https://pleiades.stoa.org/places/413062)
 
 
+## Capera/Municipium Flavium Caparensis (Iberia)
+[https://topostext.org/place/402000UCap](https://topostext.org/place/402000UCap)  
+
+### alignments:
+ - [Capera](https://pleiades.stoa.org/places/236405)
+
+
 ## Capitium (Sicily)
 [https://topostext.org/place/378145UCap](https://topostext.org/place/378145UCap)  
 
@@ -7733,6 +7768,13 @@
 ### alignments:
  - [Capitolinus Mons](https://pleiades.stoa.org/places/347036492)
  - [Temple of Jupiter Optimus Maximus](https://pleiades.stoa.org/places/871801169)
+
+
+## Capitulum Hernicum (Latium)
+[https://topostext.org/place/418131UCaH](https://topostext.org/place/418131UCaH)  
+
+### alignments:
+ - [Capitulum Hernicum](https://pleiades.stoa.org/places/438705)
 
 
 ## Cappadocia region (Anatolia) 650 Kayseri - Καππαδοκία
@@ -14659,6 +14701,13 @@
 
 ### alignments:
  - [Histoi](https://pleiades.stoa.org/places/599648)
+
+
+## Histria/Istria (Adriatic)
+[https://topostext.org/place/450139RHis](https://topostext.org/place/450139RHis)  
+
+### alignments:
+ - [Histria](https://pleiades.stoa.org/places/197304)
 
 
 ## Holmoi (Cilicia)
@@ -29174,6 +29223,13 @@
  - [Proitidian Gate (Thebes)](https://pleiades.stoa.org/places/291401357)
 
 
+## Promona (Illyria)
+[https://topostext.org/place/439162UPro](https://topostext.org/place/439162UPro)  
+
+### alignments:
+ - [Promona](https://pleiades.stoa.org/places/197458)
+
+
 ## Pron hill (Hermione)
 [https://topostext.org/place/374232LPro](https://topostext.org/place/374232LPro)  
 
@@ -36473,6 +36529,13 @@
 
 ### alignments:
  - [Velzna/*Volsinii Veteres/Urbiventus](https://pleiades.stoa.org/places/413373)
+
+
+## Volturnum (Campania)
+[https://topostext.org/place/410139UVol](https://topostext.org/place/410139UVol)  
+
+### alignments:
+ - [Volturnum](https://pleiades.stoa.org/places/433210)
 
 
 ## Volturnus river (Campania)
