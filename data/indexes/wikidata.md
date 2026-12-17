@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with Wikidata
-11935 alignments exist in _Pleiades_ place references as of 2026-12-16. The following list of alignments is grouped by zotkey.
+11938 alignments exist in _Pleiades_ place references as of 2026-12-17. The following list of alignments is grouped by zotkey.
 
 ## 'Adhaim (Q9143945)
 [https://www.wikidata.org/wiki/Q9143945](https://www.wikidata.org/wiki/Q9143945)  
@@ -6037,6 +6037,13 @@
 
 ### alignments:
  - [Hypsele](https://pleiades.stoa.org/places/589811)
+
+
+## Archandropolis (Q104538093)
+[https://www.wikidata.org/wiki/Q104538093](https://www.wikidata.org/wiki/Q104538093)  
+
+### alignments:
+ - [Archandropolis](https://pleiades.stoa.org/places/727076)
 
 
 ## Archbishop's Chapel, Ravenna (Q600062)
@@ -28248,6 +28255,7 @@
 
 ### alignments:
  - [Baetica](https://pleiades.stoa.org/places/862)
+ - [Baetica](https://pleiades.stoa.org/places/981510)
 
 
 ## Hispania Carthaginensis (Q650788)
@@ -37643,6 +37651,13 @@
  - [Mortuary Temple of Ramesses III at Medinet Habu](https://pleiades.stoa.org/places/321318358)
 
 
+## Medinet Maadi (Q1318945)
+[https://www.wikidata.org/wiki/Q1318945](https://www.wikidata.org/wiki/Q1318945)  
+
+### alignments:
+ - [Narmouthis](https://pleiades.stoa.org/places/736972)
+
+
 ## Mediolanum (Q1445216)
 [https://www.wikidata.org/wiki/Q1445216](https://www.wikidata.org/wiki/Q1445216)  
 
@@ -43006,6 +43021,13 @@
 
 ### alignments:
  - [Octodurus/Forum Claudii Vallensium](https://pleiades.stoa.org/places/167859)
+
+
+## Octulani (Q57632643)
+[https://www.wikidata.org/wiki/Q57632643](https://www.wikidata.org/wiki/Q57632643)  
+
+### alignments:
+ - [Octulani](https://pleiades.stoa.org/places/438795)
 
 
 ## Odeion or Bouleuterion of Aphrodisias (Q98649674)
@@ -58419,13 +58441,6 @@
  - [Doric temple (Pompei)](https://pleiades.stoa.org/places/81187433)
 
 
-## Q3983204: Temple of Fortuna Augusta
-[https://www.wikidata.org/wiki/Q3983204](https://www.wikidata.org/wiki/Q3983204)  
-
-### alignments:
- - [Temple of Fortuna Augusta](https://pleiades.stoa.org/places/100249112)
-
-
 ## Q3983205: Temple of Fortuna Muliebris
 [https://www.wikidata.org/wiki/Q3983205](https://www.wikidata.org/wiki/Q3983205)  
 
@@ -73737,6 +73752,13 @@
 
 ### alignments:
  - [Templum Flora](https://pleiades.stoa.org/places/910953111)
+
+
+## Temple of Fortuna Augusta (Q3983204)
+[https://www.wikidata.org/wiki/Q3983204](https://www.wikidata.org/wiki/Q3983204)  
+
+### alignments:
+ - [Temple of Fortuna Augusta](https://pleiades.stoa.org/places/100249112)
 
 
 ## Temple of Hadrian (Q2581040)

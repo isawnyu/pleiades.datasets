@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with ToposText
-5291 alignments exist in _Pleiades_ place references as of 2026-12-16. The following list of alignments is grouped by zotkey.
+5292 alignments exist in _Pleiades_ place references as of 2026-12-17. The following list of alignments is grouped by zotkey.
 
 ## 000000GEly
 [https://topostext.org/place/000000GEly](https://topostext.org/place/000000GEly)  
@@ -4433,6 +4433,13 @@
 
 ### alignments:
  - [Arch of Titus](https://pleiades.stoa.org/places/236855821)
+
+
+## Archandroupolis (Egypt)
+[https://topostext.org/place/312302UArc](https://topostext.org/place/312302UArc)  
+
+### alignments:
+ - [Archandropolis](https://pleiades.stoa.org/places/727076)
 
 
 ## Archilocheion sanct. (Paros) Treis Ekklesies

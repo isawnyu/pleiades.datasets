@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with TM
-5272 alignments exist in _Pleiades_ place references as of 2026-12-16. The following list of alignments is grouped by zotkey.
+5281 alignments exist in _Pleiades_ place references as of 2026-12-17. The following list of alignments is grouped by zotkey.
 
 ## 
 []()  
@@ -4989,6 +4989,13 @@
  - [Heliaramia](https://pleiades.stoa.org/places/668260)
 
 
+## GEO ID 1421
+[http://www.trismegistos.org/place/1421](http://www.trismegistos.org/place/1421)  
+
+### alignments:
+ - [Narmouthis](https://pleiades.stoa.org/places/736972)
+
+
 ## GEO ID 14226: Diokaisareia (Zippori)
 [https://www.trismegistos.org/place/14226](https://www.trismegistos.org/place/14226)  
 
@@ -9094,6 +9101,13 @@
 
 ### alignments:
  - [Apisa Maius](https://pleiades.stoa.org/places/314878)
+
+
+## GEO ID 172: Andromachis
+[http://www.trismegistos.org/place/172](http://www.trismegistos.org/place/172)  
+
+### alignments:
+ - [Andromachis](https://pleiades.stoa.org/places/741420)
 
 
 ## GEO ID 17302
@@ -13474,6 +13488,13 @@
  - [Baetica](https://pleiades.stoa.org/places/862)
 
 
+## GEO ID 25443
+[http://www.trismegistos.org/place/25443](http://www.trismegistos.org/place/25443)  
+
+### alignments:
+ - [Baetica](https://pleiades.stoa.org/places/981510)
+
+
 ## GEO ID 25542: Civitas Zoelarum (Castro de Avelãs)
 [https://www.trismegistos.org/place/25542](https://www.trismegistos.org/place/25542)  
 
@@ -15188,6 +15209,20 @@
 
 ### alignments:
  - [Episemou](https://pleiades.stoa.org/places/741461)
+
+
+## GEO ID 2854
+[http://www.trismegistos.org/place/2854](http://www.trismegistos.org/place/2854)  
+
+### alignments:
+ - [Isieion Panga](https://pleiades.stoa.org/places/741481)
+
+
+## GEO ID 2856
+[http://www.trismegistos.org/place/2856](http://www.trismegistos.org/place/2856)  
+
+### alignments:
+ - [Isieion Tryphonos](https://pleiades.stoa.org/places/741482)
 
 
 ## GEO ID 28579: Ulrichsberg
@@ -33077,6 +33112,13 @@
  - [Letoon](https://pleiades.stoa.org/places/638958)
 
 
+## GEO ID 559
+[http://www.trismegistos.org/place/559](http://www.trismegistos.org/place/559)  
+
+### alignments:
+ - [Dinnis](https://pleiades.stoa.org/places/741453)
+
+
 ## GEO ID 56106: Ophioussa (Türkeli Adası)
 [https://www.trismegistos.org/place/56106](https://www.trismegistos.org/place/56106)  
 
@@ -35628,6 +35670,13 @@
  - [Toachris](https://pleiades.stoa.org/places/737092)
 
 
+## GEO ID 766
+[http://www.trismegistos.org/place/766](http://www.trismegistos.org/place/766)  
+
+### alignments:
+ - [Hephaistias](https://pleiades.stoa.org/places/741466)
+
+
 ## GEO ID 7674: Tokois
 [https://www.trismegistos.org/place/7674](https://www.trismegistos.org/place/7674)  
 
@@ -35972,6 +36021,13 @@
  - [Alyi](https://pleiades.stoa.org/places/401446821)
 
 
+## GEO ID 8366
+[http://www.trismegistos.org/place/8366](http://www.trismegistos.org/place/8366)  
+
+### alignments:
+ - [Akanthonpolis](https://pleiades.stoa.org/places/736884)
+
+
 ## GEO ID 8395
 [http://www.trismegistos.org/place/8395](http://www.trismegistos.org/place/8395)  
 
@@ -36096,6 +36152,13 @@
 
 ### alignments:
  - [Artapatou](https://pleiades.stoa.org/places/736894)
+
+
+## GEO ID 8699
+[http://www.trismegistos.org/place/8699](http://www.trismegistos.org/place/8699)  
+
+### alignments:
+ - [Archandropolis](https://pleiades.stoa.org/places/727076)
 
 
 ## GEO ID 870: Iapygia
