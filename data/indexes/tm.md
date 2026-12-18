@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with TM
-5281 alignments exist in _Pleiades_ place references as of 2026-12-17. The following list of alignments is grouped by zotkey.
+5283 alignments exist in _Pleiades_ place references as of 2026-12-18. The following list of alignments is grouped by zotkey.
 
 ## 
 []()  
@@ -25526,6 +25526,13 @@
  - [Sinara](https://pleiades.stoa.org/places/874698)
 
 
+## GEO ID 41436
+[http://www.trismegistos.org/place/41436](http://www.trismegistos.org/place/41436)  
+
+### alignments:
+ - [Tharsidarate](https://pleiades.stoa.org/places/874763)
+
+
 ## GEO ID 4143: Iamneia (Yibna)
 [http://www.trismegistos.org/geo/detail.php?tm=4143](http://www.trismegistos.org/geo/detail.php?tm=4143)  
 
@@ -31988,6 +31995,13 @@
 
 ### alignments:
  - [Veh-az-Amid-Kavad/[Arragan]](https://pleiades.stoa.org/places/912989)
+
+
+## GEO ID 48269
+[http://www.trismegistos.org/place/48269](http://www.trismegistos.org/place/48269)  
+
+### alignments:
+ - [Arzanene](https://pleiades.stoa.org/places/874367)
 
 
 ## GEO ID 4827: Abusir

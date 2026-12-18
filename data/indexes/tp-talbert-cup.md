@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with TP (Talbert: CUP)
-2441 alignments exist in _Pleiades_ place references as of 2026-12-17. The following list of alignments is grouped by zotkey.
+2444 alignments exist in _Pleiades_ place references as of 2026-12-18. The following list of alignments is grouped by zotkey.
 
 ## 10A1 (Talbert 2447)
 [http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace2447.html](http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace2447.html)  
@@ -400,6 +400,13 @@
  - [Erzurum](https://pleiades.stoa.org/places/874373)
 
 
+## 10B2 (Talbert 2484)
+[http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace2484.html](http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace2484.html)  
+
+### alignments:
+ - [Tharsidarate](https://pleiades.stoa.org/places/874763)
+
+
 ## 10B2 (Talbert 2485)
 [http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace2485.html](http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace2485.html)  
 
@@ -470,6 +477,13 @@
  - [Metita](https://pleiades.stoa.org/places/874603)
 
 
+## 10B2 (Talbert 2553)
+[http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace2553.html](http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace2553.html)  
+
+### alignments:
+ - [Barsalium](https://pleiades.stoa.org/places/874391)
+
+
 ## 10B2 (Talbert 2563)
 [https://www.cambridge.org/us/talbert/talbertdatabase/TPPlace2563.html](https://www.cambridge.org/us/talbert/talbertdatabase/TPPlace2563.html)  
 
@@ -489,6 +503,13 @@
 
 ### alignments:
  - [Aquae (...)](https://pleiades.stoa.org/places/658386)
+
+
+## 10B2 (Talbert 2575)
+[http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace2575.html](http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace2575.html)  
+
+### alignments:
+ - [T(h)arsa](https://pleiades.stoa.org/places/658617)
 
 
 ## 10B3 (Talbert 2554)

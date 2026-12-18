@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with ToposText
-5292 alignments exist in _Pleiades_ place references as of 2026-12-17. The following list of alignments is grouped by zotkey.
+5294 alignments exist in _Pleiades_ place references as of 2026-12-18. The following list of alignments is grouped by zotkey.
 
 ## 000000GEly
 [https://topostext.org/place/000000GEly](https://topostext.org/place/000000GEly)  
@@ -4869,6 +4869,13 @@
  - [Arsada](https://pleiades.stoa.org/places/638764)
 
 
+## Arsamosata (Sophene)
+[https://topostext.org/place/387395UArs](https://topostext.org/place/387395UArs)  
+
+### alignments:
+ - [Arsamosata](https://pleiades.stoa.org/places/874354)
+
+
 ## Arsen R. (Eleia)
 [https://topostext.org/place/378218WArs](https://topostext.org/place/378218WArs)  
 
@@ -4930,6 +4937,13 @@
 
 ### alignments:
  - [Artake Ins.](https://pleiades.stoa.org/places/511160)
+
+
+## Artaxata (Armenia)
+[https://topostext.org/place/399446UArt](https://topostext.org/place/399446UArt)  
+
+### alignments:
+ - [Artaxata](https://pleiades.stoa.org/places/874361)
 
 
 ## Artemis Agrotera ? temple (Athens)

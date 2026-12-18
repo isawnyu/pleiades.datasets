@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with Wikidata
-11938 alignments exist in _Pleiades_ place references as of 2026-12-17. The following list of alignments is grouped by zotkey.
+11939 alignments exist in _Pleiades_ place references as of 2026-12-18. The following list of alignments is grouped by zotkey.
 
 ## 'Adhaim (Q9143945)
 [https://www.wikidata.org/wiki/Q9143945](https://www.wikidata.org/wiki/Q9143945)  
@@ -72469,6 +72469,13 @@
 
 ### alignments:
  - [Tarrenz](https://pleiades.stoa.org/places/187569)
+
+
+## Tarsa (Q137646376)
+[https://www.wikidata.org/wiki/Q137646376](https://www.wikidata.org/wiki/Q137646376)  
+
+### alignments:
+ - [T(h)arsa](https://pleiades.stoa.org/places/658617)
 
 
 ## Tarsatica (Q12643347)
