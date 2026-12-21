@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with MANTO
-1598 alignments exist in _Pleiades_ place references as of 2026-12-18. The following list of alignments is grouped by zotkey.
+1604 alignments exist in _Pleiades_ place references as of 2026-12-21. The following list of alignments is grouped by zotkey.
 
 ## 10043139: River Asterion (Argolid)
 [https://resource.manto.unh.edu/10043139](https://resource.manto.unh.edu/10043139)  
@@ -3523,6 +3523,13 @@
  - [Didyma/Branchidai/Ioustinianopolis](https://pleiades.stoa.org/places/599593)
 
 
+## 11295720: Mount Libanos (Syria)
+[https://resource.manto.unh.edu/11295720](https://resource.manto.unh.edu/11295720)  
+
+### alignments:
+ - [Libanus (mountain)](https://pleiades.stoa.org/places/678267)
+
+
 ## 11295783: Syracuse (Sicily)
 [https://resource.manto.unh.edu/11295783](https://resource.manto.unh.edu/11295783)  
 
@@ -5827,6 +5834,13 @@
  - [Katakekaumene](https://pleiades.stoa.org/places/609427)
 
 
+## 11313489: River Calycadnos (Cilicia)
+[https://resource.manto.unh.edu/11313489](https://resource.manto.unh.edu/11313489)  
+
+### alignments:
+ - [Calycadnus (river)](https://pleiades.stoa.org/places/648593)
+
+
 ## 11313499: Mount Solymos (Pisidia)
 [https://resource.manto.unh.edu/11313499](https://resource.manto.unh.edu/11313499)  
 
@@ -6030,6 +6044,13 @@
  - [Arsinoe/Taucheira](https://pleiades.stoa.org/places/373736)
 
 
+## 11314563: Mount Dindymon (Bear Island)
+[https://resource.manto.unh.edu/11314563](https://resource.manto.unh.edu/11314563)  
+
+### alignments:
+ - [Dindymon (mountain)](https://pleiades.stoa.org/places/511236)
+
+
 ## 11314608: River Odrysses (Mygdonia)
 [https://resource.manto.unh.edu/11314608](https://resource.manto.unh.edu/11314608)  
 
@@ -6063,6 +6084,13 @@
 
 ### alignments:
  - [Veretum/Baris](https://pleiades.stoa.org/places/442848)
+
+
+## 11314930: Brentesion (S. Italy)
+[https://resource.manto.unh.edu/11314930](https://resource.manto.unh.edu/11314930)  
+
+### alignments:
+ - [Brundisium/Brentesion](https://pleiades.stoa.org/places/442509)
 
 
 ## 11314946: Sipous (S. Italy)
@@ -7969,6 +7997,13 @@
  - [Assesos](https://pleiades.stoa.org/places/978383930)
 
 
+## 11330818: Elea (Campania)
+[https://resource.manto.unh.edu/11330818](https://resource.manto.unh.edu/11330818)  
+
+### alignments:
+ - [Velia/Elea](https://pleiades.stoa.org/places/452488)
+
+
 ## 11330915: Chalcidice (N. Greece)
 [https://resource.manto.unh.edu/11330915](https://resource.manto.unh.edu/11330915)  
 
@@ -8030,6 +8065,13 @@
 
 ### alignments:
  - [Thapsos](https://pleiades.stoa.org/places/462511)
+
+
+## 11332687: Bear Island (Pontos)
+[https://resource.manto.unh.edu/11332687](https://resource.manto.unh.edu/11332687)  
+
+### alignments:
+ - [Arctonnesos (island)](https://pleiades.stoa.org/places/511155)
 
 
 ## 11332908: Deultum (Thrace)

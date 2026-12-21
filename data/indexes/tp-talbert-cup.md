@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with TP (Talbert: CUP)
-2444 alignments exist in _Pleiades_ place references as of 2026-12-18. The following list of alignments is grouped by zotkey.
+2448 alignments exist in _Pleiades_ place references as of 2026-12-21. The following list of alignments is grouped by zotkey.
 
 ## 10A1 (Talbert 2447)
 [http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace2447.html](http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace2447.html)  
@@ -4936,6 +4936,20 @@
  - [Paratianis](https://pleiades.stoa.org/places/305128)
 
 
+## 2C3 (Talbert 3516)
+[http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace3516.html](http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace3516.html)  
+
+### alignments:
+ - [Lucullianis](https://pleiades.stoa.org/places/311116)
+
+
+## 2C3 (Talbert 3517)
+[http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace3517.html](http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace3517.html)  
+
+### alignments:
+ - [Visalta](https://pleiades.stoa.org/places/311162)
+
+
 ## 2C3 (Talbert 41)
 [http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace41.html](http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace41.html)  
 
@@ -4990,6 +5004,13 @@
 
 ### alignments:
  - [Culucitanis?](https://pleiades.stoa.org/places/305069)
+
+
+## 2C4 (Talbert 3518)
+[http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace3518.html](http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace3518.html)  
+
+### alignments:
+ - [Buduxi](https://pleiades.stoa.org/places/311084)
 
 
 ## 2C4 (Talbert 38)
@@ -15366,6 +15387,13 @@
 
 ### alignments:
  - [Pikrai Limnai](https://pleiades.stoa.org/places/727203)
+
+
+## 8C4 (Talbert 449)
+[http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace449.html](http://www.cambridge.org/us/talbert/talbertdatabase/TPPlace449.html)  
+
+### alignments:
+ - [Marah](https://pleiades.stoa.org/places/746778)
 
 
 ## 8C4 Clisma (Talbert 448)

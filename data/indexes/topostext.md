@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with ToposText
-5294 alignments exist in _Pleiades_ place references as of 2026-12-18. The following list of alignments is grouped by zotkey.
+5306 alignments exist in _Pleiades_ place references as of 2026-12-21. The following list of alignments is grouped by zotkey.
 
 ## 000000GEly
 [https://topostext.org/place/000000GEly](https://topostext.org/place/000000GEly)  
@@ -4460,7 +4460,7 @@
 [https://topostext.org/place/405279IArc](https://topostext.org/place/405279IArc)  
 
 ### alignments:
- - [Arctonnesos Ins.](https://pleiades.stoa.org/places/511155)
+ - [Arctonnesos (island)](https://pleiades.stoa.org/places/511155)
 
 
 ## Ardea (Italy)
@@ -7237,6 +7237,13 @@
  - [Bragylai](https://pleiades.stoa.org/places/491555)
 
 
+## Brattia (Dalmatia)
+[https://topostext.org/place/433167IBra](https://topostext.org/place/433167IBra)  
+
+### alignments:
+ - [Brattia (island)](https://pleiades.stoa.org/places/197178)
+
+
 ## Brauron EC basilica (Attica) Vravrona - Βραυρώνα
 [https://topostext.org/place/379240EBra](https://topostext.org/place/379240EBra)  
 
@@ -9542,6 +9549,13 @@
  - [Darnis](https://pleiades.stoa.org/places/373780)
 
 
+## Dascusa (Armenia) 5 Pağnik?
+[https://topostext.org/place/389387UDas](https://topostext.org/place/389387UDas)  
+
+### alignments:
+ - [Dascusa](https://pleiades.stoa.org/places/628963)
+
+
 ## Dascylitis lake (Bithynia)
 [https://topostext.org/place/402280WDas](https://topostext.org/place/402280WDas)  
 
@@ -10032,6 +10046,13 @@
 
 ### alignments:
  - [Dindymon/Agdistis/Agdus (mountain)](https://pleiades.stoa.org/places/609360)
+
+
+## Dindymon mountain (Propontis) 16 Kapidag
+[https://topostext.org/place/405277LDin](https://topostext.org/place/405277LDin)  
+
+### alignments:
+ - [Dindymon (mountain)](https://pleiades.stoa.org/places/511236)
 
 
 ## Dine Whirlpool (Argolid)
@@ -13295,6 +13316,13 @@
  - [Gonnoi](https://pleiades.stoa.org/places/540793)
 
 
+## Gophna (Palestina)
+[https://topostext.org/place/320352UGop](https://topostext.org/place/320352UGop)  
+
+### alignments:
+ - [Gophna](https://pleiades.stoa.org/places/687910)
+
+
 ## Gordion (Phrygia)
 [https://topostext.org/place/397320UGor](https://topostext.org/place/397320UGor)  
 
@@ -13944,6 +13972,13 @@
 
 ### alignments:
  - [Hecatompylos?/Komish/[(Shahr-i) Qumis]](https://pleiades.stoa.org/places/942276)
+
+
+## Hegra/Egra (Arabia) 4 Madain Saleh - Εγρά
+[https://topostext.org/place/268380UHeg](https://topostext.org/place/268380UHeg)  
+
+### alignments:
+ - [Egra/Meda'in Salih](https://pleiades.stoa.org/places/814675)
 
 
 ## Hekale (Attica)
@@ -15389,6 +15424,13 @@
 
 ### alignments:
  - [Iliberri](https://pleiades.stoa.org/places/265921)
+
+
+## Ilici/Helike/Ecclesia Elotana (Iberia)
+[https://topostext.org/place/382000UIli](https://topostext.org/place/382000UIli)  
+
+### alignments:
+ - [Ilici/Helike](https://pleiades.stoa.org/places/265922)
 
 
 ## Ilion (Thesprotia)
@@ -20144,6 +20186,13 @@
  - [Liapokhori](https://pleiades.stoa.org/places/530978)
 
 
+## Libanos Mt. (Phoenicia) 109 Mt. Lebanon - Λίβανος
+[https://topostext.org/place/339358LLib](https://topostext.org/place/339358LLib)  
+
+### alignments:
+ - [Libanus (mountain)](https://pleiades.stoa.org/places/678267)
+
+
 ## Libarna (Italy)
 [https://topostext.org/place/44789ULib](https://topostext.org/place/44789ULib)  
 
@@ -20864,6 +20913,13 @@
 
 ### alignments:
  - [Lysimacheia](https://pleiades.stoa.org/places/540921)
+
+
+## Lysinia (Pisidia) 2 Üveyik Burnu Karakent
+[https://topostext.org/place/377301ULys](https://topostext.org/place/377301ULys)  
+
+### alignments:
+ - [Lysinoe](https://pleiades.stoa.org/places/638973)
 
 
 ## Lyson and Kallikles Tomb (Emathia)
@@ -28780,6 +28836,13 @@
  - [Arch of Gallienus](https://pleiades.stoa.org/places/29110684)
 
 
+## Porta Fontinalis (Roma)
+[https://topostext.org/place/419125FPFo](https://topostext.org/place/419125FPFo)  
+
+### alignments:
+ - [Porta Fontinalis](https://pleiades.stoa.org/places/54214303)
+
+
 ## Porta Naevia (Rome)
 [https://topostext.org/place/419125FPna](https://topostext.org/place/419125FPna)  
 
@@ -30253,6 +30316,13 @@
 
 ### alignments:
  - [Ruoti](https://pleiades.stoa.org/places/442754)
+
+
+## Rusazus (Numidia) 4 Azeffoun
+[https://topostext.org/place/369044URus](https://topostext.org/place/369044URus)  
+
+### alignments:
+ - [Rusazus?](https://pleiades.stoa.org/places/305138)
 
 
 ## Ruscino (Gallia)
@@ -33752,6 +33822,13 @@
  - [Thabraca](https://pleiades.stoa.org/places/315192)
 
 
+## Thaima (Arabia)
+[https://topostext.org/place/276382UTay](https://topostext.org/place/276382UTay)  
+
+### alignments:
+ - [Thaima](https://pleiades.stoa.org/places/814739)
+
+
 ## Thalamai (Elis) 3 Ileia
 [https://topostext.org/place/379214UTha](https://topostext.org/place/379214UTha)  
 
@@ -34085,7 +34162,7 @@
 [https://topostext.org/place/365253IThe](https://topostext.org/place/365253IThe)  
 
 ### alignments:
- - [Therasia?](https://pleiades.stoa.org/places/599975)
+ - [Therasia (settlement)](https://pleiades.stoa.org/places/599975)
 
 
 ## Therma (Lesbos)  Thermi - Θερμά
@@ -34338,6 +34415,13 @@
 
 ### alignments:
  - [Double Stoa at Thorikos](https://pleiades.stoa.org/places/842459208)
+
+
+## Thospites (Armenia)
+[https://topostext.org/place/386428WTho](https://topostext.org/place/386428WTho)  
+
+### alignments:
+ - [Thospitis Limne](https://pleiades.stoa.org/places/874772)
 
 
 ## Thouria (Messenia) 32 Aithaia/Hellenika - Θουρία

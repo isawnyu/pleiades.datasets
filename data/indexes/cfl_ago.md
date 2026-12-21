@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with CFL/AGO
-513 alignments exist in _Pleiades_ place references as of 2026-12-18. The following list of alignments is grouped by zotkey.
+515 alignments exist in _Pleiades_ place references as of 2026-12-21. The following list of alignments is grouped by zotkey.
 
 ## 10119: Pteleos, Ftelio
 [https://chronique.efa.gr/?kroute=topo_public&id=10119](https://chronique.efa.gr/?kroute=topo_public&id=10119)  
@@ -1944,6 +1944,13 @@
  - [Thalamai](https://pleiades.stoa.org/places/570715)
 
 
+## Toponyme 13616: Thirasia, Manolas-Κ.Δ.Θηρασίας
+[https://chronique.efa.gr/?r=topo_public&id=13616](https://chronique.efa.gr/?r=topo_public&id=13616)  
+
+### alignments:
+ - [Therasia (settlement)](https://pleiades.stoa.org/places/599975)
+
+
 ## Toponyme 14051: Skiathos
 [https://chronique.efa.gr/?kroute=topo_public&id=14051](https://chronique.efa.gr/?kroute=topo_public&id=14051)  
 
@@ -2982,6 +2989,13 @@
 
 ### alignments:
  - [Syros (island)](https://pleiades.stoa.org/places/590067)
+
+
+## Toponyme 41353: Thirasia-Θηρασία
+[https://chronique.efa.gr/?r=topo_public&id=41353](https://chronique.efa.gr/?r=topo_public&id=41353)  
+
+### alignments:
+ - [Therasia (island)](https://pleiades.stoa.org/places/599974)
 
 
 ## Toponyme 41359 : Nisida Tsimintiri

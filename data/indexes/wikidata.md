@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with Wikidata
-11939 alignments exist in _Pleiades_ place references as of 2026-12-18. The following list of alignments is grouped by zotkey.
+11971 alignments exist in _Pleiades_ place references as of 2026-12-21. The following list of alignments is grouped by zotkey.
 
 ## 'Adhaim (Q9143945)
 [https://www.wikidata.org/wiki/Q9143945](https://www.wikidata.org/wiki/Q9143945)  
@@ -2165,6 +2165,13 @@
 
 ### alignments:
  - [Ainis](https://pleiades.stoa.org/places/540611)
+
+
+## Ainunah (Q65232321)
+[https://www.wikidata.org/wiki/Q65232321](https://www.wikidata.org/wiki/Q65232321)  
+
+### alignments:
+ - [Aynuna](https://pleiades.stoa.org/places/814698)
 
 
 ## Aiolidai (Q106485543)
@@ -7328,6 +7335,13 @@
  - [Atalante (island)](https://pleiades.stoa.org/places/540675)
 
 
+## Atanagrum (Q66539301)
+[https://www.wikidata.org/wiki/Q66539301](https://www.wikidata.org/wiki/Q66539301)  
+
+### alignments:
+ - [Atanagrum](https://pleiades.stoa.org/places/252177)
+
+
 ## Atarneus (Q194810)
 [https://www.wikidata.org/wiki/Q194810](https://www.wikidata.org/wiki/Q194810)  
 
@@ -8390,6 +8404,13 @@
 
 ### alignments:
  - [B(a)elo](https://pleiades.stoa.org/places/256005)
+
+
+## Baetasii (Q1814142)
+[https://www.wikidata.org/wiki/Q1814142](https://www.wikidata.org/wiki/Q1814142)  
+
+### alignments:
+ - [Baetasii?](https://pleiades.stoa.org/places/108787)
 
 
 ## Baeturia (Q8247313)
@@ -10332,6 +10353,13 @@
  - [Veh Shapur/Bishapur](https://pleiades.stoa.org/places/922740)
 
 
+## Biskra (Q312759)
+[https://www.wikidata.org/wiki/Q312759](https://www.wikidata.org/wiki/Q312759)  
+
+### alignments:
+ - [Ad Piscinam?](https://pleiades.stoa.org/places/334477)
+
+
 ## Bistones (Q3557879)
 [https://www.wikidata.org/wiki/Q3557879](https://www.wikidata.org/wiki/Q3557879)  
 
@@ -11662,6 +11690,13 @@
  - [Brazda lui Novac de Nord](https://pleiades.stoa.org/places/208383)
 
 
+## Brač (Q922)
+[https://www.wikidata.org/wiki/Q922](https://www.wikidata.org/wiki/Q922)  
+
+### alignments:
+ - [Brattia (island)](https://pleiades.stoa.org/places/197178)
+
+
 ## Brean Down (Q3403788)
 [https://www.wikidata.org/wiki/Q3403788](https://www.wikidata.org/wiki/Q3403788)  
 
@@ -11884,6 +11919,13 @@
 
 ### alignments:
  - [Prile (river)](https://pleiades.stoa.org/places/403263)
+
+
+## Brundisium (Q103155084)
+[https://www.wikidata.org/wiki/Q103155084](https://www.wikidata.org/wiki/Q103155084)  
+
+### alignments:
+ - [Brundisium/Brentesion](https://pleiades.stoa.org/places/442509)
 
 
 ## Brusselstown Ring (Q994370)
@@ -12115,6 +12157,13 @@
 
 ### alignments:
  - [Summuntorium](https://pleiades.stoa.org/places/118986)
+
+
+## Burgus Speculatorius Antoninianus (Q142833555)
+[https://www.wikidata.org/wiki/Q142833555](https://www.wikidata.org/wiki/Q142833555)  
+
+### alignments:
+ - [Burgus Speculatorius Antoninianus](https://pleiades.stoa.org/places/334507)
 
 
 ## Buridava (Q2900394)
@@ -16849,6 +16898,13 @@
  - [Chastia](https://pleiades.stoa.org/places/585899)
 
 
+## Chatti (Q164076)
+[https://www.wikidata.org/wiki/Q164076](https://www.wikidata.org/wiki/Q164076)  
+
+### alignments:
+ - [Chatti](https://pleiades.stoa.org/places/108885)
+
+
 ## Chauci (Q168549)
 [https://www.wikidata.org/wiki/Q168549](https://www.wikidata.org/wiki/Q168549)  
 
@@ -18579,6 +18635,20 @@
  - [Confluentes](https://pleiades.stoa.org/places/108903)
 
 
+## Conimbriga (Samian Ware Discovery Site) (Q103159949)
+[https://www.wikidata.org/wiki/Q103159949](https://www.wikidata.org/wiki/Q103159949)  
+
+### alignments:
+ - [Conimbriga](https://pleiades.stoa.org/places/236443)
+
+
+## Conisci (Q8349854)
+[https://www.wikidata.org/wiki/Q8349854](https://www.wikidata.org/wiki/Q8349854)  
+
+### alignments:
+ - [Koniskoi](https://pleiades.stoa.org/places/236499)
+
+
 ## Conobaria (Q24942447)
 [https://www.wikidata.org/wiki/Q24942447](https://www.wikidata.org/wiki/Q24942447)  
 
@@ -18654,6 +18724,13 @@
 
 ### alignments:
  - [Contributa Iulia Ugultunia](https://pleiades.stoa.org/places/256126)
+
+
+## Convenae (Q1783434)
+[https://www.wikidata.org/wiki/Q1783434](https://www.wikidata.org/wiki/Q1783434)  
+
+### alignments:
+ - [Convenae](https://pleiades.stoa.org/places/246357)
 
 
 ## conventus Astigitanus (Q136039463)
@@ -19117,6 +19194,13 @@
 
 ### alignments:
  - [Kremaste](https://pleiades.stoa.org/places/501481)
+
+
+## Cremera (Q1139578)
+[https://www.wikidata.org/wiki/Q1139578](https://www.wikidata.org/wiki/Q1139578)  
+
+### alignments:
+ - [Cremera (river)](https://pleiades.stoa.org/places/422912)
 
 
 ## Cremona (Q6231)
@@ -19595,6 +19679,13 @@
  - [Cyrene](https://pleiades.stoa.org/places/373778)
 
 
+## Cyrene to Ptolemais, road (Q104808140)
+[https://www.wikidata.org/wiki/Q104808140](https://www.wikidata.org/wiki/Q104808140)  
+
+### alignments:
+ - [Untitled](https://pleiades.stoa.org/places/376011)
+
+
 ## Cyrrhus (Q20048542)
 [https://www.wikidata.org/wiki/Q20048542](https://www.wikidata.org/wiki/Q20048542)  
 
@@ -20027,6 +20118,13 @@
 
 ### alignments:
  - [Darucinte/Tareina?/Horonon?](https://pleiades.stoa.org/places/874448)
+
+
+## Dascusa (Q133459703)
+[https://www.wikidata.org/wiki/Q133459703](https://www.wikidata.org/wiki/Q133459703)  
+
+### alignments:
+ - [Dascusa](https://pleiades.stoa.org/places/628963)
 
 
 ## Dascylium (Q1171924)
@@ -20862,6 +20960,13 @@
 
 ### alignments:
  - [Ziquensis (mountain)](https://pleiades.stoa.org/places/315272)
+
+
+## Djedi River (Q392217)
+[https://www.wikidata.org/wiki/Q392217](https://www.wikidata.org/wiki/Q392217)  
+
+### alignments:
+ - [Nigris (river)](https://pleiades.stoa.org/places/334602)
 
 
 ## Djemaa Saharidj (Q3032885)
@@ -22623,6 +22728,13 @@
  - [Incia (river)](https://pleiades.stoa.org/places/383676)
 
 
+## Eo (Q14529)
+[https://www.wikidata.org/wiki/Q14529](https://www.wikidata.org/wiki/Q14529)  
+
+### alignments:
+ - [Nelo/Nabios (river)](https://pleiades.stoa.org/places/236563)
+
+
 ## Eordaea (Q1346328)
 [https://www.wikidata.org/wiki/Q1346328](https://www.wikidata.org/wiki/Q1346328)  
 
@@ -24218,6 +24330,13 @@
 
 ### alignments:
  - [Forum baths](https://pleiades.stoa.org/places/338820566)
+
+
+## Forum Boarium (Q283650)
+[https://www.wikidata.org/wiki/Q283650](https://www.wikidata.org/wiki/Q283650)  
+
+### alignments:
+ - [Forum Boarium (at Rome)](https://pleiades.stoa.org/places/207271756)
 
 
 ## Forum Brentani (Q106625757)
@@ -25982,6 +26101,13 @@
  - [Apsaros/Apsyrtos](https://pleiades.stoa.org/places/857032)
 
 
+## Gophna (Q11924438)
+[https://www.wikidata.org/wiki/Q11924438](https://www.wikidata.org/wiki/Q11924438)  
+
+### alignments:
+ - [Gophna](https://pleiades.stoa.org/places/687910)
+
+
 ## Gorbeus (Q65157504)
 [https://www.wikidata.org/wiki/Q65157504](https://www.wikidata.org/wiki/Q65157504)  
 
@@ -26078,6 +26204,13 @@
 
 ### alignments:
  - [Gozalena](https://pleiades.stoa.org/places/857140)
+
+
+## Grabaei (Q11924571)
+[https://www.wikidata.org/wiki/Q11924571](https://www.wikidata.org/wiki/Q11924571)  
+
+### alignments:
+ - [Grabaei](https://pleiades.stoa.org/places/483980)
 
 
 ## Grabbist Hill (Q5590582)
@@ -27515,6 +27648,13 @@
  - [Hecatompylos?/Komish/[(Shahr-i) Qumis]](https://pleiades.stoa.org/places/942276)
 
 
+## Hegra (Q27356)
+[https://www.wikidata.org/wiki/Q27356](https://www.wikidata.org/wiki/Q27356)  
+
+### alignments:
+ - [Egra/Meda'in Salih](https://pleiades.stoa.org/places/814675)
+
+
 ## Heidelberg in the Roman period (Q1594006)
 [https://www.wikidata.org/wiki/Q1594006](https://www.wikidata.org/wiki/Q1594006)  
 
@@ -28347,6 +28487,13 @@
 
 ### alignments:
  - [Hod Hill](https://pleiades.stoa.org/places/42178780)
+
+
+## Holmi (Q11926001)
+[https://www.wikidata.org/wiki/Q11926001](https://www.wikidata.org/wiki/Q11926001)  
+
+### alignments:
+ - [Holmoi/Hermia?](https://pleiades.stoa.org/places/648643)
 
 
 ## Holmi (Q85767045)
@@ -30548,6 +30695,13 @@
  - [Athena Itonia?, T.](https://pleiades.stoa.org/places/540678)
 
 
+## Iturea (Q1514777)
+[https://www.wikidata.org/wiki/Q1514777](https://www.wikidata.org/wiki/Q1514777)  
+
+### alignments:
+ - [Itouraia](https://pleiades.stoa.org/places/678203)
+
+
 ## Iturissa (Q6153974)
 [https://www.wikidata.org/wiki/Q6153974](https://www.wikidata.org/wiki/Q6153974)  
 
@@ -30679,6 +30833,13 @@
 
 ### alignments:
  - [J7 Barracks](https://pleiades.stoa.org/places/888638026)
+
+
+## Jabal al-Druze (Q1262056)
+[https://www.wikidata.org/wiki/Q1262056](https://www.wikidata.org/wiki/Q1262056)  
+
+### alignments:
+ - [Auranitis](https://pleiades.stoa.org/places/678042)
 
 
 ## Jabal Says archaeological site (Q21595920)
@@ -33523,6 +33684,7 @@
 [https://www.wikidata.org/wiki/Q5668237](https://www.wikidata.org/wiki/Q5668237)  
 
 ### alignments:
+ - [Lac(c)obriga](https://pleiades.stoa.org/places/256246)
  - [Lacobriga](https://pleiades.stoa.org/places/236501)
 
 
@@ -36109,6 +36271,13 @@
  - [Lysimachea?](https://pleiades.stoa.org/places/550704)
 
 
+## Lysinia (Q1744316)
+[https://www.wikidata.org/wiki/Q1744316](https://www.wikidata.org/wiki/Q1744316)  
+
+### alignments:
+ - [Lysinoe](https://pleiades.stoa.org/places/638973)
+
+
 ## Lédignan (Q532580)
 [https://www.wikidata.org/wiki/Q532580](https://www.wikidata.org/wiki/Q532580)  
 
@@ -37299,6 +37468,13 @@
 
 ### alignments:
  - [Mastaba of Ptahshepses at Abusir](https://pleiades.stoa.org/places/309640805)
+
+
+## Mastaura (Q15119905)
+[https://www.wikidata.org/wiki/Q15119905](https://www.wikidata.org/wiki/Q15119905)  
+
+### alignments:
+ - [Mastaura](https://pleiades.stoa.org/places/599790)
 
 
 ## Masyaf (Q825818)
@@ -39383,6 +39559,13 @@
  - [Abbaye Saint-Pierre de Moissac](https://pleiades.stoa.org/places/862761171)
 
 
+## Mokissos (Q1943168)
+[https://www.wikidata.org/wiki/Q1943168](https://www.wikidata.org/wiki/Q1943168)  
+
+### alignments:
+ - [Iustinianoupolis/Mokissos](https://pleiades.stoa.org/places/619174)
+
+
 ## Mokvi (Q14920275)
 [https://www.wikidata.org/wiki/Q14920275](https://www.wikidata.org/wiki/Q14920275)  
 
@@ -40237,6 +40420,13 @@
  - [Prion (mountain)](https://pleiades.stoa.org/places/599907)
 
 
+## Mount Lebanon (Q333711)
+[https://www.wikidata.org/wiki/Q333711](https://www.wikidata.org/wiki/Q333711)  
+
+### alignments:
+ - [Libanus (mountain)](https://pleiades.stoa.org/places/678267)
+
+
 ## Mount Lycabettus (Q1357713)
 [https://www.wikidata.org/wiki/Q1357713](https://www.wikidata.org/wiki/Q1357713)  
 
@@ -40767,6 +40957,13 @@
 
 ### alignments:
  - [Myrsineai](https://pleiades.stoa.org/places/599814)
+
+
+## Myrtilis Iulia (Q15040869)
+[https://www.wikidata.org/wiki/Q15040869](https://www.wikidata.org/wiki/Q15040869)  
+
+### alignments:
+ - [(Iulia) Myrtilis](https://pleiades.stoa.org/places/256234)
 
 
 ## Myrtoan Sea (Q840427)
@@ -42930,6 +43127,13 @@
 
 ### alignments:
  - [(W)Axos](https://pleiades.stoa.org/places/590095)
+
+
+## obelisci Isei Campensis (Q142229341)
+[https://www.wikidata.org/wiki/Q142229341](https://www.wikidata.org/wiki/Q142229341)  
+
+### alignments:
+ - [obelisci Isei Campensis](https://pleiades.stoa.org/places/674353782)
 
 
 ## Obelisk of Montecitorio (Q740755)
@@ -48054,6 +48258,7 @@
 [https://www.wikidata.org/wiki/Q2104863](https://www.wikidata.org/wiki/Q2104863)  
 
 ### alignments:
+ - [Porta Collina](https://pleiades.stoa.org/places/268637493)
  - [Porta Collina](https://pleiades.stoa.org/places/987367012)
 
 
@@ -48083,6 +48288,13 @@
 
 ### alignments:
  - [Porta Flumentana](https://pleiades.stoa.org/places/502889801)
+
+
+## Porta Fontinalis (Q1615030)
+[https://www.wikidata.org/wiki/Q1615030](https://www.wikidata.org/wiki/Q1615030)  
+
+### alignments:
+ - [Porta Fontinalis](https://pleiades.stoa.org/places/54214303)
 
 
 ## Porta Herculaneum (Q94579468)
@@ -49464,6 +49676,13 @@
  - [Pyrgi](https://pleiades.stoa.org/places/433061)
 
 
+## Pyrnus (Caria) (Q17625175)
+[https://www.wikidata.org/wiki/Q17625175](https://www.wikidata.org/wiki/Q17625175)  
+
+### alignments:
+ - [Pyrnos](https://pleiades.stoa.org/places/599914)
+
+
 ## Pyrogeri (Q11941706)
 [https://www.wikidata.org/wiki/Q11941706](https://www.wikidata.org/wiki/Q11941706)  
 
@@ -50564,13 +50783,6 @@
  - [Basilica of Santa Maria in Trastevere](https://pleiades.stoa.org/places/463398873)
 
 
-## Q1139578: Cremera
-[https://www.wikidata.org/wiki/Q1139578](https://www.wikidata.org/wiki/Q1139578)  
-
-### alignments:
- - [Cremera (river)](https://pleiades.stoa.org/places/422912)
-
-
 ## Q1139946: Horti Liciniani
 [https://www.wikidata.org/wiki/Q1139946](https://www.wikidata.org/wiki/Q1139946)  
 
@@ -50821,13 +51033,6 @@
 
 ### alignments:
  - [Egeta](https://pleiades.stoa.org/places/207107)
-
-
-## Q11924438
-[https://www.wikidata.org/wiki/Q11924438](https://www.wikidata.org/wiki/Q11924438)  
-
-### alignments:
- - [Gophna](https://pleiades.stoa.org/places/687910)
 
 
 ## Q11925247
@@ -52694,13 +52899,6 @@
  - [Pont du Diable (Céret)](https://pleiades.stoa.org/places/407809787)
 
 
-## Q1514777: Iturea
-[https://www.wikidata.org/wiki/Q1514777](https://www.wikidata.org/wiki/Q1514777)  
-
-### alignments:
- - [Itouraia](https://pleiades.stoa.org/places/678203)
-
-
 ## Q1517652: Ohalo
 [https://www.wikidata.org/wiki/Q1517652](https://www.wikidata.org/wiki/Q1517652)  
 
@@ -53119,13 +53317,6 @@
 
 ### alignments:
  - [Mounichia Limen](https://pleiades.stoa.org/places/580029)
-
-
-## Q1615030: Porta Fontinalis
-[https://www.wikidata.org/wiki/Q1615030](https://www.wikidata.org/wiki/Q1615030)  
-
-### alignments:
- - [Porta Fontinalis](https://pleiades.stoa.org/places/54214303)
 
 
 ## Q16156627: Milecastle 49
@@ -56135,20 +56326,6 @@
  - [Dispilio](https://pleiades.stoa.org/places/471781651)
 
 
-## Q272968: Velia
-[https://www.wikidata.org/wiki/Q272968](https://www.wikidata.org/wiki/Q272968)  
-
-### alignments:
- - [Velia/Elea](https://pleiades.stoa.org/places/452488)
-
-
-## Q27356: Hegra
-[https://www.wikidata.org/wiki/Q27356](https://www.wikidata.org/wiki/Q27356)  
-
-### alignments:
- - [Egra/Meda'in Salih](https://pleiades.stoa.org/places/814675)
-
-
 ## Q2736549: Sweet Track
 [https://www.wikidata.org/wiki/Q2736549](https://www.wikidata.org/wiki/Q2736549)  
 
@@ -56350,13 +56527,6 @@
 
 ### alignments:
  - [Aigosthena](https://pleiades.stoa.org/places/570051)
-
-
-## Q283650: Forum Boarium
-[https://www.wikidata.org/wiki/Q283650](https://www.wikidata.org/wiki/Q283650)  
-
-### alignments:
- - [Forum Boarium (at Rome)](https://pleiades.stoa.org/places/207271756)
 
 
 ## Q284009: Elephantine
@@ -60971,13 +61141,6 @@
  - [Via Rovigno d'Istria catacombs](https://pleiades.stoa.org/places/499652703)
 
 
-## Q65232321: Ainunah
-[https://www.wikidata.org/wiki/Q65232321](https://www.wikidata.org/wiki/Q65232321)  
-
-### alignments:
- - [Aynuna](https://pleiades.stoa.org/places/814698)
-
-
 ## Q65239771: Korakou
 [https://www.wikidata.org/wiki/Q65239771](https://www.wikidata.org/wiki/Q65239771)  
 
@@ -61375,13 +61538,6 @@
 
 ### alignments:
  - [Orikon](https://pleiades.stoa.org/places/481939)
-
-
-## Q7294663: Ras Kouroun
-[https://www.wikidata.org/wiki/Q7294663](https://www.wikidata.org/wiki/Q7294663)  
-
-### alignments:
- - [Casius Mons](https://pleiades.stoa.org/places/687872)
 
 
 ## Q729764: Mount Epomeo
@@ -63078,6 +63234,13 @@
  - [Ras el-Haddagia](https://pleiades.stoa.org/places/344468)
 
 
+## Ras Kouroun (Q1734973)
+[https://www.wikidata.org/wiki/Q1734973](https://www.wikidata.org/wiki/Q1734973)  
+
+### alignments:
+ - [Casius Mons](https://pleiades.stoa.org/places/687872)
+
+
 ## Ras Mostefa (Q12212774)
 [https://www.wikidata.org/wiki/Q12212774](https://www.wikidata.org/wiki/Q12212774)  
 
@@ -63839,6 +64002,13 @@
 
 ### alignments:
  - [River Gate](https://pleiades.stoa.org/places/451190264)
+
+
+## River Göksu (Q732201)
+[https://www.wikidata.org/wiki/Q732201](https://www.wikidata.org/wiki/Q732201)  
+
+### alignments:
+ - [Calycadnus (river)](https://pleiades.stoa.org/places/648593)
 
 
 ## River Helmsdale (Q1603301)
@@ -65991,6 +66161,13 @@
  - [Rura (river)](https://pleiades.stoa.org/places/109293)
 
 
+## Rusada (Q48739867)
+[https://www.wikidata.org/wiki/Q48739867](https://www.wikidata.org/wiki/Q48739867)  
+
+### alignments:
+ - [Rusazus?](https://pleiades.stoa.org/places/305138)
+
+
 ## Rusaddir (Q7380627)
 [https://www.wikidata.org/wiki/Q7380627](https://www.wikidata.org/wiki/Q7380627)  
 
@@ -66360,6 +66537,13 @@
 
 ### alignments:
  - [Sala Consilina](https://pleiades.stoa.org/places/442757)
+
+
+## Salamanca (Q15695)
+[https://www.wikidata.org/wiki/Q15695](https://www.wikidata.org/wiki/Q15695)  
+
+### alignments:
+ - [Salmantica](https://pleiades.stoa.org/places/236642)
 
 
 ## Salamboreia (Q85799236)
@@ -71616,6 +71800,13 @@
  - [tribus Suburana (Succusana)](https://pleiades.stoa.org/places/956605009)
 
 
+## Sucro (Q2876083)
+[https://www.wikidata.org/wiki/Q2876083](https://www.wikidata.org/wiki/Q2876083)  
+
+### alignments:
+ - [Sucro](https://pleiades.stoa.org/places/266052)
+
+
 ## Sudelfels (Q1533630)
 [https://www.wikidata.org/wiki/Q1533630](https://www.wikidata.org/wiki/Q1533630)  
 
@@ -71705,6 +71896,13 @@
 
 ### alignments:
  - [Sumer](https://pleiades.stoa.org/places/202833934)
+
+
+## Sunici (Q469802)
+[https://www.wikidata.org/wiki/Q469802](https://www.wikidata.org/wiki/Q469802)  
+
+### alignments:
+ - [Sunuci](https://pleiades.stoa.org/places/109358)
 
 
 ## Sunzha (Q911339)
@@ -75156,6 +75354,13 @@
  - [Therapne](https://pleiades.stoa.org/places/570723)
 
 
+## Therasia (Q598563)
+[https://www.wikidata.org/wiki/Q598563](https://www.wikidata.org/wiki/Q598563)  
+
+### alignments:
+ - [Therasia (island)](https://pleiades.stoa.org/places/599974)
+
+
 ## Therma archaeological site (Q38280658)
 [https://www.wikidata.org/wiki/Q38280658](https://www.wikidata.org/wiki/Q38280658)  
 
@@ -76423,6 +76628,13 @@
  - [Psaropyrgos (Ios)](https://pleiades.stoa.org/places/599909)
 
 
+## Tomb of Julia (Q136437807)
+[https://www.wikidata.org/wiki/Q136437807](https://www.wikidata.org/wiki/Q136437807)  
+
+### alignments:
+ - [Tumulus Iuliae](https://pleiades.stoa.org/places/184066650)
+
+
 ## Tomb of Kar (Q56397568)
 [https://www.wikidata.org/wiki/Q56397568](https://www.wikidata.org/wiki/Q56397568)  
 
@@ -77639,6 +77851,13 @@
 
 ### alignments:
  - [Trapeza/Koumari temple (Achaia)](https://pleiades.stoa.org/places/741077609)
+
+
+## Trapezus (Q29787863)
+[https://www.wikidata.org/wiki/Q29787863](https://www.wikidata.org/wiki/Q29787863)  
+
+### alignments:
+ - [Trapezus](https://pleiades.stoa.org/places/857359)
 
 
 ## Trapezus (Q7835586)
@@ -79753,6 +79972,13 @@
 
 ### alignments:
  - [Velabrum](https://pleiades.stoa.org/places/432833118)
+
+
+## Velia (Q272968)
+[https://www.wikidata.org/wiki/Q272968](https://www.wikidata.org/wiki/Q272968)  
+
+### alignments:
+ - [Velia/Elea](https://pleiades.stoa.org/places/452488)
 
 
 ## Velian Hill (Q967948)

@@ -1,5 +1,5 @@
 # _Pleiades_ alignments with TM
-5283 alignments exist in _Pleiades_ place references as of 2026-12-18. The following list of alignments is grouped by zotkey.
+5289 alignments exist in _Pleiades_ place references as of 2026-12-21. The following list of alignments is grouped by zotkey.
 
 ## 
 []()  
@@ -1196,13 +1196,6 @@
 
 ### alignments:
  - [Leros (island)](https://pleiades.stoa.org/places/599764)
-
-
-## Geo 33236: Therasia
-[https://www.trismegistos.org/place/33236](https://www.trismegistos.org/place/33236)  
-
-### alignments:
- - [Therasia (island)](https://pleiades.stoa.org/places/599974)
 
 
 ## Geo 33238: Sikinos
@@ -13586,6 +13579,13 @@
  - [Ossonoba](https://pleiades.stoa.org/places/256345)
 
 
+## GEO ID 25814
+[http://www.trismegistos.org/place/25814](http://www.trismegistos.org/place/25814)  
+
+### alignments:
+ - [Lac(c)obriga](https://pleiades.stoa.org/places/256246)
+
+
 ## GEO ID 25829: Balsa (Luz de Tavira)
 [https://www.trismegistos.org/place/25829](https://www.trismegistos.org/place/25829)  
 
@@ -15629,6 +15629,13 @@
 
 ### alignments:
  - [Corinium](https://pleiades.stoa.org/places/197225)
+
+
+## GEO ID 29334
+[http://www.trismegistos.org/place/29334](http://www.trismegistos.org/place/29334)  
+
+### alignments:
+ - [Brattia (island)](https://pleiades.stoa.org/places/197178)
 
 
 ## GEO ID 29336: Bova (Čiovo)
@@ -19292,6 +19299,13 @@
 
 ### alignments:
  - [Syme (island)](https://pleiades.stoa.org/places/599951)
+
+
+## Geo ID 33236: Therasia
+[https://www.trismegistos.org/place/33236](https://www.trismegistos.org/place/33236)  
+
+### alignments:
+ - [Therasia (island)](https://pleiades.stoa.org/places/599974)
 
 
 ## GEO ID 33241
@@ -24376,6 +24390,13 @@
 
 ### alignments:
  - [Priscu Taberna](https://pleiades.stoa.org/places/373877)
+
+
+## GEO ID 40998
+[http://www.trismegistos.org/place/40998](http://www.trismegistos.org/place/40998)  
+
+### alignments:
+ - [Marah](https://pleiades.stoa.org/places/746778)
 
 
 ## GEO ID 41006: Ad Ammontem (Qafr Hawar)
@@ -31535,6 +31556,13 @@
  - [Bousiris](https://pleiades.stoa.org/places/727090)
 
 
+## GEO ID 470: Bousiris
+[http://www.trismegistos.org/place/470](http://www.trismegistos.org/place/470)  
+
+### alignments:
+ - [Bousiris](https://pleiades.stoa.org/places/756543)
+
+
 ## GEO ID 47102: Isola di Giannutri
 [http://www.trismegistos.org/place/47102](http://www.trismegistos.org/place/47102)  
 
@@ -31974,6 +32002,13 @@
 
 ### alignments:
  - [Gordyene/Corduena](https://pleiades.stoa.org/places/874488)
+
+
+## GEO ID 48214
+[http://www.trismegistos.org/place/48214](http://www.trismegistos.org/place/48214)  
+
+### alignments:
+ - [Auranitis](https://pleiades.stoa.org/places/678042)
 
 
 ## GEO ID 48243: Qasr Serij
@@ -36264,6 +36299,13 @@
 
 ### alignments:
  - [Itanos](https://pleiades.stoa.org/places/589824)
+
+
+## GEO ID 934
+[http://www.trismegistos.org/place/934](http://www.trismegistos.org/place/934)  
+
+### alignments:
+ - [Itos](https://pleiades.stoa.org/places/756584)
 
 
 ## Geo ID 936: Iudaea
